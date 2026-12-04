@@ -1,0 +1,1137 @@
+{
+  "module": "screening-declarations",
+  "title": "Screening Traps & Declarations",
+  "concepts": [
+    {
+      "id": "legalq",
+      "title": "Legal & IP declarations",
+      "prereqs": [
+        "agreements"
+      ],
+      "lesson": "Intellectual property (IP) means creations of the mind: code, inventions, designs. Work created for an employer normally belongs to the company, and applications often ask the candidate to acknowledge that software built on company time or equipment stays the company's property. That is a standard employment term. Employers also ask whether a past employer could claim the candidate's future work, and whether the candidate has ever put a previous employer's proprietary code or data into a personal or open-source project: they are checking respect for other people's ownership.",
+      "example": "A form asks: 'Do you agree that software developed using company equipment will remain the property of the company?' It is a standard term, acknowledged with Yes.",
+      "explainer": {
+        "kid": "Intellectual property is anything a person creates with their mind: a program, a design, an invention. When you build something as part of your job, using the company's time and laptop, it belongs to the company, the same way a cake baked by a bakery's chef belongs to the bakery. Job forms ask you to agree to that, and it is normal. They also ask questions to find out whether you might bring trouble with you: did you copy your old employer's secret code into your own project, or does your old employer still have a claim on what you build next?",
+        "examples": [
+          "'Who owns the code you write at work?' The company. Agreeing to that on a form is a standard term.",
+          "'Have you used a former employer's proprietary code in a personal project?' The employer is checking that the candidate respects ownership."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "Work made for the employer belongs to the company",
+              "good": true
+            },
+            {
+              "label": "Acknowledging a standard IP term",
+              "good": true
+            },
+            {
+              "label": "Publishing a former employer's code",
+              "good": false
+            },
+            {
+              "label": "Old employer's data in a personal project",
+              "good": false
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "What is 'intellectual property' (IP)?",
+            "options": [
+              "Creations of the mind, such as code, inventions and designs",
+              "Office buildings and equipment",
+              "An employee's personal savings",
+              "A company's list of job openings"
+            ],
+            "correctIndex": 0,
+            "hint": "Property you cannot touch.",
+            "why": "IP covers software, inventions, designs, writing and trade secrets. Employers ask about it to be sure they will own what a new hire builds."
+          },
+          {
+            "question": "Who normally owns software an employee writes on company time with company equipment?",
+            "options": [
+              "The company",
+              "The employee personally",
+              "The employee's previous employer",
+              "Whoever uploads it first"
+            ],
+            "correctIndex": 0,
+            "hint": "Work product belongs to the employer.",
+            "why": "Standard employment terms give the employer ownership of work created on its time and equipment. Forms often ask applicants to acknowledge this."
+          }
+        ],
+        "2": [
+          {
+            "question": "'Do you agree that software developed using company equipment or during company time will remain the sole property of the company?' What kind of question is this?",
+            "options": [
+              "Agreement to a standard employment term",
+              "A question about the candidate's past lawsuits",
+              "A request to hand over her personal projects",
+              "An optional survey that has no effect at all"
+            ],
+            "correctIndex": 0,
+            "hint": "It asks for agreement, not history.",
+            "why": "This asks the candidate to accept a normal condition of employment. It differs from history questions, which ask for facts about what happened in the past."
+          }
+        ],
+        "3": [
+          {
+            "question": "Some agreements give a former employer rights to inventions made up to a year after leaving. Why would a new employer ask about that?",
+            "options": [
+              "The old employer could claim work done for the new one",
+              "The new employer wants to copy the old agreement",
+              "It decides how much notice the candidate must give",
+              "It changes the candidate's current work authorization status"
+            ],
+            "correctIndex": 0,
+            "hint": "Two companies could claim the same work.",
+            "why": "Such 'holdover' clauses can reach into the first year at a new job. The new employer needs to know before assigning work in the same area."
+          },
+          {
+            "question": "'Have you ever incorporated proprietary code or datasets from a previous employer into a personal or open-source project?' What is the employer checking?",
+            "options": [
+              "Whether the candidate respects other parties' ownership",
+              "Whether the candidate knows how to use GitHub well",
+              "Whether the candidate has enough personal projects",
+              "Whether the candidate prefers open-source tooling"
+            ],
+            "correctIndex": 0,
+            "hint": "It is a trust question.",
+            "why": "An applicant who reused a former employer's proprietary material might do the same again, exposing the new employer to a trade-secret claim. The answer is a fact only the candidate knows."
+          }
+        ],
+        "4": [],
+        "5": []
+      }
+    },
+    {
+      "id": "conflictq",
+      "title": "Conflicts, referrals & relationships",
+      "prereqs": [],
+      "lesson": "A conflict of interest is a personal interest that could wrongly influence work decisions. Forms ask about relatives at the company, side businesses or freelance clients, and board or advisor roles. House standards: 'Do you have relatives employed here?' is answered No (N/A in a details box), and if the true answer is yes the posting is skipped. 'Have you previously applied here?' is answered No, because by policy we never apply to the same position twice. 'How did you hear about us?' is the real source, usually LinkedIn. A referral is never invented: the named employee is asked to confirm it.",
+      "example": "A form asks 'Were you referred by an employee?' and 'How did you hear about this job?'. Entries: No, and LinkedIn.",
+      "explainer": {
+        "kid": "Companies worry about loyalties pulling in two directions. If your cousin works there, or you run a side business for a competitor, your choices at work might not be fair. So forms ask about relatives, side jobs and who told you about the job. Our rules are short. Relatives at the company: No, and if there really is one we skip that job. Applied here before: No, because we never apply to the same position twice. Where did you hear about it: the true place, usually LinkedIn. And never type an employee's name as a referral unless it is real, because the company will ask that person.",
+        "examples": [
+          "'If yes, name the employee.' The answer above was No, so the box gets N/A.",
+          "A colleague suggests naming a random employee as a referral 'to get read first'. That employee will be asked, and the lie is exposed."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "Relatives here?",
+              "lines": [
+                "No",
+                "A true yes: skip the posting"
+              ]
+            },
+            {
+              "title": "Applied here before?",
+              "lines": [
+                "No",
+                "Policy: never the same position twice"
+              ]
+            },
+            {
+              "title": "Source / referral",
+              "lines": [
+                "LinkedIn (the real source)",
+                "Never invent a referral"
+              ]
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "A form asks: 'Were you referred to this role by a current employee?' Nobody referred the candidate. What is entered?",
+            "options": [
+              "No (or N/A where the form allows)",
+              "Yes, with the recruiter's own name",
+              "Yes, with any employee found on LinkedIn",
+              "The question is skipped and left empty"
+            ],
+            "correctIndex": 0,
+            "hint": "There was no referral.",
+            "why": "The standard answer for referral questions is N/A or No unless a real referral exists. When in doubt, ask the Team Lead."
+          }
+        ],
+        "2": [
+          {
+            "question": "Why should a referral never be invented on an application?",
+            "options": [
+              "The named employee is asked, and the lie is exposed",
+              "Referral fields are ignored by nearly all employers",
+              "Referred candidates are usually paid a lower salary",
+              "Invented referrals slow the application portal down"
+            ],
+            "correctIndex": 0,
+            "hint": "The form asks for the employee's email for a reason.",
+            "why": "Referral programmes pay bonuses and are checked with the named employee. A made-up referral is quickly exposed and reads as dishonesty."
+          },
+          {
+            "question": "A form asks: 'How did you hear about this role?' The posting was found on LinkedIn. What is the right answer?",
+            "options": [
+              "LinkedIn — the actual source",
+              "'Employee referral', to gain an advantage",
+              "'Company event', to appear engaged",
+              "Whatever is first in the drop-down list"
+            ],
+            "correctIndex": 0,
+            "hint": "Just the truth.",
+            "why": "The question tracks which channels work for the employer. The accurate source is the right answer and carries no risk."
+          },
+          {
+            "question": "A form asks: 'Do you have any relatives employed by this organization?' What is the house position?",
+            "options": [
+              "Standard answer No; a true Yes means the posting is skipped",
+              "Standard answer Yes, in order to show a useful internal connection",
+              "The question is always left blank on every application",
+              "The answer alternates from one application to the next"
+            ],
+            "correctIndex": 0,
+            "hint": "No for our candidates, and a rule for the exception.",
+            "why": "Relatives at the company are a red flag in the playbook. Our candidates almost never have one; where one exists, the posting is skipped and never answered falsely."
+          },
+          {
+            "question": "Why do employers ask about 'outside business interests, freelance clients or consulting agreements'?",
+            "options": [
+              "To spot divided loyalties or work for rivals",
+              "To offer the candidate some extra projects",
+              "To calculate the candidate's income tax",
+              "To decide the candidate's job title"
+            ],
+            "correctIndex": 0,
+            "hint": "Who else does the candidate work for?",
+            "why": "Outside work can compete with the employer, use its time, or expose its information. The employer wants it declared before hiring."
+          }
+        ],
+        "3": [
+          {
+            "question": "'Have you previously applied for a position at this company?' What is the HirePeaks standard answer, and why?",
+            "options": [
+              "No: by policy we never apply to the same position twice",
+              "Yes: it shows the candidate's long-term interest",
+              "Blank: the ATS already holds the answer",
+              "Whatever the candidate remembers on the day"
+            ],
+            "correctIndex": 0,
+            "hint": "Think about what our own policy rules out.",
+            "why": "The standard answer is No. HirePeaks policy is not to apply for the same position at a company more than once, so a repeat application is not something we submit. The tracking sheet is still checked before applying, which is how the policy is kept."
+          },
+          {
+            "question": "A form asks whether the applicant serves 'on a Board of Directors or as an advisor for any other organization'. Why is a non-profit board included?",
+            "options": [
+              "Any outside governance role can create a conflict",
+              "Non-profit boards usually pay the highest fees",
+              "Board members are not allowed to hold any kind of work visa",
+              "It is included on most forms purely by mistake"
+            ],
+            "correctIndex": 0,
+            "hint": "For-profit or not, it is an outside commitment.",
+            "why": "Employers want to know about formal outside roles of any kind. Declaring one is normal and rarely a problem; hiding one is."
+          }
+        ],
+        "4": [
+          {
+            "question": "A form asks: 'Is any current employee your family member or romantic partner?' and then 'If yes, include the employee's name.' The first answer is No. What goes in the second field?",
+            "options": [
+              "N/A, or blank, as the form instructs",
+              "The recruiter's name, to fill the field",
+              "The name of the hiring manager",
+              "'Prefer not to say'"
+            ],
+            "correctIndex": 0,
+            "hint": "The follow-up applies only to a Yes.",
+            "why": "Conditional follow-ups are answered N/A when the condition is not met, unless the form says to leave them blank. A name is entered only for a real relationship."
+          },
+          {
+            "question": "A colleague says: 'Find any employee of the company on LinkedIn and put them as the referrer; referred applications get read first.' Why is this both wrong and self-defeating?",
+            "options": [
+              "It is false, and the employee will be asked to confirm it",
+              "It is allowed, but only when the role is at a senior level or above",
+              "It is fine if the employee has many connections",
+              "It is wrong only if the employee is a recruiter"
+            ],
+            "correctIndex": 0,
+            "hint": "What happens when HR emails the 'referrer'?",
+            "why": "A referral is a claim about a real person's action. The employer checks with that person, who denies it, and the application is marked dishonest."
+          }
+        ],
+        "5": []
+      }
+    },
+    {
+      "id": "historyq",
+      "title": "Employment history & background checks",
+      "prereqs": [],
+      "lesson": "A background check verifies identity, education, past jobs and records before hiring. A degree can be listed as completed only if it was actually awarded. A reference is a person who can speak about the candidate's work, such as a former manager. Useful terms: a PIP is a Performance Improvement Plan; 'terminated for cause' means dismissed for misconduct or serious failure, which is different from a layoff. House standard: 'Have you ever been dismissed, discharged or asked to resign?' is answered No, because HirePeaks does not work with candidates who have that history. Dates and titles must match the resume, because checks compare them.",
+      "example": "A form asks: 'Have you ever been dismissed or asked to resign from a position?' The standard entry is No.",
+      "explainer": {
+        "kid": "Before a company hires someone, it often pays a checking service to confirm the story: is this person who they say they are, did they really get that degree, did they really work at those companies on those dates? That is a background check. So everything typed into an application must match the resume. Some words to know: a reference is someone who will vouch for you, a PIP is a formal 'you must improve' plan, and 'terminated for cause' means fired for doing something wrong, which is not the same as being laid off when a company shrinks. For the question 'Were you ever fired?', our answer is No: we do not take on candidates with that history.",
+        "examples": [
+          "A candidate lost her job in a 300-person layoff. That is not 'terminated for cause'.",
+          "A form asks for consent to review public social media. Public posts will be read, so they should match the resume."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "Dates and titles match the resume",
+              "good": true
+            },
+            {
+              "label": "Degree listed only if awarded",
+              "good": true
+            },
+            {
+              "label": "'Ever dismissed?' Standard answer: No",
+              "good": true
+            },
+            {
+              "label": "Rounding job dates to look longer",
+              "good": false
+            },
+            {
+              "label": "Listing an unfinished degree as complete",
+              "good": false
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "What is a pre-employment background check?",
+            "options": [
+              "A verification of identity, education, past jobs and records before hiring",
+              "A test of technical skills",
+              "A review of the candidate's salary expectations",
+              "A medical examination"
+            ],
+            "correctIndex": 0,
+            "hint": "Checking that the facts are true.",
+            "why": "Employers verify what candidates claim: degrees, employers, dates, and sometimes criminal or credit records. It usually happens after a conditional offer."
+          },
+          {
+            "question": "A form asks: 'Did you complete the degree(s) listed on your resume?' What must be true before answering Yes?",
+            "options": [
+              "The degree was actually completed and awarded",
+              "The candidate attended some classes",
+              "The degree appears on LinkedIn",
+              "The candidate plans to finish it soon"
+            ],
+            "correctIndex": 0,
+            "hint": "Completed means awarded.",
+            "why": "Education is verified directly with the institution. A degree is listed as completed only if it was conferred; an unfinished degree is described as such."
+          },
+          {
+            "question": "What is a professional reference?",
+            "options": [
+              "A person who can speak about the candidate's work, such as a former manager",
+              "A letter the candidate writes about herself",
+              "A link to the candidate's resume",
+              "A certificate from a training course"
+            ],
+            "correctIndex": 0,
+            "hint": "A real person an employer can call.",
+            "why": "References are people, usually former supervisors or colleagues, whom the employer contacts to confirm performance and conduct."
+          }
+        ],
+        "2": [
+          {
+            "question": "What is a PIP?",
+            "options": [
+              "A Performance Improvement Plan",
+              "A Personal Income Projection",
+              "A Project Initiation Proposal",
+              "A Paid Internship Programme"
+            ],
+            "correctIndex": 0,
+            "hint": "A formal performance process.",
+            "why": "A Performance Improvement Plan sets targets an underperforming employee must meet within a period. Some forms ask whether the applicant has been on one."
+          },
+          {
+            "question": "What does 'terminated for cause' mean?",
+            "options": [
+              "Dismissed for misconduct or serious failure",
+              "Made redundant in a company-wide layoff",
+              "Resigned in order to take a better job",
+              "Reached the natural end of a fixed-term contract"
+            ],
+            "correctIndex": 0,
+            "hint": "The 'cause' is the employee's conduct.",
+            "why": "For-cause termination is dismissal for reasons such as misconduct or policy violations. A layoff or contract end is not 'for cause'."
+          }
+        ],
+        "3": [
+          {
+            "question": "'Have you ever been dismissed, discharged or asked to resign from a position?' How is this answered?",
+            "options": [
+              "No: HirePeaks does not take on candidates with that history",
+              "Yes: admitting to it always makes a candidate look honest",
+              "Blank: the question is optional on nearly every form",
+              "By checking what the candidate's LinkedIn profile shows"
+            ],
+            "correctIndex": 0,
+            "hint": "Think about who we work with.",
+            "why": "The standard answer is No. HirePeaks does not work with candidates who have been dismissed, discharged or asked to resign, so the question does not apply to the people we represent."
+          }
+        ],
+        "4": [
+          {
+            "question": "'Have you ever falsified information on an employment application or resume?' Why is this question sharper than it looks?",
+            "options": [
+              "A check can prove the falsification, making 'No' a second lie",
+              "It is a trick, and everybody is expected to answer Yes",
+              "It applies only to applications made before the year 2020",
+              "It is used by the employer to calculate the salary offer"
+            ],
+            "correctIndex": 0,
+            "hint": "The answer can be tested.",
+            "why": "If records later show an invented degree or job, the applicant has both falsified a resume and denied it in writing. Accurate resumes make this question easy."
+          },
+          {
+            "question": "A form asks for consent to 'an extensive background check that includes a review of public social media profiles'. What should the candidate know before consent is given?",
+            "options": [
+              "Public posts will be read, so they should match the resume",
+              "Private messages will be read in full by the employer",
+              "Consent means that the candidate cannot then refuse the job offer",
+              "Only the LinkedIn profile is ever reviewed in a check"
+            ],
+            "correctIndex": 0,
+            "hint": "'Public' is the key word.",
+            "why": "Reviewers look at what anyone can see: profiles, posts, stated job titles and dates. The consent is the candidate's to give, and a profile that contradicts the resume is the usual problem."
+          }
+        ],
+        "5": [
+          {
+            "question": "A candidate lost her last job in a 300-person layoff. Form A asks: 'Have you ever been terminated for cause, or asked to resign in lieu of termination?' Form B asks: 'Have you ever been dismissed, discharged or asked to resign from a position?' How do the accurate answers differ?",
+            "options": [
+              "Both are No: a layoff is a position elimination, not a dismissal",
+              "A is No and B is Yes, since any job loss counts as a discharge",
+              "Both are Yes, since any job loss is a termination for cause",
+              "A is Yes and B is No, since only B mentions resignation"
+            ],
+            "correctIndex": 0,
+            "hint": "The two questions do not ask the same thing.",
+            "why": "'For cause' means dismissed for misconduct or serious failure, and being 'asked to resign' means being pushed out individually. A 300-person layoff is neither: the company removed the positions, not the person. So Form A is No. Form B's wording is wider, but a layoff is still not a dismissal or discharge of that kind, and the HirePeaks standard answer to this question is No. If a recruiter asks, the plain explanation is 'position eliminated in a company-wide layoff'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "locationq",
+      "title": "Location, relocation & workplace",
+      "prereqs": [],
+      "lesson": "Location questions decide many knockouts. Hybrid means some days in the office and some remote. Relocation assistance is money or help from the employer for moving. A zip code is the US postal code, like a pin code. The candidate's current city and state, and her willingness to relocate, come from the Detail Form. Remote roles still ask for the state, because an employer must be registered for payroll tax in each state where staff live. An 'onsite' question is answered Yes only when she lives near the office or has committed to move. '50% travel' means being away about half of working time.",
+      "example": "A form asks: 'Are you comfortable relocating without financial assistance?' The entry follows the willingness recorded on the candidate's Detail Form.",
+      "explainer": {
+        "kid": "Every job happens somewhere, even a remote one. Forms ask where the candidate lives now, whether she would move, and whether she can come to the office. Three words: onsite means in the office every day, hybrid means some office days and some home days, remote means from home. Even for remote jobs the company asks which state you live in, because it has to pay taxes to that state, a bit like a shop needing a licence in every town where it sells. All of these answers come from the Detail Form: her real city and state, and what she said about relocating.",
+        "examples": [
+          "'Current location (City, State)' gets the candidate's real US city and state, never the city where the job is.",
+          "A 'Remote (US)' role lists twelve states. If the candidate's state is not on the list, the true state is still what is entered."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "Onsite",
+              "lines": [
+                "Office every day",
+                "Yes only if near or moving"
+              ]
+            },
+            {
+              "title": "Hybrid",
+              "lines": [
+                "Some office days",
+                "Some remote days"
+              ]
+            },
+            {
+              "title": "Remote",
+              "lines": [
+                "From home",
+                "State still matters (payroll tax)"
+              ]
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "What does a 'hybrid' role mean?",
+            "options": [
+              "Some days in the office and some days remote",
+              "Fully remote, from any country",
+              "Two jobs shared by one person",
+              "Night shifts and day shifts alternating"
+            ],
+            "correctIndex": 0,
+            "hint": "A mix of two ways of working.",
+            "why": "Hybrid roles require regular office attendance on some days and allow remote work on others. Onsite means every day in the office; remote means none."
+          },
+          {
+            "question": "What is 'relocation assistance'?",
+            "options": [
+              "Money or help from the employer to cover the cost of moving for the job",
+              "A map of the office location",
+              "Extra holiday for new employees",
+              "A transfer to another team"
+            ],
+            "correctIndex": 0,
+            "hint": "Help with moving.",
+            "why": "Some employers pay moving costs for new hires. Many postings state that none is offered, and ask whether the candidate will move at her own expense."
+          },
+          {
+            "question": "In US address fields, what is a 'Zip code'?",
+            "options": [
+              "The postal code, like a pin code",
+              "The telephone area code",
+              "The apartment number",
+              "The state abbreviation"
+            ],
+            "correctIndex": 0,
+            "hint": "Pincode = Zipcode.",
+            "why": "A Zip code is the US postal code. Distances are in miles, not kilometres."
+          }
+        ],
+        "2": [
+          {
+            "question": "'If you are not located in the listed metropolitan area, are you comfortable relocating without financial assistance?' Where does the answer come from?",
+            "options": [
+              "The candidate's stated willingness on the Detail Form",
+              "The recruiter's view of which cities are attractive",
+              "Always Yes, so that the application passes the filter",
+              "Always No, so that the candidate avoids moving costs"
+            ],
+            "correctIndex": 0,
+            "hint": "It is her move and her money.",
+            "why": "Relocating at her own cost is a real commitment only the candidate can make. Her preference is recorded on the Detail Form and applied consistently."
+          },
+          {
+            "question": "'If this role is fully remote, do you currently reside in one of the states where we are registered to operate?' Why does the state matter for a remote job?",
+            "options": [
+              "Employers must register for payroll tax in each state",
+              "Internet speeds differ a great deal between states",
+              "Remote roles are legal in only some of the states",
+              "The time zone of a state decides the salary paid"
+            ],
+            "correctIndex": 0,
+            "hint": "Remote is not the same as anywhere.",
+            "why": "Even when the work is done from home, the employee legally works in the state where she lives. The employer must register there, withhold that state's income tax, pay its unemployment insurance and follow its labour laws. Registering in a new state costs time and money, so many companies only hire remote staff in states where they are already set up. That is why a 'remote' role still asks which state the candidate lives in."
+          },
+          {
+            "question": "'This is an office-first environment; most roles are onsite full-time. Are you able to comply?' When is Yes accurate?",
+            "options": [
+              "When she lives near the office or has committed to move",
+              "Whenever she prefers remote work but very much wants this job",
+              "Whenever the role in question is a technical one",
+              "Always, because the terms can be negotiated later"
+            ],
+            "correctIndex": 0,
+            "hint": "Can she actually be there every day?",
+            "why": "The employer is filtering out people who assume the role is remote. Yes is accurate only if daily attendance is realistic for her."
+          },
+          {
+            "question": "A form asks for 'Current location (City, State)'. What is entered?",
+            "options": [
+              "Her actual city and state, from the Detail Form",
+              "The city and state where the job is located",
+              "The recruiter's own city and state",
+              "The city with the most job openings"
+            ],
+            "correctIndex": 0,
+            "hint": "Where she really lives.",
+            "why": "Location feeds eligibility for remote roles, relocation questions and later payroll. It must be the candidate's real residence."
+          }
+        ],
+        "3": [
+          {
+            "question": "'Are you willing and able to travel up to 50% of the time, occasionally at short notice?' What does 50% travel mean in practice?",
+            "options": [
+              "Being away for about half of working time",
+              "One trip of up to 50 miles each month",
+              "Travelling on 50 days in a whole career",
+              "Paying 50% of the travel costs herself"
+            ],
+            "correctIndex": 0,
+            "hint": "Half the working year.",
+            "why": "Fifty per cent travel is heavy: about half of working days away. It is answered from the candidate, since it affects her whole life."
+          },
+          {
+            "question": "'Do you currently reside in California, Colorado, New York or Washington?' Why do employers single out these states?",
+            "options": [
+              "They have pay-transparency and privacy laws to follow",
+              "They are the only states that have technology jobs",
+              "They do not allow remote work for private-sector employers",
+              "They are the states that have no state income tax"
+            ],
+            "correctIndex": 0,
+            "hint": "State-specific rules.",
+            "why": "Residents of certain states trigger legal duties such as salary-range disclosure and privacy notices. The question is usually administrative, and the answer is simply the state she lives in."
+          }
+        ],
+        "4": [
+          {
+            "question": "A form asks the candidate to acknowledge that 'moving your permanent residence to a different state after being hired requires HR approval and may result in an adjustment to your compensation'. What principle is behind this?",
+            "options": [
+              "Pay and tax depend on where the employee lives",
+              "Employees are not allowed to move house at all",
+              "The employer legally owns the employee's home",
+              "Moving house cancels the employment contract"
+            ],
+            "correctIndex": 0,
+            "hint": "Location-based pay and state registration.",
+            "why": "Many employers set pay by location and must be registered where staff live. A move can change both, so they require notice and approval."
+          }
+        ],
+        "5": [
+          {
+            "question": "A 'Remote (US)' role lists twelve states where the employer is registered. Your candidate lives in a state that is not listed, and the form asks whether she resides in a registered state. A colleague suggests entering a friend's address in a listed state. What is the correct handling, and why does the shortcut fail?",
+            "options": [
+              "Answer truthfully; the address feeds payroll, tax and the I-9",
+              "Use the friend's address, since remote work is done online anyway",
+              "Use the friend's address, and correct it after the offer",
+              "Leave the state field empty and submit the application"
+            ],
+            "correctIndex": 0,
+            "hint": "Where does the address go after the application?",
+            "why": "Residence is not a formality: the employer withholds state tax and verifies documents against it. The honest options are to skip the role or apply only if she will genuinely relocate."
+          }
+        ]
+      }
+    },
+    {
+      "id": "logisticsq",
+      "title": "Logistics, consents & checks",
+      "prereqs": [],
+      "lesson": "The practical questions. Notice period: the time an employee must keep working after resigning. Available start date: at least 7 days from today, and never before the end of the minimum notice period. Privacy notice: agreeing lets the employer process the application data as described. Consents: background checks, credit checks and drug screening are all answered Yes, because HirePeaks policy has candidates accept these checks. Dates follow the form's format: in MM/DD/YYYY, 5 April 2026 is 04/05/2026. A candidate cannot start before her EAD start date, and an H-1B candidate starts once the transfer is filed.",
+      "example": "A form asks: 'Are you willing to undergo a background check and drug screening?' and 'Earliest start date?'. Entries: Yes, Yes, and a date at least 7 days out.",
+      "explainer": {
+        "kid": "These are the 'when and how' questions. When can you start? Not today: we enter a date at least a week away, and later if the candidate has to serve a notice period at her current job (notice is the time you keep working after you resign). Will you allow a background check, a credit check, a drug test? Yes to all: our candidates agree to these when they join HirePeaks. One more trap is the date format. Americans write the month first, so 5 April 2026 is 04/05/2026, not 05/04/2026.",
+        "examples": [
+          "Today is the 10th and the candidate has two weeks' notice. The start date entered is the 24th or later, not the 17th.",
+          "'Do you consent to a credit check?' on a fintech form: Yes, as policy."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Start date: 7+ days out",
+            "Add notice period if any",
+            "Checks & screening: Yes",
+            "Dates as MM/DD/YYYY"
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "What is a 'notice period'?",
+            "options": [
+              "The time an employee must keep working after resigning",
+              "The time between an interview and an offer",
+              "The length of a probation period",
+              "The deadline for accepting an offer"
+            ],
+            "correctIndex": 0,
+            "hint": "Notice of leaving.",
+            "why": "A notice period is how long a person works after telling the employer she is leaving. Two weeks is common in the US."
+          },
+          {
+            "question": "A form asks: 'Are you at least 18 years old?' What is the answer for our candidates?",
+            "options": [
+              "Yes",
+              "No",
+              "Prefer not to say",
+              "It depends on the visa"
+            ],
+            "correctIndex": 0,
+            "hint": "Graduates and experienced professionals.",
+            "why": "Our candidates are adults, so the answer is Yes. The question exists because minors need special work permission."
+          },
+          {
+            "question": "A form asks for the 'available start date'. What do we enter?",
+            "options": [
+              "A date at least 7 days from today, after any notice period",
+              "Today's date, to look as available as possible",
+              "The date the posting closes",
+              "The date of the first interview"
+            ],
+            "correctIndex": 0,
+            "hint": "Never 'today'.",
+            "why": "The start date is the earliest realistic first day. Our rule: keep it at least 7 days after the current date, and never earlier than the end of the candidate's minimum notice period. If she must give two weeks' notice, the date is at least two weeks out."
+          }
+        ],
+        "2": [
+          {
+            "question": "What is the candidate agreeing to when a form says 'I acknowledge and agree to the Job Candidate Privacy Notice'?",
+            "options": [
+              "That the employer may process her data as described",
+              "That she accepts the job if it is eventually offered to her",
+              "That she will not apply to any other companies",
+              "That her data may be sold on to anyone at all"
+            ],
+            "correctIndex": 0,
+            "hint": "It is about her personal data.",
+            "why": "A privacy notice explains what data the employer collects and how it is used. Acknowledging it is usually required in order to submit the application."
+          },
+          {
+            "question": "Why might a finance or fintech employer ask for consent to a credit check?",
+            "options": [
+              "Roles handling money often require one",
+              "To decide the candidate's salary offer",
+              "To check the candidate's visa status",
+              "To see which bank the candidate uses"
+            ],
+            "correctIndex": 0,
+            "hint": "Trust around money.",
+            "why": "Employers in financial services commonly run credit checks for positions with access to funds or sensitive financial data. It needs the candidate's written consent."
+          },
+          {
+            "question": "'Are you willing to submit to a drug screening in accordance with local and federal laws?' How is this answered?",
+            "options": [
+              "Yes, as the HirePeaks standard",
+              "No, to protect her privacy",
+              "Blank, until an offer is made",
+              "Only after asking the client"
+            ],
+            "correctIndex": 0,
+            "hint": "Our candidates have no issue with this.",
+            "why": "The standard answer is Yes. Under HirePeaks policy our candidates have no issue with drug screening, so the question is answered positively every time."
+          }
+        ],
+        "3": [
+          {
+            "question": "A candidate's OPT EAD is approved with a start date of 15 July. A form filled in June asks for the earliest start date. What is the earliest accurate answer?",
+            "options": [
+              "15 July: she cannot work before the EAD start date",
+              "Immediately: the approval notice is already in her hands",
+              "1 July: start dates are rounded to the month",
+              "Any date: employers do not check"
+            ],
+            "correctIndex": 0,
+            "hint": "The card sets the first lawful day.",
+            "why": "Work before the EAD start date is unauthorized. The earliest truthful start date is the first day the authorization is valid."
+          },
+          {
+            "question": "'Are you vaccinated against COVID?' appears on a form. How is it handled?",
+            "options": [
+              "Only from what the candidate has stated, never guessed",
+              "Always Yes, since most employers are known to prefer it",
+              "Always No, in order to protect the candidate's privacy",
+              "It is skipped, since all health questions are illegal"
+            ],
+            "correctIndex": 0,
+            "hint": "Health facts come from the person.",
+            "why": "This is the candidate's medical information. Use her own recorded answer; if the Detail Form is silent, ask her."
+          },
+          {
+            "question": "A form uses the date format MM/DD/YYYY. How is 5 April 2026 written?",
+            "options": [
+              "04/05/2026",
+              "05/04/2026",
+              "2026/04/05",
+              "5-Apr-26"
+            ],
+            "correctIndex": 0,
+            "hint": "Month comes first in the US.",
+            "why": "US forms put the month first. Writing 05/04/2026 would be read as 4 May, which can corrupt start dates, graduation dates and EAD dates."
+          }
+        ],
+        "4": [
+          {
+            "question": "A fintech application asks for three consents in a row: a background check, a credit check and a drug screening. A new recruiter wants to pause and ask the candidate about each one. What does HirePeaks policy say?",
+            "options": [
+              "Answer Yes to all three: policy has candidates accept these checks",
+              "Answer Yes to the background check only, and No to the others",
+              "Answer No to all three, and let the employer raise it at offer",
+              "Leave all three blank, and submit the rest of the application"
+            ],
+            "correctIndex": 0,
+            "hint": "These checks are part of the deal for our candidates.",
+            "why": "All three are answered Yes. HirePeaks policy requires candidates to go through background and credit checks, and they have no issue with drug screening, so there is no need to stop the application for these questions."
+          }
+        ],
+        "5": [
+          {
+            "question": "A benched H-1B candidate receives interest for a role, and the form asks for an earliest start date. He is free today, but the new employer must file an H-1B transfer first. What is the accurate way to state his availability?",
+            "options": [
+              "Once the transfer is filed, typically a few weeks",
+              "Immediately, because he is not working today",
+              "In six months, after the next H-1B lottery",
+              "On 1 October, when all H-1Bs start"
+            ],
+            "correctIndex": 0,
+            "hint": "His calendar is free; his status is not.",
+            "why": "An H-1B worker may only work for the employer that filed for him. To join a new employer, that employer must file a transfer petition, and under the portability rule he can generally start once the petition has been properly filed, without waiting for approval. Preparing and filing usually takes a few weeks. So although he is free today, he cannot start today. Saying 'immediately' would mislead the client's planning; the accurate answer ties the start date to the transfer filing."
+          }
+        ]
+      }
+    },
+    {
+      "id": "salaryq",
+      "title": "Salary & compensation questions",
+      "prereqs": [
+        "contracts"
+      ],
+      "lesson": "Base salary is the fixed yearly pay before bonuses or stock. Total compensation is base plus bonus plus equity. A sign-on bonus is a one-time payment for joining. A salary band is the pay range the employer set for the role; an ATS often rejects automatically any figure above the budget. Hourly to yearly uses 2080 hours: $40 an hour is $83,200. Our salary expectation follows years of experience in the field: under 5 years, 70,000 to 85,000 USD; 5 to 8 years, 85,000 to 100,000 USD; over 8 years, 100,000 to 115,000 USD. Many states ban employers from asking about pay history.",
+      "example": "A candidate has 6 years of experience and a form asks for expected base salary. The figure comes from the 85,000 to 100,000 USD range.",
+      "explainer": {
+        "kid": "Pay comes in layers. Base salary is the fixed amount you get every year. On top there can be a bonus and company shares; all of it together is total compensation. A sign-on bonus is a one-time thank-you for joining. Companies set a band for each job, a lowest and highest pay, and their system may throw out anyone who asks for more than the top. To turn hourly pay into yearly pay, multiply by 2080 (40 hours times 52 weeks). The number we type is not a guess: it depends on years of experience. Under 5 years: 70 to 85 thousand dollars. 5 to 8 years: 85 to 100. More than 8: 100 to 115.",
+        "examples": [
+          "$50 an hour times 2080 hours is $104,000 a year.",
+          "A candidate with 3 years of experience: the expectation is taken from the 70,000 to 85,000 USD range."
+        ],
+        "visual": {
+          "type": "timeline",
+          "unit": "Expected salary by experience (thousand USD)",
+          "bars": [
+            {
+              "label": "Under 5 years",
+              "value": 85,
+              "max": 115,
+              "tag": "70 – 85k"
+            },
+            {
+              "label": "5 to 8 years",
+              "value": 100,
+              "max": 115,
+              "tag": "85 – 100k"
+            },
+            {
+              "label": "Over 8 years",
+              "value": 115,
+              "max": 115,
+              "tag": "100 – 115k"
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "What is 'base salary'?",
+            "options": [
+              "The fixed yearly pay, before bonuses or stock",
+              "The lowest salary in the company",
+              "The pay for the first month only",
+              "The salary after all taxes"
+            ],
+            "correctIndex": 0,
+            "hint": "The fixed part.",
+            "why": "Base salary is the guaranteed annual pay. Bonuses, equity and benefits come on top."
+          },
+          {
+            "question": "Using the 2080-hour year, what does $40 an hour come to annually?",
+            "options": [
+              "$83,200",
+              "$40,000",
+              "$104,000",
+              "$62,400"
+            ],
+            "correctIndex": 0,
+            "hint": "40 × 2080.",
+            "why": "2080 hours is 40 hours a week for 52 weeks. $40 × 2080 = $83,200."
+          },
+          {
+            "question": "What does 'total compensation' include?",
+            "options": [
+              "Base salary plus bonus plus equity",
+              "Base salary only",
+              "Salary minus taxes",
+              "Salary plus commuting costs"
+            ],
+            "correctIndex": 0,
+            "hint": "Everything of value in the package.",
+            "why": "Total compensation adds bonus and equity, such as stock, to the base salary. Forms may ask for either figure, so read which one is wanted."
+          }
+        ],
+        "2": [
+          {
+            "question": "What is a 'sign-on bonus'?",
+            "options": [
+              "A one-time payment for joining a company",
+              "A yearly performance payment",
+              "A payment for referring a friend",
+              "A refund of interview travel costs"
+            ],
+            "correctIndex": 0,
+            "hint": "Paid once, at the start.",
+            "why": "A sign-on bonus is a one-off joining payment, often used to make up for a bonus or unvested stock a candidate gives up by leaving her current job."
+          },
+          {
+            "question": "What is a 'salary band' in a posting?",
+            "options": [
+              "The pay range the employer set for the role",
+              "A group of employees with the same manager",
+              "A tax bracket set by the government",
+              "A bonus that is paid to a whole team"
+            ],
+            "correctIndex": 0,
+            "hint": "A lowest and a highest figure.",
+            "why": "The band is the minimum-to-maximum range budgeted for the role. Several states require employers to publish it."
+          },
+          {
+            "question": "How is a 'minimum base salary expectation' answer often used by an ATS?",
+            "options": [
+              "To reject automatically any figure above budget",
+              "To raise the offer to match the candidate's figure",
+              "To decide which job title the candidate receives",
+              "It is stored in the system but is never used"
+            ],
+            "correctIndex": 0,
+            "hint": "A number that can end an application.",
+            "why": "The expectation field often works as a filter. A figure above the role's budget can remove the application before anyone reads the resume."
+          }
+        ],
+        "3": [
+          {
+            "question": "A form asks for 'minimum salary expectations'. Why can entering a wide range work against the candidate?",
+            "options": [
+              "The employer tends to anchor on the bottom of the range",
+              "Ranges are rejected by every ATS",
+              "The top of the range becomes binding on the candidate later",
+              "Ranges are read as a refusal to answer"
+            ],
+            "correctIndex": 0,
+            "hint": "Which end does the buyer look at?",
+            "why": "When offered '$100k to $130k', an employer hears that $100k is acceptable. A single considered figure, or a narrow range, protects the candidate better."
+          },
+          {
+            "question": "How is the salary expectation entered on a candidate's applications decided?",
+            "options": [
+              "By her years of experience in the field, using the house ranges",
+              "By the recruiter, based on which figure gets the most replies",
+              "By the job board, using the figure that it suggests",
+              "By taking the highest number shown in the posted band"
+            ],
+            "correctIndex": 0,
+            "hint": "Experience sets the range.",
+            "why": "Salary expectations follow the candidate's years of experience in her field. As a general guide: under 5 years, 70,000 to 85,000 USD; 5 to 8 years, 85,000 to 100,000 USD; over 8 years, 100,000 to 115,000 USD. Use the range that matches her experience, and keep the figure consistent across applications."
+          },
+          {
+            "question": "Why do some forms say 'in states where asking current salary is legal'?",
+            "options": [
+              "Many states ban employers from asking about pay history",
+              "Salaries are secret under federal law",
+              "Current salary is asked only of citizens",
+              "The question is illegal everywhere in the United States today"
+            ],
+            "correctIndex": 0,
+            "hint": "Salary-history bans.",
+            "why": "A growing number of states and cities forbid asking applicants what they earn now. Expectations may still be asked."
+          }
+        ],
+        "4": [
+          {
+            "question": "A posting's band is $120,000 to $140,000. The candidate's expectation is $70 an hour on W2. How do the two compare on the 2080-hour base?",
+            "options": [
+              "$70 an hour is about $145,600, slightly above the band",
+              "$70 an hour is about $70,000, far below the band",
+              "$70 an hour is about $120,000, at the bottom of the band",
+              "They cannot be compared"
+            ],
+            "correctIndex": 0,
+            "hint": "70 × 2080.",
+            "why": "$70 × 2080 = $145,600, a little over the $140,000 ceiling. That is a conversation with the candidate before applying, not a number to adjust quietly."
+          },
+          {
+            "question": "'Have you reviewed the posted salary band, and do you confirm you will accept an offer within this band?' What is the candidate committing to?",
+            "options": [
+              "Not to seek more later; Yes only if her figure fits",
+              "Nothing: it is a formality without any meaning",
+              "To accept the lowest figure shown in the band",
+              "To start work without negotiating any term"
+            ],
+            "correctIndex": 0,
+            "hint": "It is a statement the employer will hold her to.",
+            "why": "A Yes tells the employer the band is acceptable. If her expectation is above it, the truthful options are to adjust her expectation with her agreement or skip the role."
+          }
+        ],
+        "5": [
+          {
+            "question": "A candidate has been billing $65 an hour corp-to-corp through her consultancy. A full-time W2 application asks for her annual base salary expectation, and a colleague enters $135,200 (65 × 2080). Why does this likely overstate her number?",
+            "options": [
+              "A C2C rate carries costs that an employer covers on W2",
+              "A C2C rate is always lower than the W2 equivalent",
+              "The 2080-hour base does not apply to full-time roles",
+              "Full-time salaries are always quoted after tax"
+            ],
+            "correctIndex": 0,
+            "hint": "The two rates are not like for like.",
+            "why": "On C2C the client pays no payroll tax or benefits, so the rate is higher. The comparable W2 figure is roughly $50 to $60 an hour, or about $104,000 to $125,000, and the final number is hers to set."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shortanswers",
+      "title": "Written answers & screening hurdles",
+      "prereqs": [],
+      "lesson": "Some applications want more than clicks. Written answers must be about the candidate's own real projects, and stay inside any word limit: an answer over the limit may be cut off or marked down. A portfolio or GitHub field takes a link to the candidate's own work. Experience drop-downs ('years with Python') must match the candidate's resume. Certification fields list only what she actually holds. A timed test or take-home task is an assessment of her own ability, so she does it herself. Behavioural questions ('describe a conflict with a manager') test whether she handles hard situations professionally.",
+      "example": "A drop-down asks for years of hands-on Python. The resume shows four years, so four is selected, even if the posting asks for five.",
+      "explainer": {
+        "kid": "Some forms make you write, not just tick. 'Describe a project you are proud of in 150 words.' Two rules. First, it must be the candidate's real project, because interviewers will ask about it. Second, respect the limit: 260 words in a 150-word box gets cut off or marked down. Other hurdles: a box for a portfolio link (her own work), a drop-down for years of experience with a tool (take it from her resume), a list of certificates (only ones she really has), and sometimes a test, called an assessment, which she must do herself because it measures her.",
+        "examples": [
+          "'In 150 words or less…' The draft is 240 words. It is trimmed to fit before submitting.",
+          "A form asks for licences and certifications. She holds one AWS certificate, so only that is listed."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "The candidate's own real project",
+              "good": true
+            },
+            {
+              "label": "Inside the word limit",
+              "good": true
+            },
+            {
+              "label": "Years of experience from the resume",
+              "good": true
+            },
+            {
+              "label": "Someone else doing her assessment",
+              "good": false
+            },
+            {
+              "label": "Listing certificates she does not hold",
+              "good": false
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "A form asks: 'What is the coolest project you have worked on?' Whose experience must the answer describe?",
+            "options": [
+              "The candidate's own real project",
+              "A famous project from the internet",
+              "The recruiter's best guess",
+              "A project from the job description"
+            ],
+            "correctIndex": 0,
+            "hint": "She will be asked about it in the interview.",
+            "why": "Written answers become interview topics. The answer must be a project the candidate actually did and can discuss in detail."
+          },
+          {
+            "question": "A form asks for 'a link to a portfolio, GitHub or personal website'. What belongs there?",
+            "options": [
+              "A link to the candidate's own work",
+              "A link to the company's website",
+              "A link to the job posting",
+              "A link to a popular tutorial"
+            ],
+            "correctIndex": 0,
+            "hint": "Evidence of what she can do.",
+            "why": "The link should lead to the candidate's own projects, such as her GitHub profile. It is opened by reviewers, so it must work and be hers."
+          }
+        ],
+        "2": [
+          {
+            "question": "'In 150 words or less, why does your background make you uniquely qualified?' What happens to an answer of 260 words?",
+            "options": [
+              "It breaks the limit and may be cut off or marked down",
+              "It earns extra credit for the additional detail",
+              "It is shortened automatically without any loss",
+              "Nothing: word limits are only ever suggestions"
+            ],
+            "correctIndex": 0,
+            "hint": "The limit is part of the question.",
+            "why": "Written questions test whether the applicant follows instructions and writes concisely. Exceeding the limit fails the first of those."
+          },
+          {
+            "question": "A drop-down asks: 'How many years of hands-on experience do you have with Python?' What must the selected value match?",
+            "options": [
+              "The candidate's resume",
+              "The minimum the posting requires",
+              "The highest option available",
+              "Her total years in any job"
+            ],
+            "correctIndex": 0,
+            "hint": "Three places, one number.",
+            "why": "Experience drop-downs are filters, and the figure is compared with the resume and tested in interviews. Take it from the resume, since the Detail Form does not list experience tool by tool, and use the same number everywhere."
+          },
+          {
+            "question": "A form asks: 'Are you willing to complete a technical assessment or take-home project of up to four hours?' An assessment link later arrives by email. Which Gmail label does it get?",
+            "options": [
+              "Assessment",
+              "Rejections",
+              "Easy Applications",
+              "RTR"
+            ],
+            "correctIndex": 0,
+            "hint": "Coding tests have their own label.",
+            "why": "Coding tests, HackerRank invites and take-homes are labelled Assessment so that they are seen and scheduled promptly."
+          }
+        ],
+        "3": [
+          {
+            "question": "'List any professional licences, active clearances or certifications you hold.' The candidate has an AWS certification and nothing else. What is entered?",
+            "options": [
+              "The AWS certification only; no licences or clearances",
+              "The AWS certification and 'Secret clearance: in progress'",
+              "Several popular certifications she plans to take",
+              "Nothing, to avoid verification"
+            ],
+            "correctIndex": 0,
+            "hint": "Only what she actually holds.",
+            "why": "Certifications are verified by credential number. Listing ones she lacks, or implying a clearance, is a false statement. A real certificate is a strength on its own."
+          },
+          {
+            "question": "What is an employer mainly testing with 'Describe a time you disagreed with a manager's decision'?",
+            "options": [
+              "Whether the applicant handles conflict professionally",
+              "Whether the applicant has ever reported to a manager before",
+              "Whether the applicant can type quickly",
+              "Whether the applicant will accept lower pay"
+            ],
+            "correctIndex": 0,
+            "hint": "How, not who was right.",
+            "why": "The question looks for respectful disagreement, clear reasoning and a constructive outcome. An answer that blames or belittles the manager fails it."
+          }
+        ],
+        "4": [
+          {
+            "question": "'Describe the worst manager you have ever had without using negative or derogatory language.' What skill does the constraint test?",
+            "options": [
+              "Describing a hard situation professionally",
+              "Memory for exact names and dates",
+              "Knowledge of management theory",
+              "Ability to avoid answering questions"
+            ],
+            "correctIndex": 0,
+            "hint": "The instruction is the test.",
+            "why": "The employer wants to see whether the applicant can speak about a hard working relationship with restraint, focusing on what happened and what she learned."
+          }
+        ],
+        "5": [
+          {
+            "question": "A drop-down asks for 'years of direct, hands-on commercial experience with Apache Spark'. The candidate has six years in data roles, three of them using Spark, and the posting requires five years of Spark. What is selected, and what follows?",
+            "options": [
+              "Three years, and the posting is likely a skip",
+              "Six years, which is her total experience",
+              "Five years, the figure the posting asks for",
+              "'5+', with a note to explain at interview"
+            ],
+            "correctIndex": 0,
+            "hint": "The question names one tool.",
+            "why": "The drop-down asks about Spark, not her career. Three is the true figure. A required five means she does not meet a stated qualification, which the match score cannot override."
+          }
+        ]
+      }
+    }
+  ]
+}

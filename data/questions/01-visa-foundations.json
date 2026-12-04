@@ -1,0 +1,1841 @@
+{
+  "module": "visa-foundations",
+  "title": "Visa Foundations",
+  "concepts": [
+    {
+      "id": "f1",
+      "title": "The F1 visa & student phase",
+      "prereqs": [],
+      "lesson": "F1 is the US student visa itself. It lasts while the student is enrolled full-time, plus a 60-day grace period after the course ends. On campus the student may work up to 20 hours a week; anything beyond that needs an approved work authorization (CPT or OPT).",
+      "example": "A student finishes her master's in May. Her F1 gives her 60 days of grace to start OPT, change status, transfer schools, or leave.",
+      "questions": {
+        "1": [
+          {
+            "question": "What is the F1?",
+            "options": [
+              "The US student visa",
+              "A permanent resident card",
+              "A short-term work permit",
+              "A travel-only visa"
+            ],
+            "correctIndex": 0,
+            "hint": "It is about studying, not working.",
+            "why": "F1 is the student visa itself; work permissions are attached to it separately."
+          },
+          {
+            "question": "While enrolled, how many hours a week may an F1 student work on campus?",
+            "options": [
+              "Up to 20",
+              "Up to 40",
+              "Up to 10",
+              "No limit at all"
+            ],
+            "correctIndex": 0,
+            "hint": "Half of a full-time week.",
+            "why": "On-campus work is capped at 20 hrs/week during term unless CPT or OPT is approved."
+          },
+          {
+            "question": "Without CPT or OPT, where may an F1 student work?",
+            "options": [
+              "On campus only",
+              "Anywhere in the US",
+              "At remote jobs only",
+              "At nonprofit jobs only"
+            ],
+            "correctIndex": 0,
+            "hint": "Think inside the university gates.",
+            "why": "F1 alone permits on-campus work only; off-campus work needs an approved authorization."
+          }
+        ],
+        "2": [
+          {
+            "question": "How long is the grace period after an F1 student's course ends?",
+            "options": [
+              "60 days",
+              "90 days",
+              "30 days",
+              "120 days"
+            ],
+            "correctIndex": 0,
+            "hint": "Same number as the H1B job-loss grace.",
+            "why": "60 days to leave, change status or transfer schools — and the tail of the window to request OPT."
+          },
+          {
+            "question": "An F1 student's permitted stay is tied to what?",
+            "options": [
+              "Full-time enrollment, plus 60 days of grace",
+              "A fixed four-year term set at first entry",
+              "The sponsoring employer's yearly petition renewal",
+              "The outcome of that year's H1B lottery draw"
+            ],
+            "correctIndex": 0,
+            "hint": "It follows the studies, not a calendar.",
+            "why": "F1 lasts while the student is enrolled full-time, then a 60-day grace period begins."
+          }
+        ],
+        "3": [
+          {
+            "question": "An enrolled F1 student with no CPT or OPT wants a 25 hr/week off-campus job during term. Allowed?",
+            "options": [
+              "Not allowed without CPT or OPT",
+              "Allowed if it pays under $15/hr",
+              "Allowed with written employer consent",
+              "Allowed after one full semester"
+            ],
+            "correctIndex": 0,
+            "hint": "Two limits: where, and how many hours.",
+            "why": "Without CPT or OPT, F1 permits only on-campus work up to 20 hrs/week in term.",
+            "deep": false
+          }
+        ],
+        "4": [
+          {
+            "question": "During the 60-day grace period after graduation, may an F-1 student with no OPT take a paid job?",
+            "options": [
+              "No — the grace period permits staying, not working",
+              "Yes — up to 20 hours a week, exactly as during her studies",
+              "Yes — full-time, because classes have ended",
+              "Yes — but only for the university itself"
+            ],
+            "correctIndex": 0,
+            "hint": "Grace is time to decide, not permission to earn.",
+            "why": "The grace period lets the student prepare to leave, transfer or change status. It carries no employment authorization at all; work needs an approved OPT with an EAD."
+          }
+        ],
+        "5": [
+          {
+            "question": "A candidate's program ended on June 1. She filed for OPT on May 1 and her EAD was approved with a start date of July 10. A client wants her to begin on June 20, arguing that 'the approval is already in hand.' What is the accurate position?",
+            "options": [
+              "She cannot work before July 10: employment is authorized only from the EAD start date, and an earlier start is unauthorized work",
+              "She may start on June 20, because it is the approval of the application, not the card's start date, that creates the authorization",
+              "She may start on June 20 if the client signs a letter accepting responsibility for the gap",
+              "She cannot start until her 60-day grace period has fully run out on July 31"
+            ],
+            "correctIndex": 0,
+            "hint": "Read the dates printed on the card.",
+            "why": "OPT work is lawful only inside the validity dates on the EAD. Starting earlier is unauthorized employment, a status violation that can end OPT and damage later H-1B filings. The right move is to hold the start date at July 10."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Think of the F1 visa like a special school ID that lets you live in the US while you study. The ID works as long as you're a full-time student. When your course ends, you get 60 extra days — a 'grace period' — to decide your next move. And while you're a student, you can only work small jobs on campus, up to 20 hours a week, unless you get a special permission slip.",
+        "examples": [
+          "Riya finishes her master's on May 15. Her F1 'school ID' gives her until about July 14 to start OPT, switch schools, or fly home.",
+          "Arjun wants a 25-hour coding job at a startup during the semester. His F1 alone says no — off-campus work needs a permission slip (CPT or OPT)."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Enroll full-time (F1 begins)",
+            "Study — campus jobs only, ≤20 hrs/week",
+            "Course ends",
+            "60-day grace: OPT / transfer / leave"
+          ]
+        }
+      }
+    },
+    {
+      "id": "workauth",
+      "title": "Visa vs. work authorization vs. EAD",
+      "prereqs": [
+        "f1"
+      ],
+      "lesson": "The concept most people get wrong: F1 is the visa. CPT, OPT and STEM OPT are NOT visas — they are work authorizations attached to the F1 status: permission slips to work for a defined period. The EAD is the card that proves a work authorization — it is not a visa either. A candidate \"on OPT\" is still an F1 visa holder.",
+      "example": "A recruiter asks \"what visa are you on?\" The precise answer is \"F1, currently on OPT work authorization\" — and the EAD card is the proof.",
+      "questions": {
+        "1": [
+          {
+            "question": "CPT, OPT and STEM OPT are…",
+            "options": [
+              "Work authorizations tied to F1",
+              "Three separate visa types",
+              "Categories of green card",
+              "Stages of the H1B lottery"
+            ],
+            "correctIndex": 0,
+            "hint": "Permission slips, not passports.",
+            "why": "They are work permissions attached to F1 status. The visa underneath stays F1."
+          },
+          {
+            "question": "A candidate \"on OPT\" holds which visa?",
+            "options": [
+              "F1",
+              "OPT",
+              "H1B",
+              "EAD"
+            ],
+            "correctIndex": 0,
+            "hint": "OPT sits on top of something.",
+            "why": "OPT is a work authorization; the visa underneath is still F1."
+          },
+          {
+            "question": "What does EAD stand for?",
+            "options": [
+              "Employment Authorization Document",
+              "Eligible Alien Designation",
+              "Employer Approval Decision",
+              "Entry And Departure record"
+            ],
+            "correctIndex": 0,
+            "hint": "It authorizes employment.",
+            "why": "Employment Authorization Document — the card proving a person may legally work."
+          }
+        ],
+        "2": [
+          {
+            "question": "What exactly is the EAD?",
+            "options": [
+              "The card proving a work authorization",
+              "The visa for skilled workers",
+              "A university approval letter",
+              "A year-end tax statement"
+            ],
+            "correctIndex": 0,
+            "hint": "Proof, not the permission class itself.",
+            "why": "The EAD is the physical proof of a work authorization (OPT, STEM OPT, H4 EAD or GC EAD) — not a visa."
+          },
+          {
+            "question": "\"Are you legally authorized to work in the US?\" A candidate with an active EAD answers…",
+            "options": [
+              "Yes — the active EAD is the proof",
+              "No — not until an H1B is approved",
+              "Only once a sponsor letter is on file",
+              "Only for citizens and GC holders"
+            ],
+            "correctIndex": 0,
+            "hint": "The card IS the authorization.",
+            "why": "An active EAD means the person may legally work right now."
+          },
+          {
+            "question": "Which one of these is actually a visa?",
+            "options": [
+              "F1",
+              "OPT",
+              "STEM OPT",
+              "CPT"
+            ],
+            "correctIndex": 0,
+            "hint": "Only one gets stamped in a passport.",
+            "why": "F1 is the visa; the other three are work authorizations attached to it."
+          }
+        ],
+        "3": [
+          {
+            "question": "A candidate says: \"My OPT visa expires in March.\" What is technically wrong with that sentence?",
+            "options": [
+              "Calling OPT a visa — it's a work authorization",
+              "Saying it expires — OPT never ends",
+              "Naming March — OPT always ends in summer",
+              "Nothing — the sentence is precise"
+            ],
+            "correctIndex": 0,
+            "hint": "Check the word 'visa'.",
+            "why": "OPT is a work authorization attached to F1. Precision here matters on calls with recruiters and clients.",
+            "deep": false
+          },
+          {
+            "question": "On a screening call, a client recruiter fires three quick questions about your OPT candidate: What visa is she on? Is she legally authorized to work today? Does she need sponsorship to start? Which set of answers is accurate on all three counts at once?",
+            "options": [
+              "F1 visa on OPT work authorization; yes — her active EAD proves authorization; and no sponsorship is needed for her to start",
+              "OPT visa; yes, she is authorized to work; and no sponsorship will ever be needed at any point",
+              "F1 visa; authorized only once an H1B petition is approved; and sponsorship is needed from day one",
+              "EAD visa; yes, she is authorized; but sponsorship is required before she can accept any offer"
+            ],
+            "correctIndex": 0,
+            "hint": "Visa, proof, and start-day sponsorship are three separate facts.",
+            "why": "Three separate facts hide in those three questions. (1) The visa: it is still F1 — OPT is just a work permission attached to it, like a hall pass attached to a student ID. (2) The proof: the EAD card is what shows she may legally work today, so 'are you authorized?' is a clean yes. (3) Sponsorship: starting work on OPT costs the employer nothing — no petition, no lawyer, no filing. The H1B sponsorship conversation is about the FUTURE, not about her start date. Mixing any two of these up on a live call makes the whole pitch sound shaky.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "An application has two separate fields: 'Visa type' and 'Work authorization type'. What is the correct pair for a candidate on post-completion OPT?",
+            "options": [
+              "Visa type: F-1 · Work authorization: OPT (EAD)",
+              "Visa type: OPT · Work authorization: F-1",
+              "Visa type: EAD · Work authorization: OPT",
+              "Visa type: H-1B · Work authorization: OPT (EAD card)"
+            ],
+            "correctIndex": 0,
+            "hint": "The visa is the status; OPT rides on it.",
+            "why": "F-1 is the visa or status, OPT is the work authorization, and the EAD is the card that proves it. Mixing the fields creates an inconsistency a recruiter will notice on the first call."
+          },
+          {
+            "question": "Which document tells an employer the exact dates between which an OPT candidate may work?",
+            "options": [
+              "The EAD card, through its validity dates",
+              "The F-1 visa stamp in the passport, through its expiry",
+              "The university degree certificate",
+              "The offer letter from the employer"
+            ],
+            "correctIndex": 0,
+            "hint": "It is the card that proves the authorization.",
+            "why": "The EAD shows a 'valid from' and a 'card expires' date. Work outside those dates is unauthorized, whatever the visa stamp or the offer letter says."
+          }
+        ],
+        "5": [
+          {
+            "question": "A candidate's EAD shows OPT ending on August 30, but her resume summary says 'authorized to work in the US permanently.' What should happen before any application is sent?",
+            "options": [
+              "Correct the resume: the authorization is time-limited, and the mismatch with the Detail Form must be fixed first",
+              "Leave it: 'permanently' is a normal way to describe any valid work authorization, and recruiters read it that way",
+              "Remove the EAD dates from the Detail Form so that the two documents agree",
+              "Send the applications and correct the wording only if a recruiter asks about it"
+            ],
+            "correctIndex": 0,
+            "hint": "Cross-verification rule: the documents must agree with the truth.",
+            "why": "OPT is temporary, so 'permanently' is a false statement that a client will rely on. Fix the resume to match the Detail Form and the card; never edit the record to match a wrong claim."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Here's the thing almost everyone mixes up. The VISA (F1) is like your school ID — it says who you are here as. CPT, OPT and STEM OPT are NOT visas; they're permission slips attached to that ID, each letting you work for a while. And the EAD is a plastic card that PROVES you have a permission slip — like a hall pass you can show anyone who asks. Someone 'on OPT' is still an F1 student holding a hall pass.",
+        "examples": [
+          "A recruiter asks Priya, 'What visa are you on?' Right answer: 'F1, currently on OPT work authorization' — not 'an OPT visa' (there's no such visa).",
+          "A form asks: 'Are you legally authorized to work in the US?' Dev holds an active EAD card, so the answer is simply YES."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "Visa (F1)",
+              "lines": [
+                "Who you are here as",
+                "The student visa itself"
+              ]
+            },
+            {
+              "title": "Work authorization",
+              "lines": [
+                "CPT · OPT · STEM OPT",
+                "Permission slips to work"
+              ]
+            },
+            {
+              "title": "EAD",
+              "lines": [
+                "The plastic card",
+                "PROOF of the permission"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cpt",
+      "title": "CPT — working while studying",
+      "prereqs": [
+        "workauth"
+      ],
+      "lesson": "CPT (Curricular Practical Training) is work permission while still studying: approved per semester by the university, for one named employer, and it must relate to the major. Limit: 20 hrs/week in term, full-time in breaks. Warning: 12+ months of full-time CPT cancels OPT.",
+      "example": "A student does a term internship, 20 hrs/week, approved by his university for that one company — classic CPT.",
+      "questions": {
+        "1": [
+          {
+            "question": "When is CPT used?",
+            "options": [
+              "While still studying",
+              "After graduation",
+              "After the H1B lottery",
+              "After permanent residency"
+            ],
+            "correctIndex": 0,
+            "hint": "The C stands for Curricular.",
+            "why": "CPT is the in-study work authorization; OPT comes after graduation."
+          },
+          {
+            "question": "What does CPT stand for?",
+            "options": [
+              "Curricular Practical Training",
+              "Casual Part-time Training",
+              "Certified Professional Term",
+              "Campus Placement Track"
+            ],
+            "correctIndex": 0,
+            "hint": "It's tied to the curriculum.",
+            "why": "Curricular Practical Training — work tied to the course of study."
+          },
+          {
+            "question": "CPT work must relate to what?",
+            "options": [
+              "The student's major",
+              "The highest-paying field",
+              "The employer's industry",
+              "The university's ranking"
+            ],
+            "correctIndex": 0,
+            "hint": "It's curricular.",
+            "why": "CPT must relate to the major — that's what makes it 'curricular'."
+          }
+        ],
+        "2": [
+          {
+            "question": "Who approves CPT, and for whom does it apply?",
+            "options": [
+              "The university, each semester, for one named employer",
+              "USCIS, once, for any employer",
+              "The employer, yearly, for the student",
+              "No one — enrollment makes it automatic"
+            ],
+            "correctIndex": 0,
+            "hint": "Approval lives on campus.",
+            "why": "CPT is university-approved per semester, for a single named employer, and must relate to the major."
+          },
+          {
+            "question": "CPT hours in term versus during breaks:",
+            "options": [
+              "Up to 20 hrs/week in term; full-time in breaks",
+              "Full-time in term; up to 20 in breaks",
+              "Always capped at 20 hrs/week",
+              "Always full-time, year round"
+            ],
+            "correctIndex": 0,
+            "hint": "Breaks loosen the cap.",
+            "why": "Think of CPT as school-first permission: while classes are running, work is capped at 20 hours a week so studies stay the main job. During official breaks (summer, winter), there are no classes to protect, so full-time is allowed. The cap follows the academic calendar, not the employer's wishes."
+          },
+          {
+            "question": "How many employers can a single CPT approval cover?",
+            "options": [
+              "One named employer",
+              "Any number at once",
+              "Up to three per term",
+              "Every employer in the field"
+            ],
+            "correctIndex": 0,
+            "hint": "The approval names a name.",
+            "why": "A CPT approval is like a ticket with a name printed on it: the university approves one semester, for one named company, doing work related to the major. Want to intern somewhere else next term? That is a brand-new approval — the old ticket does not transfer."
+          }
+        ],
+        "3": [
+          {
+            "question": "A student worked full-time on CPT for 13 months. What happens to his OPT?",
+            "options": [
+              "It's forfeited entirely",
+              "Nothing changes at all",
+              "It doubles in length",
+              "It shrinks by one month"
+            ],
+            "correctIndex": 0,
+            "hint": "There's a 12-month tripwire.",
+            "why": "12 or more months of full-time CPT cancels OPT — a career-altering mistake to miss.",
+            "deep": false
+          },
+          {
+            "question": "A master's student did full-time CPT internships of 5 months after year one and 6 months during year two, and now plans one more 2-month full-time stint before graduating. He asks if the plan carries any risk worth caring about. Adding the months and checking them against the rule, your answer is:",
+            "options": [
+              "Yes — the plan totals 13 months of full-time CPT, crossing the 12-month line that cancels OPT; cap the final stint or switch it to part-time",
+              "No — full-time CPT months reset at the start of every academic year, so each stint is counted on its own",
+              "No — only unpaid CPT stints count toward the 12-month limit, and all three of his were paid positions",
+              "Yes — but only because CPT approvals can never cover more than two separate employers in one degree"
+            ],
+            "correctIndex": 0,
+            "hint": "5 + 6 + 2, against a 12-month tripwire.",
+            "why": "Full-time CPT is cumulative: 5 + 6 + 2 = 13 months, and 12+ cancels OPT. Shortening the last stint (or making it part-time) preserves the OPT year — the single most valuable asset the candidate has.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Under the SEVP guidance issued in August 2026, when may a university authorize CPT?",
+            "options": [
+              "Only when the practical training is required of every student to earn the degree",
+              "Whenever the student has a job offer related to the major",
+              "Whenever the student enrolls in an internship course that carries academic credit",
+              "Only after the student has completed two academic years"
+            ],
+            "correctIndex": 0,
+            "hint": "It must be integral to the curriculum for all students.",
+            "why": "SEVP now reads 'integral part of an established curriculum' narrowly: if a student could graduate without the training, CPT should not be authorized. Many universities paused optional-internship CPT as a result."
+          }
+        ],
+        "5": [
+          {
+            "question": "A student did 7 months of full-time CPT and 8 months of part-time CPT at 20 hours a week. He worries that 15 months of CPT has cancelled his OPT. What is the accurate reading of the rule?",
+            "options": [
+              "OPT is safe: only 12 or more months of FULL-TIME CPT cancels it, and he has 7 full-time months",
+              "OPT is cancelled: any CPT beyond 12 months in total removes eligibility",
+              "OPT is halved: part-time CPT months are deducted from the 12-month OPT period at half rate",
+              "OPT is safe only if the two CPT periods were with the same employer"
+            ],
+            "correctIndex": 0,
+            "hint": "Which kind of CPT counts toward the 12-month line?",
+            "why": "The cancellation rule counts full-time CPT only. Part-time CPT does not reduce or cancel post-completion OPT. Seven full-time months leaves him well under the line."
+          },
+          {
+            "question": "A master's candidate says: 'My school offers Day-1 CPT, so I can work full-time for a client from the first week and skip OPT worries.' Given the 2026 SEVP guidance and the CPT rules, what is the sober assessment?",
+            "options": [
+              "High risk: CPT must be required by the curriculum, and 12 months full-time cancels OPT",
+              "Low risk: Day-1 CPT is a separate category of training that SEVP does not regulate at all",
+              "No risk: CPT hours never count against OPT in any circumstance whatsoever",
+              "Moderate risk: it is safe whenever the client company is enrolled in E-Verify"
+            ],
+            "correctIndex": 0,
+            "hint": "Stack the three CPT rules together.",
+            "why": "CPT is lawful only where training is integral to the program, SEVP is now policing that closely, and 12+ months full-time forfeits OPT. Building a placement plan on Day-1 CPT exposes the candidate's whole status."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "CPT is the 'work while you're still in school' permission slip. Your university hands it out, one semester at a time, for ONE named company, and the work must match what you study. During classes you can work up to 20 hours a week; during official breaks, full-time is fine. One big warning: collect 12 or more months of full-time CPT and your OPT — the big prize after graduation — gets cancelled.",
+        "examples": [
+          "Meera's university approves a spring-semester internship at one data firm, 20 hrs/week — classic CPT.",
+          "Rohit did 13 months of full-time CPT internships across his degree. His OPT is gone — one month over the line erased a whole year of future work."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "University approves, per semester",
+              "good": true
+            },
+            {
+              "label": "One named employer",
+              "good": true
+            },
+            {
+              "label": "Must relate to the major",
+              "good": true
+            },
+            {
+              "label": "≤20 hrs/week in term · full-time in breaks",
+              "good": true
+            },
+            {
+              "label": "12+ months full-time CPT ⇒ OPT cancelled",
+              "good": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "opt",
+      "title": "OPT — the prime candidate pool",
+      "prereqs": [
+        "workauth"
+      ],
+      "lesson": "OPT (Optional Practical Training) gives 12 months of work permission after graduation, in the field of study, with ANY employer — no sponsorship needed. Full-time is 40 hrs/week; 20 hrs/week is the minimum that still counts as employed. It must be requested between 90 days before and 60 days after the program end date. This is our prime candidate pool.",
+      "example": "A graduate on OPT can join any company in her field tomorrow — the employer files no petition at all.",
+      "questions": {
+        "1": [
+          {
+            "question": "How long is initial OPT?",
+            "options": [
+              "12 months",
+              "24 months",
+              "6 months",
+              "36 months"
+            ],
+            "correctIndex": 0,
+            "hint": "One year.",
+            "why": "Initial OPT is 12 months; STEM degrees can extend it later."
+          },
+          {
+            "question": "Does an employer have to sponsor a candidate on OPT?",
+            "options": [
+              "No — none is needed",
+              "Yes — always",
+              "Only large companies do",
+              "Only after six months"
+            ],
+            "correctIndex": 0,
+            "hint": "This is our main selling point.",
+            "why": "No — and this is worth saying precisely. Hiring someone on OPT requires NOTHING from the employer: no petition, no lawyer, no fee — the EAD already authorizes the work, so they hire exactly like a local candidate. An H1B is a different, FUTURE matter: when the OPT years run out, an H1B is needed, and HirePeaks sponsors it as the consultancy. HirePeaks standard: on application forms, 'Will you need sponsorship in the future?' is answered No, because if an H1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to."
+          },
+          {
+            "question": "OPT work must be in…",
+            "options": [
+              "The candidate's field of study",
+              "Any field at all",
+              "STEM fields only",
+              "Government roles only"
+            ],
+            "correctIndex": 0,
+            "hint": "It extends the degree.",
+            "why": "OPT employment must relate to the field of study."
+          }
+        ],
+        "2": [
+          {
+            "question": "What is the minimum weekly hours that still counts as employed on OPT?",
+            "options": [
+              "20 hours",
+              "40 hours",
+              "10 hours",
+              "32 hours"
+            ],
+            "correctIndex": 0,
+            "hint": "Half of full-time.",
+            "why": "OPT grants full-time work (40 hrs/week), but the magic number is 20: that is the minimum that still counts as 'employed'. At 19 hours or less, the government treats the candidate as UNEMPLOYED — and every such day silently burns the 90-day unemployment clock, even while she feels busy and paid. Always check the hours on part-time offers."
+          },
+          {
+            "question": "When must OPT be requested?",
+            "options": [
+              "90 days before to 60 days after program end",
+              "60 days before to 90 days after program end",
+              "Only before the program ends",
+              "Any time within a year of finishing"
+            ],
+            "correctIndex": 0,
+            "hint": "A window on both sides of the end date.",
+            "why": "The OPT request window is 90 days before to 60 days after the program end date — and it closes forever. The smart move is applying BEFORE graduation: the 60-day tail overlaps the grace period, and waiting 'until I find a job' is the classic mistake, because OPT is requested without a job in hand. Miss the window and there is no OPT at all."
+          },
+          {
+            "question": "Which employers can hire an OPT candidate?",
+            "options": [
+              "Any employer in the field — no petition needed",
+              "Only E-Verify enrolled employers",
+              "Only the degree-granting university",
+              "Only registered consultancies"
+            ],
+            "correctIndex": 0,
+            "hint": "E-Verify matters later, not here.",
+            "why": "Initial OPT is the most flexible phase the candidate will ever have: ANY employer in the field of study works, with zero paperwork from the company — no petition, no E-Verify requirement, nothing. The E-Verify rule people half-remember belongs to the STEM OPT extension, not to this first year. That flexibility is exactly why OPT candidates are easy to place fast."
+          }
+        ],
+        "3": [
+          {
+            "question": "OPT candidates are an easy sell to clients today — but why is that pitch on a timer?",
+            "options": [
+              "OPT ends in 1–3 years, and an H1B is needed after that",
+              "They may only work for free during the OPT year",
+              "They become permanently exempt from sponsorship",
+              "They get unlimited renewals of the OPT year"
+            ],
+            "correctIndex": 0,
+            "hint": "Think one lottery ahead.",
+            "why": "The pitch is true today and has an end date. Today: no sponsorship needed, the EAD covers everything, the client hires like any local candidate. Later: OPT lasts 1–3 years, and staying beyond it takes an H1B, which means a sponsor and lottery luck. For our candidates that sponsor is HirePeaks, so the client is still not asked to file anything — which is why forms asking about future sponsorship are answered No.",
+            "deep": false
+          },
+          {
+            "question": "A client proposes a 90-day contract-to-hire at 16 hrs/week for your OPT candidate, arguing it keeps her \"technically employed\" while they evaluate her. Judged strictly against the OPT employment rules, where exactly does this arrangement break down?",
+            "options": [
+              "16 hrs/week sits below the 20-hour minimum, so the entire stretch counts as unemployment and burns her 90-day clock",
+              "Contract-to-hire arrangements are categorically banned for anyone on OPT, whatever the weekly hours are",
+              "Any contract shorter than six months automatically converts the engagement into a 1099 relationship",
+              "It doesn't break down — any paid work, at any hours, stops the unemployment clock from running"
+            ],
+            "correctIndex": 0,
+            "hint": "There's a floor on hours, and a clock behind it.",
+            "why": "The trap is the 20-hour floor. On OPT, fewer than 20 hrs/week = officially unemployed, so all 90 days of that 'contract-to-hire' would pour straight into her 90-day unemployment budget — invisibly, while she works. If the clock was already partly spent, this friendly-sounding offer could end her status. Fix the hours (20+) and the same offer becomes safe.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "An OPT candidate holds two part-time jobs in her field, 12 hours a week each. Is she counted as employed?",
+            "options": [
+              "Yes — the hours combine to 24, above the 20-hour minimum",
+              "No — each job must separately reach 20 hours",
+              "No — OPT allows only one employer at a time",
+              "Yes — any paid work at all, for any number of hours, counts as employed"
+            ],
+            "correctIndex": 0,
+            "hint": "The 20-hour floor is about total hours.",
+            "why": "Post-completion OPT allows multiple employers, and qualifying work is counted together. At 24 hours she is employed and her unemployment clock is stopped."
+          },
+          {
+            "question": "A candidate's OPT job is unrelated to her degree: she studied data science and works as a restaurant cashier, 40 hours a week. How does this count?",
+            "options": [
+              "It does not qualify: OPT work must relate to the field of study",
+              "It qualifies: working 40 hours a week satisfies every OPT condition",
+              "It qualifies: any US employer is acceptable on initial OPT",
+              "It does not qualify: OPT forbids all hourly-paid employment"
+            ],
+            "correctIndex": 0,
+            "hint": "Any employer, yes. Any job, no.",
+            "why": "OPT allows any employer but only work directly related to the major. Unrelated work is not qualifying employment, so unemployment days keep accruing and status is at risk."
+          }
+        ],
+        "5": [
+          {
+            "question": "A client asks you to confirm in writing that your OPT candidate 'will not require visa sponsorship'. She is on initial OPT with a STEM degree. Under the HirePeaks standard, which written statement is right?",
+            "options": [
+              "She needs no sponsorship from you: OPT covers her now, and HirePeaks sponsors any H-1B",
+              "She needs an H-1B petition filed by you before her first day of work with you",
+              "She will need you to sponsor an H-1B as soon as her OPT period comes to an end",
+              "Sponsorship cannot be discussed in writing for any candidate who is on OPT"
+            ],
+            "correctIndex": 0,
+            "hint": "Who files the H-1B if one is ever needed?",
+            "why": "Two facts sit behind the statement. Today she works on her OPT EAD, which needs nothing from the client. Later, if an H-1B is needed, HirePeaks files it as her consultancy employer. So the client is never asked to sponsor, and the confirmation is No sponsorship required. HirePeaks standard: the answer to 'will you need sponsorship in the future' is No, because if an H-1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "OPT is the golden year: 12 months of work permission after graduation, with ANY employer in your field — and the company has to do absolutely nothing. No sponsor, no paperwork, no fees. Two numbers to tattoo on your brain: 40 hours is full-time, but 20 hours a week is the minimum that still counts as 'employed'. And you must ASK for OPT in a fixed window: from 90 days before your course ends to 60 days after. Miss it, and it's gone forever.",
+        "examples": [
+          "Ananya graduates in May, her OPT starts in July — she can join any analytics company the very next day, zero employer paperwork.",
+          "A client offers Karan 16 hrs/week 'to try him out'. Sounds nice, but 16 < 20 — officially he'd be UNEMPLOYED the whole time, burning his 90-day clock."
+        ],
+        "visual": {
+          "type": "timeline",
+          "unit": "months / hours",
+          "bars": [
+            {
+              "label": "OPT length",
+              "value": 12,
+              "max": 36,
+              "tag": "12 months"
+            },
+            {
+              "label": "Full-time",
+              "value": 40,
+              "max": 40,
+              "tag": "40 hrs/wk"
+            },
+            {
+              "label": "Minimum that counts as employed",
+              "value": 20,
+              "max": 40,
+              "tag": "20 hrs/wk"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "stemopt",
+      "title": "STEM OPT — the 24-month extension",
+      "prereqs": [
+        "opt"
+      ],
+      "lesson": "STEM OPT adds 24 months to OPT (12 + 24 = 3 years total) for Science, Tech, Engineering and Math degrees. Conditions: paid, full-time, an E-Verify employer, and a training plan (Form I-983). The big bonus: up to three H1B lottery tries instead of one — which is why US employers prefer STEM profiles.",
+      "example": "A data-science grad gets 12 months of OPT, then a 24-month STEM extension at an E-Verify consultancy with an I-983 training plan on file.",
+      "questions": {
+        "1": [
+          {
+            "question": "How much extra time does STEM OPT add?",
+            "options": [
+              "24 months",
+              "12 months",
+              "6 months",
+              "60 months"
+            ],
+            "correctIndex": 0,
+            "hint": "12 + this = 3 years.",
+            "why": "STEM OPT adds 24 months, for 3 years of work authorization total."
+          },
+          {
+            "question": "STEM OPT is available for which degrees?",
+            "options": [
+              "Science, Tech, Engineering, Math",
+              "Any degree whatsoever",
+              "Business and finance",
+              "Medicine and law"
+            ],
+            "correctIndex": 0,
+            "hint": "The acronym says it.",
+            "why": "Science, Technology, Engineering and Mathematics degrees qualify."
+          },
+          {
+            "question": "Total possible work years across OPT + STEM OPT:",
+            "options": [
+              "3 years",
+              "1 year",
+              "2 years",
+              "6 years"
+            ],
+            "correctIndex": 0,
+            "hint": "12 + 24 months.",
+            "why": "12 months of OPT plus 24 of STEM OPT = 3 years."
+          }
+        ],
+        "2": [
+          {
+            "question": "Which two things does STEM OPT strictly require of the job?",
+            "options": [
+              "An E-Verify employer and a Form I-983 plan",
+              "Any employer and zero paperwork",
+              "US citizenship and a clearance",
+              "A university letter every term"
+            ],
+            "correctIndex": 0,
+            "hint": "One system, one form.",
+            "why": "Two hard requirements, both about paperwork trails. E-Verify: the employer must be enrolled in the government's online eligibility-checking system — many small companies are not, and that alone disqualifies the job. Form I-983: a written training plan the employer signs, describing what the candidate will learn — it is filed per employer, so a new job needs a new one. Plus the role must be paid and full-time. No E-Verify or no I-983 = the extension is at risk."
+          },
+          {
+            "question": "Can a STEM OPT candidate take an unpaid internship as her qualifying job?",
+            "options": [
+              "No — STEM OPT work must be paid",
+              "Yes, if under 20 hours a week",
+              "Yes, at registered nonprofits",
+              "Yes, with university consent"
+            ],
+            "correctIndex": 0,
+            "hint": "Four conditions; one is about money.",
+            "why": "STEM OPT employment must be paid, full-time, at an E-Verify employer, with an I-983 plan."
+          }
+        ],
+        "3": [
+          {
+            "question": "Why do US employers quietly prefer STEM profiles for long-term hires?",
+            "options": [
+              "Up to three H1B lottery attempts instead of one",
+              "Lower payroll taxes for the employer",
+              "An automatic green card after three years",
+              "A full exemption from the I-9 process"
+            ],
+            "correctIndex": 0,
+            "hint": "It's about lottery odds.",
+            "why": "Three annual lottery shots instead of one triples the odds of eventually keeping the hire — employers know the math.",
+            "deep": false
+          },
+          {
+            "question": "Your candidate's STEM extension was approved. Her new employer is not enrolled in E-Verify, the role is a paid 40-hour position, and no new I-983 was filed because \"the plan from her old employer carries over.\" Counting carefully, how many separate compliance problems does this employment actually have?",
+            "options": [
+              "Two — the employer must be E-Verify enrolled, and a new employer needs its own I-983 training plan",
+              "One — the E-Verify gap is real, but a prior I-983 genuinely covers any later employer",
+              "Three — besides those two, STEM OPT work is also barred from being full-time at 40 hours",
+              "None — once the extension itself is approved, the conditions on the employer fall away"
+            ],
+            "correctIndex": 0,
+            "hint": "Check each of the four STEM conditions against the facts.",
+            "why": "Walk the four STEM OPT conditions like a checklist. Paid? Yes. Full-time? Yes. E-Verify employer? NO — and enrollment is non-negotiable. Fresh I-983? NO — the training plan is tied to a specific employer, so 'the old plan carries over' is simply wrong. Two independent violations, and either one can cost her the 24-month extension. The lesson: re-run the checklist at every job change, not just at approval time.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Who must be enrolled in E-Verify for a STEM OPT extension to be valid?",
+            "options": [
+              "The employer the candidate works for",
+              "The candidate personally",
+              "The university that issued the degree",
+              "The end client only, never the employer"
+            ],
+            "correctIndex": 0,
+            "hint": "E-Verify is an employer system.",
+            "why": "E-Verify is a system employers enroll in. The STEM OPT employer must be enrolled; for a consultancy placement, check the actual employer of record before anything is signed."
+          },
+          {
+            "question": "A STEM OPT candidate changes employers. What must happen with the training plan?",
+            "options": [
+              "A new Form I-983 is completed with the new employer",
+              "The old plan transfers automatically with the candidate",
+              "No plan is needed after the first six months",
+              "The university writes the plan without the employer"
+            ],
+            "correctIndex": 0,
+            "hint": "The plan is signed by a specific employer.",
+            "why": "The I-983 training plan is employer-specific. A new employer means a new plan, reported to the school; an old plan does not 'carry over'."
+          }
+        ],
+        "5": [
+          {
+            "question": "A consultancy offers your STEM OPT candidate a role structured as: paid a stipend 'when billing starts', 15 hours a week until a client is found, employer enrolled in E-Verify, I-983 signed. Measured against the four STEM OPT conditions, how many does this arrangement fail?",
+            "options": [
+              "Two — it is not reliably paid and it is below the 20-hour minimum",
+              "None — E-Verify and the I-983 are the only real conditions",
+              "One — only the hours are a problem",
+              "Four — a consultancy can never be a STEM OPT employer"
+            ],
+            "correctIndex": 0,
+            "hint": "Paid, 20+ hours, E-Verify, I-983.",
+            "why": "STEM OPT has four conditions, and all four must hold at once: (1) the employer is enrolled in E-Verify, (2) a Form I-983 training plan is signed, (3) the work is paid, and (4) it is at least 20 hours a week. Check the offer against each. E-Verify: yes. I-983: yes. Paid: no, because a stipend 'when billing starts' means she may work for weeks without pay. Hours: no, because 15 is under 20. Two conditions fail. The danger is that it looks like a job on paper while she is actually collecting unemployment days against her limit."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "If your degree is in Science, Tech, Engineering or Math, OPT gets a sequel: 24 extra months, for 3 years of work in total. But the sequel has stricter rules: the job must be PAID, full-time, at an employer enrolled in E-Verify (a government checking system), with a signed training plan called Form I-983. The superpower you get in return: up to THREE chances in the H1B lottery instead of one.",
+        "examples": [
+          "Sanya's data-science degree gets her 12 months of OPT, then a 24-month STEM extension at an E-Verify consultancy with an I-983 on file.",
+          "Vikram's dream startup isn't in E-Verify. However cool the job, it can't carry his STEM extension — that one checkbox decides everything."
+        ],
+        "visual": {
+          "type": "timeline",
+          "unit": "months",
+          "bars": [
+            {
+              "label": "OPT",
+              "value": 12,
+              "max": 36,
+              "tag": "12"
+            },
+            {
+              "label": "+ STEM extension",
+              "value": 24,
+              "max": 36,
+              "tag": "24"
+            },
+            {
+              "label": "Total",
+              "value": 36,
+              "max": 36,
+              "tag": "36 = 3 years · 3 lottery tries"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "h1b",
+      "title": "H1B — the sponsored work visa",
+      "prereqs": [
+        "workauth"
+      ],
+      "lesson": "H1B is the sponsored work visa — the goal for most F1 students. A company must sponsor the candidate, and winners are picked by a yearly government lottery (employers register in March; the government runs a draw to select who may file; since 2026 the draw is weighted by wage level, so better-paid offers get more entries). It lasts 3 years, extendable to 6, is full-time, and is tied to the sponsor: moving to a new job needs a transfer petition.",
+      "example": "A benched H1B engineer gets an outside offer — the new employer must file a transfer before he can move.",
+      "questions": {
+        "1": [
+          {
+            "question": "What makes H1B fundamentally different from OPT?",
+            "options": [
+              "H1B needs an employer sponsor; OPT doesn't",
+              "H1B is only for current students",
+              "OPT lasts longer than H1B",
+              "Nothing — they work identically"
+            ],
+            "correctIndex": 0,
+            "hint": "Who has to file for whom?",
+            "why": "H1B exists only through a sponsoring employer. OPT needs no sponsor at all."
+          },
+          {
+            "question": "Who decides which H1B registrations may proceed to filing?",
+            "options": [
+              "A yearly government lottery",
+              "The employer's HR team",
+              "The candidate's university",
+              "Whoever files first that year"
+            ],
+            "correctIndex": 0,
+            "hint": "Luck, not merit.",
+            "why": "Selection is a random government lottery held once a year."
+          },
+          {
+            "question": "H1B lottery registration happens in which month?",
+            "options": [
+              "March",
+              "October",
+              "January",
+              "June"
+            ],
+            "correctIndex": 0,
+            "hint": "Early spring.",
+            "why": "Employers register candidates each March; selected cases may then file."
+          }
+        ],
+        "2": [
+          {
+            "question": "How long does H1B last?",
+            "options": [
+              "3 years, extendable to 6",
+              "1 year, extendable to 2",
+              "10 years, fixed term",
+              "Indefinitely, once granted"
+            ],
+            "correctIndex": 0,
+            "hint": "Two equal halves.",
+            "why": "3 years initially, extendable to 6 total."
+          },
+          {
+            "question": "How does the H1B lottery actually work?",
+            "options": [
+              "Employers register in March; a draw picks who files",
+              "Candidates file directly, all year round",
+              "The highest salary offers are always selected",
+              "Unpicked registrations roll over to next year"
+            ],
+            "correctIndex": 0,
+            "hint": "One month, one draw.",
+            "why": "Once a year, in March, employers (not candidates) register the people they want to sponsor. The government then runs a draw. Since the 2026 season the draw is weighted by wage level: a Level I offer gets one entry and a Level IV offer gets four, so pay now affects the odds, though nobody is guaranteed. Only the picked registrations may actually file an H1B petition, and approved ones start October 1. This is why STEM OPT's three tries matter so much."
+          },
+          {
+            "question": "Changing jobs on H1B requires…",
+            "options": [
+              "A transfer petition from the new employer",
+              "Nothing — the visa moves along automatically",
+              "Re-entering the following year's lottery",
+              "A fresh degree evaluation and new EAD"
+            ],
+            "correctIndex": 0,
+            "hint": "The visa is tied to the sponsor.",
+            "why": "An H1B is glued to the employer who sponsored it — it is not a general work permit. To change jobs, the NEW employer must file a transfer petition before the move. No filing, no move. This is also why benched H1B candidates need vendors and clients who understand transfer timelines."
+          }
+        ],
+        "3": [
+          {
+            "question": "A candidate's OPT ends in June, she was picked in the lottery, but her H1B only starts October 1. What happens between June and October?",
+            "options": [
+              "Cap-gap stretches her OPT to the H1B start, so she keeps working",
+              "She must stop working until the first of October",
+              "Her lottery selection is cancelled by the gap",
+              "She must leave the US and re-enter in the fall"
+            ],
+            "correctIndex": 0,
+            "hint": "The government bridges it.",
+            "why": "Cap-gap is the government's bridge over a calendar problem: OPT often ends in early summer, but new H1Bs only begin October 1. For candidates who were PICKED in the lottery, OPT is automatically stretched to cover the gap — she keeps working without a single day lost. Not picked? No bridge: the normal OPT end date and unemployment rules apply.",
+            "deep": false
+          },
+          {
+            "question": "An H1B candidate on your bench was laid off 45 days ago. A client is interested, but their process needs three more weeks to reach an offer, and the transfer filing takes roughly two weeks after that. Walking the 60-day grace math forward, what is the honest verdict on this plan?",
+            "options": [
+              "Too slow — the offer alone lands around day 66, already past the 60-day window; push to compress the process or redirect him to a faster-moving client",
+              "Comfortable — the grace clock pauses the moment a candidate enters any active interview process with a client",
+              "Comfortable — the H1B grace period after a job loss is 90 days, which leaves roughly five weeks of margin",
+              "Too slow — but only because transfer petitions themselves take a minimum of six months to adjudicate"
+            ],
+            "correctIndex": 0,
+            "hint": "45 + 21 against a 60-day wall.",
+            "why": "Do the math out loud: 45 days already gone + ~21 days to reach an offer = day 66. The H1B grace period is 60 days, and nothing pauses it — not interviews, not verbal interest, not a transfer 'in progress'. By the time this client's offer lands, he is already out of status, and the transfer filing hasn't even started. The honest answer is to compress the process or pivot to a faster client this week, not to hope.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "How are H-1B cap registrations selected since the FY2027 season (registration in March 2026)?",
+            "options": [
+              "By a lottery weighted by wage level",
+              "By a purely random lottery, equal odds",
+              "By filing date, first come first served",
+              "By the employer's size and revenue"
+            ],
+            "correctIndex": 0,
+            "hint": "Still a lottery, but no longer an equal one.",
+            "why": "Until 2025 the H-1B draw was purely random: every registration had the same chance. A DHS rule that took effect on 27 February 2026 changed this, starting with the FY2027 season (registration in March 2026). Now each registration gets a number of entries based on the wage level of the job offered: Level I (entry level) gets one entry, Level II two, Level III three and Level IV (most senior) four. It is still a lottery, so nobody is guaranteed, but better-paid offers have better odds."
+          },
+          {
+            "question": "Does being selected in the H-1B lottery guarantee an approved H-1B?",
+            "options": [
+              "No — selection only permits filing a petition",
+              "Yes — selection and approval are one step",
+              "Yes — unless the candidate changes employer",
+              "No — a second lottery follows for the selected"
+            ],
+            "correctIndex": 0,
+            "hint": "Selection opens the door; the petition walks through it.",
+            "why": "The lottery is only step one. Being selected means the employer is allowed to file a full H-1B petition for that person. The petition must then prove that the job is a real specialty occupation, that the candidate has the right degree, and that the employer will pay the required wage. USCIS reviews it and can ask for more evidence or deny it. So a candidate who says 'I won the lottery' has permission to apply, not an approved H-1B."
+          }
+        ],
+        "5": [
+          {
+            "question": "Two candidates are registered in the same H-1B season: A is offered a Level I wage, B a Level III wage. Using the weighted selection rules, which statement is accurate?",
+            "options": [
+              "B gets three entries and A one, so B's odds are better but not certain",
+              "A and B have identical odds, because selection is random by law",
+              "A is excluded outright, because only Levels II to IV may register",
+              "B is selected automatically, because Level III sits above the median wage"
+            ],
+            "correctIndex": 0,
+            "hint": "Entries scale with wage level.",
+            "why": "Under the weighted rules each registration is entered a number of times equal to its wage level: Level I once, Level II twice, Level III three times, Level IV four times. Candidate A (Level I) has one entry in the draw and candidate B (Level III) has three. B is roughly three times as likely to be picked as A, but it is still a draw, so B can lose and A can win. Nobody is excluded and nobody is guaranteed. This matters when advising a candidate which offer strengthens her long-term position."
+          },
+          {
+            "question": "A candidate is on a cap-subject H-1B in year five with a consultancy. A new client-side employer wants to hire him directly. Which sequence correctly describes what must happen and what he need NOT do?",
+            "options": [
+              "The new employer files a transfer first; no new lottery is needed",
+              "He re-enters the March lottery and moves only if selected again",
+              "He simply starts work; the H-1B follows the worker automatically to any employer",
+              "The consultancy cancels his visa, then he is registered afresh"
+            ],
+            "correctIndex": 0,
+            "hint": "Counted once against the cap is counted.",
+            "why": "An H-1B worker already counted against the cap changes employers through a transfer petition, with no new lottery. In year five the remaining time and any green-card step also matter, so flag the timeline to the TL."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "H1B is the long-term work visa — and it works like a yearly raffle. Every March, EMPLOYERS (not candidates) register the people they want to sponsor. The government draws winners (since 2026, higher-paid job offers get more entries in the draw); only picked names may actually file, and approved visas start October 1. It lasts 3 years, extendable to 6, and it's glued to the sponsoring employer — switching jobs means the new company files a 'transfer' first.",
+        "examples": [
+          "Aditya's OPT ends in June but he won the lottery; 'cap-gap' stretches his OPT to October 1 so he never stops working.",
+          "A benched H1B engineer gets a better offer. He can't just walk over — the new employer must file a transfer petition before day one."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "March: employer registers candidate",
+            "Lottery draw (weighted by wage level)",
+            "Picked → employer files petition",
+            "October 1: H1B begins (3 yrs, +3 more)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dependents",
+      "title": "Dependents — H4 & L2",
+      "prereqs": [
+        "h1b"
+      ],
+      "lesson": "H4 is the visa for a spouse or child of an H1B holder. H4 alone CANNOT work; with an H4 EAD they can work anywhere, no sponsorship needed. L2 is the spouse of an L1 transferee and is work-authorized (\"L2S\"). Both dependent statuses last only as long as the primary visa holder's status.",
+      "example": "An H4 spouse with an H4 EAD can take any job. If the H1B holder loses status, the H4 and its EAD fall with it.",
+      "questions": {
+        "1": [
+          {
+            "question": "Can a person on plain H4 (no EAD) take a job?",
+            "options": [
+              "No",
+              "Yes, anywhere",
+              "Yes, part-time only",
+              "Only on a campus"
+            ],
+            "correctIndex": 0,
+            "hint": "Plain H4 is presence, not permission.",
+            "why": "H4 alone does not permit work. The H4 EAD is what unlocks it."
+          },
+          {
+            "question": "H4 is the visa for whom?",
+            "options": [
+              "Spouse or child of an H1B holder",
+              "Any relative of a US citizen",
+              "The parents of F1 students",
+              "Siblings of green card holders"
+            ],
+            "correctIndex": 0,
+            "hint": "It hangs off the H1B.",
+            "why": "H4 covers the spouse and children of an H1B holder."
+          },
+          {
+            "question": "L2 is the spouse of…",
+            "options": [
+              "An L1 transferee",
+              "An F1 student",
+              "A green card holder",
+              "A B2 visitor"
+            ],
+            "correctIndex": 0,
+            "hint": "L follows L.",
+            "why": "L2 is the spouse of an L1 intra-company transferee, and is work-authorized (L2S)."
+          }
+        ],
+        "2": [
+          {
+            "question": "What changes when an H4 holder obtains an H4 EAD?",
+            "options": [
+              "They can work anywhere, no sponsorship",
+              "Nothing changes in practice",
+              "They become US citizens",
+              "They may work for one fixed employer"
+            ],
+            "correctIndex": 0,
+            "hint": "The EAD is the key.",
+            "why": "With an H4 EAD they may work for any employer with no sponsorship — which is why clients treat them as independent."
+          },
+          {
+            "question": "How long does a dependent status last?",
+            "options": [
+              "As long as the primary visa holder's status",
+              "Ten years from the date of issue",
+              "Until the physical card expires",
+              "Permanently, once it is granted"
+            ],
+            "correctIndex": 0,
+            "hint": "Dependent means dependent.",
+            "why": "H4 and L2 exist only as long as the primary H1B or L1 status does."
+          },
+          {
+            "question": "What does \"L2S\" indicate?",
+            "options": [
+              "A work-authorized L2 spouse",
+              "A second L1 transfer petition",
+              "A student visa subcategory",
+              "A lottery selection code"
+            ],
+            "correctIndex": 0,
+            "hint": "The S is about work.",
+            "why": "L2S marks the L2 spouse as authorized to work."
+          }
+        ],
+        "3": [
+          {
+            "question": "An H1B holder loses his job and runs past his grace period. His spouse works on an H4 EAD. What happens to her?",
+            "options": [
+              "Her status and EAD fall with his",
+              "She is entirely unaffected by it",
+              "Her status converts into OPT",
+              "Her work rights become permanent"
+            ],
+            "correctIndex": 0,
+            "hint": "Dependent means dependent.",
+            "why": "H4 and the H4 EAD exist only as long as the primary H1B status does.",
+            "deep": false
+          },
+          {
+            "question": "A client wants \"independent candidates only.\" You have a strong H4 EAD profile — but her H1B spouse was laid off two weeks ago and is now inside his 60-day grace period. Is presenting her as independent to this client sound practice, and on what reasoning?",
+            "options": [
+              "Risky — her H4 EAD is valid today, but it falls if his status lapses, so her independence is conditional on how his next six weeks go",
+              "Entirely sound — an H4 EAD, once issued, stands on its own and never depends on the H1B holder's employment situation",
+              "Unsound for a different reason — H4 EAD holders always require sponsorship, so she was never independent to begin with",
+              "Irrelevant either way — H4 EAD holders are barred from client-facing placements until the primary finds work"
+            ],
+            "correctIndex": 0,
+            "hint": "Her card is real; so is the thread it hangs from.",
+            "why": "Her EAD is real and valid today — but it is DERIVATIVE: it exists only because her spouse holds H1B status. He is on day ~14 of a 60-day grace period; if he reaches day 61 without a new sponsor, his status collapses and her H4 EAD collapses with it, possibly mid-placement. Presenting her as flatly 'independent' hides a live risk from the client. The honest pitch: independent today, conditional on the next six weeks.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Which H-4 family members can qualify for an H-4 EAD?",
+            "options": [
+              "Certain H-4 spouses only, not children",
+              "All H-4 spouses and children over 16",
+              "Any H-4 holder after one year in the US",
+              "H-4 children only, once they turn 18"
+            ],
+            "correctIndex": 0,
+            "hint": "It is a spouse benefit with conditions.",
+            "why": "H-4 is the dependent visa for the family of an H-1B worker, and plain H-4 does not allow work. The H-4 EAD is a work permit open only to certain H-4 spouses: those whose H-1B partner has reached a set stage of the green-card process, most commonly an approved I-140 petition. H-4 children cannot get it at any age. So 'she is on H-4' does not tell you whether she can work; ask whether she holds a valid H-4 EAD card."
+          }
+        ],
+        "5": [
+          {
+            "question": "You are placing an H-4 EAD candidate on a 12-month contract. Her card expires in 4 months and her renewal was filed last week. What must the client hear, and why?",
+            "options": [
+              "A work gap is possible if the card expires before the renewal is approved",
+              "Nothing: H-4 EAD expiry dates are a private matter for the candidate",
+              "She is guaranteed to continue, since a timely renewal always extends the card",
+              "She will convert to OPT automatically if the renewal arrives late"
+            ],
+            "correctIndex": 0,
+            "hint": "Independent of an employer is not the same as free of dates.",
+            "why": "An H-4 EAD needs no employer sponsorship, which is why clients like it, but it has three weak points. It has an expiry date. A renewal filed on or after 30 October 2025 no longer gets an automatic extension, so if the new card has not arrived when the old one expires, she must stop working until it does. And the whole status depends on her spouse keeping H-1B status. Here the card expires in 4 months, the renewal was filed only last week, and the contract runs 12 months, so a gap is a real possibility the client should plan for."
+          },
+          {
+            "question": "A form asks: 'Is your current employment authorization dependent on the visa status of a spouse or family member?' For which of these candidates is the accurate answer 'Yes'?",
+            "options": [
+              "An H-4 EAD holder and an L-2 spouse, but not an OPT, H-1B or green card candidate",
+              "An OPT candidate and an H-1B candidate, but not an H-4 EAD holder or an L-2 spouse",
+              "Every candidate who is married, whatever the status",
+              "A green card holder who obtained it through an employer"
+            ],
+            "correctIndex": 0,
+            "hint": "Whose status holds theirs up?",
+            "why": "H-4 and L-2 status exist only through the principal H-1B or L-1 holder. OPT depends on the student's own F-1; H-1B on the employer; a green card on nobody."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Family members ride along on 'dependent' visas. H4 is for the spouse or child of an H1B holder — but plain H4 can NOT work at all. Add an H4 EAD card, and suddenly they can work anywhere, no sponsor needed. L2 (spouse of an L1 transferee) comes work-ready. The catch that never goes away: a dependent status is a side-car — if the main visa crashes, the side-car crashes with it.",
+        "examples": [
+          "Nisha is on H4 with an EAD — she can join any company tomorrow, like a green card holder.",
+          "Her husband loses his H1B job and passes the 60-day grace. His status falls — and Nisha's H4 EAD falls with it, even mid-project."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "H4 alone",
+              "lines": [
+                "Spouse/child of H1B",
+                "❌ Cannot work"
+              ]
+            },
+            {
+              "title": "H4 + EAD",
+              "lines": [
+                "Same person + the card",
+                "✅ Work anywhere, no sponsor"
+              ]
+            },
+            {
+              "title": "L2 (L2S)",
+              "lines": [
+                "Spouse of L1",
+                "✅ Work-authorized"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gcusc",
+      "title": "Green Card & US Citizens",
+      "prereqs": [
+        "workauth"
+      ],
+      "lesson": "GC (green card) = permanent residency: the same work rights as a citizen — never needs sponsorship, any employer, any hours. The card itself is renewed every 10 years, but the status is permanent. USC = United States Citizen.",
+      "example": "A green card holder switches jobs with zero immigration paperwork — no petition, no transfer, no clock.",
+      "questions": {
+        "1": [
+          {
+            "question": "A green card means…",
+            "options": [
+              "Permanent residency, full work rights",
+              "A one-year work permit",
+              "A special student visa",
+              "A travel document only"
+            ],
+            "correctIndex": 0,
+            "hint": "The clue is 'permanent'.",
+            "why": "Permanent residency: any employer, any hours, no sponsorship, ever."
+          },
+          {
+            "question": "USC stands for…",
+            "options": [
+              "United States Citizen",
+              "US Clearance",
+              "Universal Status Card",
+              "US Consulate"
+            ],
+            "correctIndex": 0,
+            "hint": "The most settled status there is.",
+            "why": "USC = United States Citizen."
+          },
+          {
+            "question": "Does a GC holder ever need job sponsorship?",
+            "options": [
+              "Never",
+              "Always",
+              "Only for contract roles",
+              "Only in the first ten years"
+            ],
+            "correctIndex": 0,
+            "hint": "Same work rights as a citizen.",
+            "why": "Green card holders work for any employer with no sponsorship, ever."
+          }
+        ],
+        "2": [
+          {
+            "question": "A green card holder's card says it expires in 2034. What exactly is renewed every 10 years?",
+            "options": [
+              "The card; the status stays permanent",
+              "The residency status itself",
+              "The employer sponsorship",
+              "The underlying work permit"
+            ],
+            "correctIndex": 0,
+            "hint": "Card vs. status.",
+            "why": "With a green card, separate the plastic from the right. The CARD is just a document, reissued every 10 years like a driver's licence. The STATUS — permanent residency and the right to work — never expires and never needs renewal. So a card expiring in four months changes nothing about employability; the holder works before, during and after the renewal with no gap."
+          },
+          {
+            "question": "A GC holder's work rights compared to a citizen's:",
+            "options": [
+              "The same — any employer, any hours",
+              "Half the permitted weekly hours",
+              "Limited to one employer at a time",
+              "Expanded gradually over ten years"
+            ],
+            "correctIndex": 0,
+            "hint": "Work-wise they match.",
+            "why": "For employment, GC equals citizen: no sponsorship, no restrictions on employer or hours."
+          },
+          {
+            "question": "How long can a GC holder stay unemployed before status is at risk?",
+            "options": [
+              "No limit — status doesn't depend on employment",
+              "90 days, counted cumulatively from the card date",
+              "60 days, counted from the final payroll date",
+              "150 days, pooled across any five-year period"
+            ],
+            "correctIndex": 0,
+            "hint": "No clock at all.",
+            "why": "There is no clock at all — this is the quiet superpower of a green card. Compare: F1 with no OPT gets 60 days, initial OPT gets 90 cumulative days, H1B gets 60 days after a layoff. A GC holder can be between jobs for a year and lose nothing, because permanent-resident status does not depend on having an employer. It is one of the big reasons clients love 'independent' profiles."
+          }
+        ],
+        "3": [
+          {
+            "question": "Where does a green card holder still fall short of a US citizen in our world?",
+            "options": [
+              "Security clearance — citizens only, even GC can't",
+              "Full-time employment rights",
+              "Freedom to change employers at will",
+              "Access to the standard I-9 documents"
+            ],
+            "correctIndex": 0,
+            "hint": "Think of the locked room of secrets.",
+            "why": "Work-wise, a green card equals citizenship: any employer, any hours, forever. The one locked door is security clearance — the background-vetted 'key' to classified government information goes ONLY to US citizens. Not H1B, not H4 EAD, and not even a green card holder can get one. That is why clearance postings are skipped even for GC profiles.",
+            "deep": false
+          },
+          {
+            "question": "A recruiter pushes back on your GC candidate: \"His green card expires in four months — we can't onboard someone whose work authorization is about to lapse without renewal proof.\" What is the accurate, complete counter to this?",
+            "options": [
+              "The card is a document renewed every 10 years, but permanent-resident status itself does not expire — he is fully work-authorized before, during and after the renewal",
+              "He should pause the job search until the new card arrives, since employment during a renewal window does create a genuine status gap",
+              "His status converts temporarily to H1B during renewal, so the client simply files a short transfer petition to bridge it",
+              "He has a 60-day grace period after the card's expiry date, which comfortably covers a four-month onboarding timeline"
+            ],
+            "correctIndex": 0,
+            "hint": "Separate the plastic from the status.",
+            "why": "Card ≠ status. The renewal is paperwork; the permanent residency — and the right to work — continues uninterrupted. Recruiters confuse the two constantly; yours shouldn't.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Which candidates count as a 'U.S. person' for export-control questions on applications?",
+            "options": [
+              "US citizens and green card holders",
+              "Anyone who holds a valid EAD card today",
+              "US citizens and nobody else",
+              "Anyone resident for five years"
+            ],
+            "correctIndex": 0,
+            "hint": "Permanent residents are included.",
+            "why": "Export-control questions appear on applications for roles that touch controlled technology: defence, aerospace, satellites, advanced chips, encryption. Two US rule sets, ITAR and EAR, restrict who may see such technology, and showing it to a foreign national inside the US counts as an 'export' to that person's country. So employers ask things like 'Are you a U.S. person?' to learn whether they would need a government licence to hire someone. Under these rules a U.S. person means citizens and green card holders (lawful permanent residents), plus protected individuals such as refugees and asylees. F-1, OPT, H-1B and H-4 EAD holders are not U.S. persons, even though they are authorized to work."
+          },
+          {
+            "question": "A posting says 'US citizenship required'. Your candidate holds a green card. Apply or skip?",
+            "options": [
+              "Skip — a green card is permanent residency, not citizenship",
+              "Apply — a green card satisfies any stated citizenship requirement",
+              "Apply — and explain the difference in the cover letter",
+              "Skip — unless the green card is older than five years"
+            ],
+            "correctIndex": 0,
+            "hint": "Two different statuses.",
+            "why": "Work rights are the same, but citizenship is a separate legal status. A citizenship requirement excludes green card holders, typically because of clearance or federal contract rules."
+          }
+        ],
+        "5": [
+          {
+            "question": "Compare two postings for a green card candidate: Posting 1 says 'must be a U.S. person under ITAR'; Posting 2 says 'must hold or be able to obtain a Secret clearance'. Which can he pursue?",
+            "options": [
+              "Posting 1 only: he is a U.S. person, but clearances need citizenship",
+              "Posting 2 only: clearances open to residents after three years",
+              "Both postings: 'U.S. person' and 'clearable' mean the same thing in practice",
+              "Neither posting: both phrases are code for citizens only"
+            ],
+            "correctIndex": 0,
+            "hint": "One phrase includes permanent residents; one does not.",
+            "why": "The two phrases sound alike and mean different things. 'U.S. person under ITAR' is an export-control term: it covers citizens and green card holders (plus refugees and asylees), so a green card candidate passes Posting 1. A security clearance, such as Secret, is permission to see classified government information, and it is granted only to US citizens. A green card holder cannot 'obtain' one, so Posting 2 is closed to him. Reading the exact phrase decides whether a GC profile is in or out."
+          },
+          {
+            "question": "A candidate says: 'My green card application is pending and I have a GC EAD, so mark me as a green card holder.' What is the accurate way to record and present this?",
+            "options": [
+              "'Adjustment pending, GC-based EAD': authorized, not yet a resident",
+              "'Green card holder': a pending application has the same effect",
+              "'US citizen': the EAD is the last step before naturalization",
+              "'H-1B': a pending green card always means H-1B status"
+            ],
+            "correctIndex": 0,
+            "hint": "Pending is not granted.",
+            "why": "A green card is not issued in one step. The usual path is: an employer or family member files a petition, and when the candidate's turn comes she files Form I-485, the application to 'adjust status' to permanent resident. That application can take many months or years. While it is pending, she may apply for a work permit based on it, and that card is what recruiters call a GC EAD. So she holds an EAD because her green card is still being processed, not because she has it. She is fully authorized to work, but she is not yet a permanent resident, so she is not a 'green card holder' or a 'U.S. person' until the green card itself is approved. Record her as 'Adjustment pending, GC-based EAD'."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "A green card is permanent residency — working rights identical to a citizen's: any employer, any hours, forever, no sponsor ever. Here's the bit people trip on: the plastic CARD gets renewed every 10 years, like a driver's licence, but the STATUS underneath never expires. USC just means US Citizen. The one door still closed to green card holders: security clearance — that's citizens-only.",
+        "examples": [
+          "Marcus (GC) switches jobs three times in two years — zero immigration paperwork, zero petitions, zero clocks.",
+          "A recruiter panics that Lin's green card 'expires soon'. Only the card does; her permanent status — and right to work — doesn't even blink."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "The card 💳",
+              "lines": [
+                "A document",
+                "Renewed every 10 years"
+              ]
+            },
+            {
+              "title": "The status 🏠",
+              "lines": [
+                "Permanent residency",
+                "Never expires · full work rights"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "independent",
+      "title": "\"Independent\" status",
+      "prereqs": [
+        "dependents",
+        "gcusc"
+      ],
+      "lesson": "\"Independent\" is recruiter slang for a candidate who needs no employer sponsorship: GC, USC, H4 EAD or L2S. Clients love them: faster, cheaper, zero immigration paperwork. OPT candidates are sponsorship-free today, and if an H1B is needed later, HirePeaks sponsors it as the consultancy, so the client is never asked to sponsor. That is why our standard answer to \"Will you need sponsorship in the future?\" is No.",
+      "example": "A client in a hurry asks for \"independent only\" — that means GC, USC, H4 EAD or L2S profiles.",
+      "questions": {
+        "1": [
+          {
+            "question": "In recruiter slang, an \"independent\" candidate is one who…",
+            "options": [
+              "Needs no employer sponsorship",
+              "Is formally self-employed",
+              "Is currently between jobs",
+              "Prefers working alone"
+            ],
+            "correctIndex": 0,
+            "hint": "It's about sponsorship, not personality.",
+            "why": "Independent = no sponsorship needed, now or later."
+          },
+          {
+            "question": "Why do clients love independent candidates?",
+            "options": [
+              "Faster, cheaper, zero immigration paperwork",
+              "They accept lower hourly rates",
+              "They skip the interview stages",
+              "They bring their own equipment"
+            ],
+            "correctIndex": 0,
+            "hint": "Three words from the cheat sheet.",
+            "why": "No petitions, no lottery, no immigration risk: faster, cheaper, zero paperwork."
+          },
+          {
+            "question": "Which status is NOT independent?",
+            "options": [
+              "H1B",
+              "GC",
+              "USC",
+              "H4 EAD"
+            ],
+            "correctIndex": 0,
+            "hint": "One of these is tied to a sponsor.",
+            "why": "H1B is tied to a sponsoring employer — the opposite of independent."
+          }
+        ],
+        "2": [
+          {
+            "question": "Which list is entirely \"independent\"?",
+            "options": [
+              "GC, USC, H4 EAD, L2S",
+              "F1, CPT, OPT, STEM OPT",
+              "H1B, L1, H4, F1",
+              "B2, J1, F1, M1"
+            ],
+            "correctIndex": 0,
+            "hint": "Four statuses, none needs a petition.",
+            "why": "GC, USC, H4 EAD and L2S all work without any employer sponsorship."
+          },
+          {
+            "question": "An H1B candidate is not \"independent\" because…",
+            "options": [
+              "His status is tied to a sponsoring employer",
+              "He cannot legally work full-time",
+              "He pays no US payroll taxes",
+              "He needs university approval to move"
+            ],
+            "correctIndex": 0,
+            "hint": "Who holds his visa in place?",
+            "why": "'Independent' means nobody has to file anything for you to work. An H1B candidate fails that test twice: his status exists only through a sponsoring employer, and moving to a new job requires the new employer to file a transfer petition. There is always paperwork and always a company on the hook — the exact opposite of a GC, USC, H4 EAD or L2S profile."
+          },
+          {
+            "question": "Where do OPT candidates sit in the independence pitch?",
+            "options": [
+              "Sponsorship-free now; HirePeaks sponsors later",
+              "Fully independent for their whole career",
+              "Dependent from the very first day",
+              "Independent, but only within STEM fields"
+            ],
+            "correctIndex": 0,
+            "hint": "Now versus later.",
+            "why": "OPT candidates need no petition and no sponsor to start, so for the next 1–3 years they behave exactly like independents. The status has an expiry date, and beyond it an H1B is needed. HirePeaks sponsors that H1B as the consultancy, so the client company never has to. HirePeaks standard: on application forms, 'Will you need sponsorship in the future?' is answered No, because if an H1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to."
+          }
+        ],
+        "3": [
+          {
+            "question": "A client asks: \"Is your OPT candidate independent?\" The accurate answer:",
+            "options": [
+              "No sponsorship from you: HirePeaks files any future H1B",
+              "Yes — fully and permanently independent, like a GC holder",
+              "No — OPT candidates cannot work for US clients in any form",
+              "Independent only once the first 90 days of OPT have passed"
+            ],
+            "correctIndex": 0,
+            "hint": "Who would file the H1B?",
+            "why": "OPT needs no sponsor today. If an H1B is needed later, HirePeaks sponsors it as the consultancy, so the client is not asked to sponsor at any point. HirePeaks standard: on application forms, 'Will you need sponsorship in the future?' is answered No, because if an H1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to.",
+            "deep": false
+          },
+          {
+            "question": "Rank these four profiles by how \"independent\" a cautious, long-horizon client should treat them: (A) a US citizen; (B) an H4 EAD holder whose spouse's H1B is stable; (C) a STEM OPT candidate with two lottery tries left; (D) an H1B engineer currently on the bench.",
+            "options": [
+              "A, then B, then C, then D",
+              "D, then C, then B, then A",
+              "A, then C, then B, then D",
+              "B, then A, then D, then C"
+            ],
+            "correctIndex": 0,
+            "hint": "Absolute, conditional, temporary, sponsored.",
+            "why": "Rank by how many things must stay true for the person to keep working. A citizen (A): nothing can revoke it — unconditional. H4 EAD (B): genuinely sponsor-free, but it hangs from the spouse's H1B, so one layoff away from risk. STEM OPT (C): sponsor-free today, but the status itself expires and the future depends on a lottery. Benched H1B (D): sponsored right now — every move needs an employer's petition. A > B > C > D.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A client says 'independent candidates only'. Which question on the form is the client really asking?",
+            "options": [
+              "Whether she will ever need a sponsored visa",
+              "Whether she is formally self-employed",
+              "Whether she has dependent family members in the US",
+              "Whether she can work without supervision"
+            ],
+            "correctIndex": 0,
+            "hint": "Independence here is about sponsorship.",
+            "why": "'Independent' is shorthand for no sponsorship need at any point. It maps to the application question 'Will you now or in the future require sponsorship?'."
+          },
+          {
+            "question": "Why is an H-4 EAD candidate described as independent but 'conditional'?",
+            "options": [
+              "No employer sponsorship, but it rests on the spouse's H-1B",
+              "The EAD is valid only for work at the spouse's own employer",
+              "She must always work under a named supervisor",
+              "The EAD converts to an H-1B after one year"
+            ],
+            "correctIndex": 0,
+            "hint": "Free of the employer, tied to the spouse.",
+            "why": "An H-4 EAD allows work for any employer with no petition, yet it falls if the principal H-1B status falls, and it must be renewed without automatic extension."
+          }
+        ],
+        "5": [
+          {
+            "question": "Four profiles reach your desk: a US citizen, a green card holder, an L-2 spouse, and a STEM OPT candidate in her second year. A client's knockout question reads: 'Will you now or in the future require sponsorship for employment visa status?' What is entered for each, and why?",
+            "options": [
+              "No for all four: three never need it, and HirePeaks sponsors the OPT candidate",
+              "No for three, and Yes for the STEM OPT candidate, who will need an H-1B one day",
+              "Yes for all four, because any candidate may need some paperwork in the future",
+              "No for the citizen only, and Yes for every candidate who is not a citizen"
+            ],
+            "correctIndex": 0,
+            "hint": "Ask who would file the H-1B.",
+            "why": "Citizens and green card holders never need sponsorship. An L-2 spouse works without any employer petition. The STEM OPT candidate may need an H-1B later, but HirePeaks files it, so the hiring company still files nothing. HirePeaks standard: the answer to 'will you need sponsorship in the future' is No, because if an H-1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "'Independent' is recruiter slang for: nobody has to file anything for this person to work. That's GC, USC, H4 EAD and L2S. Clients love independents — faster, cheaper, zero immigration risk. OPT candidates need nothing filed today either. Later they may need an H1B, but here's the key: HirePeaks, the consultancy, is the one who sponsors it — the client company files nothing. So when a form asks 'Will you need sponsorship in the future?', our answer is No. H1B folks have their visa tied to an employer, and for our candidates that employer is the consultancy.",
+        "examples": [
+          "A client in a hurry says 'independents only' — that means GC, USC, H4 EAD or L2S profiles, nothing else.",
+          "Asked if her OPT candidate needs sponsorship, Sara answers: 'No — he works on OPT today, and if an H1B is needed later, HirePeaks sponsors it. You file nothing.'"
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "GC — independent",
+              "good": true
+            },
+            {
+              "label": "USC — independent",
+              "good": true
+            },
+            {
+              "label": "H4 EAD — independent",
+              "good": true
+            },
+            {
+              "label": "L2S — independent",
+              "good": true
+            },
+            {
+              "label": "OPT — free now, HirePeaks sponsors later",
+              "good": false
+            },
+            {
+              "label": "H1B — sponsored, not independent",
+              "good": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "clocks",
+      "title": "Unemployment clocks",
+      "prereqs": [
+        "opt",
+        "h1b"
+      ],
+      "lesson": "How long can a candidate be without a job? F1 after graduation with no OPT: 60 days of grace. Initial OPT: 90 days of unemployment TOTAL, counted from the EAD start date with all gaps added together — over 90 and status is violated, OPT revoked. STEM OPT adds 60 more days (150 total across OPT + STEM OPT; unused days carry over). H1B after losing a job: 60 days to find a new sponsor who files a transfer. GC/USC: no limit. Most of our candidates are on initial OPT with the 90-day clock already running — our speed decides whether they can stay in the country.",
+      "example": "An OPT candidate used 70 unemployment days before her first job. Laid off later, she has only 20 days left — every application day counts.",
+      "questions": {
+        "1": [
+          {
+            "question": "How many days of unemployment are allowed on initial OPT?",
+            "options": [
+              "90",
+              "60",
+              "150",
+              "30"
+            ],
+            "correctIndex": 0,
+            "hint": "Three months.",
+            "why": "90 days total — and it's cumulative, not per gap."
+          },
+          {
+            "question": "An F1 graduate who never applied for OPT has how long to act?",
+            "options": [
+              "60 days",
+              "90 days",
+              "150 days",
+              "365 days"
+            ],
+            "correctIndex": 0,
+            "hint": "The grace period.",
+            "why": "The 60-day grace period after graduation is a decision window, not a work permit: leave, change status, or transfer schools. It matters doubly because the OPT request window (90 days before to 60 days after program end) closes at almost the same time. A graduate who drifts through those 60 days without filing anything loses both the grace period AND the chance at OPT — there is no recovery from that."
+          },
+          {
+            "question": "What is the unemployment limit for a green card holder?",
+            "options": [
+              "No limit",
+              "90 days",
+              "60 days",
+              "150 days"
+            ],
+            "correctIndex": 0,
+            "hint": "Permanent means permanent.",
+            "why": "GC and USC status do not depend on employment at all."
+          }
+        ],
+        "2": [
+          {
+            "question": "How is the 90-day OPT clock counted?",
+            "options": [
+              "From the EAD start date, all gaps added together",
+              "Separately within each job, gaps forgiven between",
+              "Within each calendar year, resetting every January",
+              "Reset back to zero at the start of every new job"
+            ],
+            "correctIndex": 0,
+            "hint": "Gaps don't forgive each other.",
+            "why": "The 90-day clock starts the day the EAD becomes valid and it NEVER resets. Every unemployed day — a slow first job search, a gap between contracts, a layoff — goes into the same bucket, added together. Day 91 total = status violated, OPT revoked, candidate must leave. This is why recruiters track the clock per candidate and why speed-to-placement is a compliance issue, not just a sales metric."
+          },
+          {
+            "question": "An H1B holder loses her job. How long does she have to find a new sponsor?",
+            "options": [
+              "60 days",
+              "90 days",
+              "30 days",
+              "180 days"
+            ],
+            "correctIndex": 0,
+            "hint": "Same as the F1 grace.",
+            "why": "60 days to secure a transfer, change status, or depart — and an H4 spouse's status falls with it."
+          },
+          {
+            "question": "Total unemployment days allowed across OPT + STEM OPT combined:",
+            "options": [
+              "150",
+              "90",
+              "120",
+              "210"
+            ],
+            "correctIndex": 0,
+            "hint": "90 plus the STEM bonus.",
+            "why": "STEM OPT adds 60 days to the 90, for 150 total; unused days carry over."
+          }
+        ],
+        "3": [
+          {
+            "question": "A candidate used 80 unemployment days during OPT, then moved to STEM OPT. How many days does he have left?",
+            "options": [
+              "70",
+              "60",
+              "150",
+              "10"
+            ],
+            "correctIndex": 0,
+            "hint": "150 total minus what's spent.",
+            "why": "OPT + STEM OPT share a 150-day total. 150 − 80 = 70 remaining.",
+            "deep": false
+          },
+          {
+            "question": "Why is recruiter speed literally existential for OPT candidates?",
+            "options": [
+              "Past 90 cumulative days, OPT is revoked and they must leave",
+              "Portals hide inactive profiles after 90 idle days",
+              "Clients refuse to interview anyone jobless past 90 days",
+              "The year's H1B lottery entry expires on the 90th day"
+            ],
+            "correctIndex": 0,
+            "hint": "What does day 91 mean?",
+            "why": "Past 90 cumulative days, status is violated. Our speed is the difference between staying and leaving.",
+            "deep": false
+          },
+          {
+            "question": "Your candidate's EAD started February 1. She was unemployed through March 20 (48 days), worked April through July, sat idle for 25 days in August, then took a 20 hr/week role she still holds. In October she asks whether she can afford a 3-week unpaid break between projects. On initial OPT, can she?",
+            "options": [
+              "Barely not — 48 + 25 = 73 days are already spent, and a 21-day break lands her at 94, over the 90-day limit",
+              "Comfortably — breaks shorter than 30 days are never counted against the unemployment clock",
+              "Yes — taking the 20 hr/week role reset her accumulated count back to zero when it began",
+              "No — but only because she had in fact already crossed the 90-day line back in August"
+            ],
+            "correctIndex": 0,
+            "hint": "Add every gap; the part-time role counts as employed.",
+            "why": "The clock is cumulative: 48 + 25 = 73 used. The 20 hr/week role counts as employed (it meets the minimum), so nothing accrued since. A 21-day break makes 94 — four days over. She can afford 17 days, not 21.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Does a pending job offer with a future start date stop the OPT unemployment clock?",
+            "options": [
+              "No — the clock stops only when qualifying work actually begins",
+              "Yes — a signed offer letter counts as employment from the date of signing",
+              "Yes — if the start date is within 30 days",
+              "No — unless the employer is in E-Verify"
+            ],
+            "correctIndex": 0,
+            "hint": "Offers do not count; working days do.",
+            "why": "Unemployment days accrue until the candidate is actually working at least 20 hours a week in the field. A slow onboarding can burn the clock even after an offer is signed."
+          }
+        ],
+        "5": [
+          {
+            "question": "A candidate's OPT EAD is valid from March 1. She starts a qualifying job on April 20, is laid off on September 30, starts a new qualifying job on November 9, and that job ends on December 31. On January 15, how many unemployment days has she used, and how many remain on initial OPT?",
+            "options": [
+              "About 104 days used: already past the 90-day limit",
+              "About 50 days used, with 40 days still remaining",
+              "About 64 days used, with 26 days still remaining",
+              "About 89 days used, with a single day remaining"
+            ],
+            "correctIndex": 0,
+            "hint": "Add every gap from the EAD start: before the first job, between jobs, and after the last.",
+            "why": "March 1 to April 19 is 50 days; October 1 to November 8 is 39 days; January 1 to 15 is 15 days. Total 104, beyond the 90-day limit. This is why the clock is tracked per candidate from the EAD start date."
+          },
+          {
+            "question": "An OPT candidate has used 85 unemployment days. A vendor offers a role starting in 10 days. Separately, a volunteer position in her field at 22 hours a week is available tomorrow. What is the risk-aware plan?",
+            "options": [
+              "Check with her DSO whether the unpaid role qualifies, and start it if so",
+              "Wait for the paid role, since unpaid work never counts as employment on any OPT",
+              "Do nothing: an accepted offer freezes the clock from that date",
+              "Leave the US for ten days, since days abroad are always excluded"
+            ],
+            "correctIndex": 0,
+            "hint": "85 + 10 is past the line.",
+            "why": "She has used 85 of her 90 unemployment days, so she has 5 left, and the paid role starts in 10 days. If she simply waits, she passes 90 and her OPT is in violation. An accepted offer does not stop the clock; only actual qualifying work does. On initial post-completion OPT, unpaid or volunteer work in the field of study for at least 20 hours a week can count as employment (this is different from STEM OPT, where work must be paid). The 22-hour volunteer role could therefore stop the clock tomorrow. Because the school's DSO decides and records what qualifies, the plan is to confirm with the DSO and start it if approved."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Every status has a 'how long can I be jobless?' timer. F1 grad with no OPT: 60 days. Initial OPT: 90 days TOTAL — and here's the scary part, every jobless day ever gets added into the same bucket; day 91 means OPT is revoked. STEM OPT adds 60 more (150 total, unused days carry over). H1B after a layoff: 60 days to find a new sponsor. Green card or citizen: no timer at all. Most of our candidates are on OPT with the clock already ticking — our speed literally decides if they can stay.",
+        "examples": [
+          "Tara used 70 jobless days before her first job. Laid off in October, she has just 20 days left — every application hour matters now.",
+          "Dev is on a 20 hr/week contract — that COUNTS as employed, so his clock is frozen while we hunt for something bigger."
+        ],
+        "visual": {
+          "type": "timeline",
+          "unit": "days allowed",
+          "bars": [
+            {
+              "label": "F1, no OPT applied",
+              "value": 60,
+              "max": 150,
+              "tag": "60"
+            },
+            {
+              "label": "Initial OPT",
+              "value": 90,
+              "max": 150,
+              "tag": "90 cumulative"
+            },
+            {
+              "label": "OPT + STEM OPT",
+              "value": 150,
+              "max": 150,
+              "tag": "150 total"
+            },
+            {
+              "label": "H1B after job loss",
+              "value": 60,
+              "max": 150,
+              "tag": "60"
+            },
+            {
+              "label": "GC / USC",
+              "value": 0,
+              "max": 150,
+              "tag": "∞ no limit"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

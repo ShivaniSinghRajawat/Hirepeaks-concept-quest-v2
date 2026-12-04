@@ -1,0 +1,48 @@
+{
+  "game": "HirePeaks Concept Quest",
+  "description": "Adaptive learning game built from the HirePeaks Recruiter Cheat Sheet and real application questionnaires. Five levels per concept; Level 3 requires a standard question plus a deep mastery check where one exists.",
+  "levels": {
+    "1": "Basics",
+    "2": "Practitioner",
+    "3": "Expert",
+    "4": "Specialist",
+    "5": "Master"
+  },
+  "modules": [
+    {
+      "id": "visa-foundations",
+      "title": "Visa Foundations",
+      "file": "data/questions/01-visa-foundations.json"
+    },
+    {
+      "id": "compliance-paperwork",
+      "title": "Compliance & Paperwork",
+      "file": "data/questions/02-compliance-paperwork.json"
+    },
+    {
+      "id": "daily-operations",
+      "title": "Daily Operations",
+      "file": "data/questions/03-daily-operations.json"
+    },
+    {
+      "id": "quality-outreach",
+      "title": "Quality & Outreach",
+      "file": "data/questions/04-quality-outreach.json"
+    },
+    {
+      "id": "interviews-communication",
+      "title": "Interviews & Communication",
+      "file": "data/questions/05-interviews-communication.json"
+    },
+    {
+      "id": "application-questionnaires",
+      "title": "Application Questionnaires",
+      "file": "data/questions/06-application-questionnaires.json"
+    },
+    {
+      "id": "screening-declarations",
+      "title": "Screening Traps & Declarations",
+      "file": "data/questions/07-screening-declarations.json"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "module": "interviews-communication",
+  "title": "Interviews & Communication",
+  "concepts": [
+    {
+      "id": "interviews",
+      "title": "Interviews & the Support Book",
+      "prereqs": [
+        "journey"
+      ],
+      "lesson": "Screening calls are formal, scheduled preliminary interviews — ALWAYS with a Calendar Invite. Quick calls are informal LinkedIn/direct touchpoints — no invite. Pipeline: Screening → Technical rounds → Managerial & final → Offer. The moment ANY interview is scheduled: send the Support Book email immediately via Outlook to all four recipients — Pratyaksh Sir, your Team Lead, the Process Coordinator, Deepak Sir — with the EXACT subject \"Name | Domain | Date | Time & Timezone\". Body: interviewer's name/designation/LinkedIn, which round, assessment platform, the interview link, the exact time zone (EST or EDT!), with the JD and the applied resume attached. Use a personal number throughout — never the Google Voice number. Post in the Group when the interview is confirmed, remind the TL beforehand, and collect candidate feedback after EVERY interview — no exceptions.",
+      "example": "Interview booked for Tuesday → Support Book sent within minutes in the exact format, Group notified, TL reminded on the day, feedback collected right after.",
+      "questions": {
+        "1": [
+          {
+            "question": "What must every screening call have that a quick call doesn't?",
+            "options": [
+              "A Calendar Invite",
+              "A signed contract",
+              "A completed NDA",
+              "A payment link"
+            ],
+            "correctIndex": 0,
+            "hint": "Formal vs. informal.",
+            "why": "Screening calls are formal pipeline touchpoints with a Calendar Invite; quick calls are informal, LinkedIn or direct only."
+          },
+          {
+            "question": "When is the Support Book sent?",
+            "options": [
+              "Immediately when the interview is scheduled",
+              "On the morning of the interview",
+              "Right after the interview ends",
+              "In a weekly batch on Fridays"
+            ],
+            "correctIndex": 0,
+            "hint": "The moment it's booked.",
+            "why": "Immediately, via Outlook, the moment any interview is scheduled — never skipped or delayed."
+          },
+          {
+            "question": "Candidate feedback is collected after…",
+            "options": [
+              "Every interview, no exceptions",
+              "Final rounds only",
+              "Successful rounds only",
+              "Offers and rejections only"
+            ],
+            "correctIndex": 0,
+            "hint": "One of the six never-forgets.",
+            "why": "After every interview, no exceptions — it's on the never-forget list."
+          }
+        ],
+        "2": [
+          {
+            "question": "What is the exact Support Book subject format?",
+            "options": [
+              "Name | Domain | Date | Time & Timezone",
+              "Candidate | Company | Round | Link",
+              "Domain | Name | Timezone | Date",
+              "Any clear subject that names the candidate"
+            ],
+            "correctIndex": 0,
+            "hint": "Four fields, pipes between.",
+            "why": "The subject is used for slot booking and must follow the format exactly, every time, no exceptions."
+          },
+          {
+            "question": "Who receives the Support Book email?",
+            "options": [
+              "Pratyaksh Sir, your TL, the Process Coordinator, Deepak Sir",
+              "Your Team Lead and the candidate, keeping it minimal",
+              "The whole recruiting team's shared Outlook alias",
+              "The client recruiter, your TL and the candidate"
+            ],
+            "correctIndex": 0,
+            "hint": "Count to four.",
+            "why": "All four recipients, immediately, via Outlook, the moment the interview is scheduled."
+          },
+          {
+            "question": "What is the standard interview pipeline order?",
+            "options": [
+              "Screening → Technical → Managerial & final → Offer",
+              "Technical → Screening → Offer → Managerial",
+              "Screening → Managerial → Technical → Offer",
+              "Managerial → Technical → Screening → Offer"
+            ],
+            "correctIndex": 0,
+            "hint": "Broad check first, people check later.",
+            "why": "Screening, then technical rounds, then managerial and final, then the offer stage."
+          }
+        ],
+        "3": [
+          {
+            "question": "Name two classic Support Book mistakes.",
+            "options": [
+              "Using the Google Voice number, and a vague time zone over exact EST/EDT",
+              "Sending it before the slot is final, and attaching the JD",
+              "Adding recipients beyond the four, and over-detailing it",
+              "CCing the TL directly, and naming the round in the subject"
+            ],
+            "correctIndex": 0,
+            "hint": "One phone rule, one clock rule.",
+            "why": "The Google Voice number never goes in the Support Book mail, and the time zone must be exact — EST vs. EDT is a one-hour interview-killer.",
+            "deep": false
+          },
+          {
+            "question": "After a rough interview, the candidate doesn't want to talk about it. You…",
+            "options": [
+              "Collect feedback anyway — no exceptions",
+              "Skip it, just this once",
+              "Wait until next week to ask",
+              "Ask the client recruiter instead"
+            ],
+            "correctIndex": 0,
+            "hint": "The rule has no asterisk.",
+            "why": "Feedback after every interview, no exceptions — it's one of the six things to never forget.",
+            "deep": false
+          },
+          {
+            "question": "An interview lands for next Thursday, 10 AM Eastern, in July. Audit this Support Book draft: subject \"Interview – Rahul – Thursday\"; body carries the interviewer's LinkedIn, the round, the platform and a Zoom link; time zone written as \"EST\"; the JD attached but the resume missing; sent from the candidate's Google Voice number to your TL and the Process Coordinator. How many distinct protocol violations?",
+            "options": [
+              "Five — the subject format is wrong, \"EST\" in July should be EDT, the applied resume is missing, the Google Voice number was used, and two of the four recipients are absent",
+              "Three — the subject line, the July time zone, and the shortened recipient list; attachments and phone numbers are soft preferences rather than rules",
+              "Two — only the time zone and the missing resume are true violations, since subject wording and recipient count are left to recruiter judgment",
+              "Four — everything listed except the subject line, which satisfies the format because it names the candidate and the day of the interview"
+            ],
+            "correctIndex": 0,
+            "hint": "Check subject, season, attachments, phone and headcount — separately.",
+            "why": "Five: the subject must be Name | Domain | Date | Time & Timezone; July is EDT; the applied resume must be attached with the JD; the mail uses a personal number, never Google Voice; and all four recipients are mandatory. Partial compliance is non-compliance here.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Which channel is used to send the Support Book email?",
+            "options": [
+              "Outlook",
+              "Gmail",
+              "WhatsApp",
+              "LinkedIn"
+            ],
+            "correctIndex": 0,
+            "hint": "A named mail client.",
+            "why": "The Support Book goes out via Outlook, immediately, to all four recipients. The candidate's marketing inbox is for recruiter communication, not internal support booking."
+          },
+          {
+            "question": "An interview is confirmed. Besides the Support Book, what else happens immediately?",
+            "options": [
+              "A notification is posted in the Group",
+              "The candidate's portals are refreshed",
+              "A new resume version is created",
+              "The client recruiter is asked for feedback"
+            ],
+            "correctIndex": 0,
+            "hint": "Two immediate actions when an interview hits.",
+            "why": "When an interview is confirmed: post in the Group immediately and send the Support Book. Later come the TL reminder, the candidate check and feedback collection."
+          }
+        ],
+        "5": [
+          {
+            "question": "An interview is set for the Monday after the US clock change in November, at '2:00 PM Eastern'. The Support Book was drafted the week before and says 'EDT'. Why must it be corrected, and what would the error cost?",
+            "options": [
+              "After the first Sunday of November it is EST; 'EDT' is an hour off",
+              "No correction is needed: EDT and EST are interchangeable labels",
+              "It must say 'IST', because the support staff are based in India",
+              "It must be corrected because Eastern time is not used at all in November"
+            ],
+            "correctIndex": 0,
+            "hint": "Which side of the clock change is the interview on?",
+            "why": "From the first Sunday of November the Eastern zone is on Standard Time. The label drives the IST conversion: 2:00 PM EST is 12:30 AM IST, while reading it as EDT gives 11:30 PM, an hour early."
+          },
+          {
+            "question": "A recruiter phones the candidate directly: 'Can you do a quick technical chat with our lead in 30 minutes?' No calendar invite is sent. The candidate agrees. How should this be classified and handled?",
+            "options": [
+              "Treat it as an interview: notify the Group and send the Support Book now",
+              "Treat it as a quick call: with no invite, a Support Book is not yet needed",
+              "Ask the candidate to refuse until a formal calendar invite arrives",
+              "Handle it alone, because thirty minutes is too short for support"
+            ],
+            "correctIndex": 0,
+            "hint": "Classify by what happens in the call, not by the paperwork.",
+            "why": "A technical conversation with a team lead is an interview stage, whatever the scheduling style. The protocol triggers the moment an interview is scheduled; short notice makes speed more important, not less."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "The second an interview is scheduled, a fire-drill starts. Send the Support Book email IMMEDIATELY via Outlook to all FOUR people — Pratyaksh Sir, your Team Lead, the Process Coordinator, Deepak Sir — with the subject in the exact format: Name | Domain | Date | Time & Timezone. Inside: who's interviewing (name + LinkedIn), which round, the platform, the link, the EXACT time zone (EST or EDT — one letter, one hour!), with the JD and the applied resume attached. Use a personal number, never the Google Voice one. Then: post in the Group, remind the TL before the slot, and collect candidate feedback after EVERY interview — zero exceptions.",
+        "examples": [
+          "Interview lands Tuesday 10 AM Eastern in July → Support Book out in minutes, subject exact, time zone written EDT (not EST!).",
+          "After a rough final round the candidate goes quiet. Feedback still gets collected — it's one of the six never-forgets."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Interview scheduled 📅",
+            "Support Book → all 4, exact subject",
+            "Group notified + TL reminded",
+            "Feedback after EVERY interview"
+          ]
+        }
+      }
+    },
+    {
+      "id": "communication",
+      "title": "Communication rules",
+      "prereqs": [
+        "interviews"
+      ],
+      "lesson": "You are the bridge between candidate, Team Lead and hiring company. With candidates: firm & supportive — set boundaries immediately (they may not apply on their own); if they stop communicating or dodge practice sessions, put the profile on HOLD after consulting the TL. With Team Leads: transparent — if a candidate fails 20+ screening calls, escalate to the TL for a profile audit; never try to fix a failing candidate alone. With client recruiters: professional — follow up after every interview, even a rejection; they may have another role tomorrow.",
+      "example": "A candidate quietly applies to jobs on his own — that's an immediate boundary conversation; the tracking sheet must stay the single record of what went out.",
+      "questions": {
+        "1": [
+          {
+            "question": "A client recruiter rejects your candidate. What do you do?",
+            "options": [
+              "Follow up professionally anyway",
+              "Stop contacting that recruiter",
+              "Ask them to reconsider the call",
+              "Wait for them to reach out again"
+            ],
+            "correctIndex": 0,
+            "hint": "Relationships outlive rejections.",
+            "why": "Professional follow-up after every interview, including rejections — they may have another role for a different candidate tomorrow."
+          },
+          {
+            "question": "May candidates apply to jobs on their own?",
+            "options": [
+              "No — that boundary is set immediately",
+              "Yes, whenever they like",
+              "Yes, but only on weekends",
+              "Only to easy applications"
+            ],
+            "correctIndex": 0,
+            "hint": "One record of what went out.",
+            "why": "Candidates may not apply on their own — the boundary is set immediately, and the tracking sheet stays the single record."
+          },
+          {
+            "question": "You are the bridge between…",
+            "options": [
+              "Candidate, Team Lead and hiring company",
+              "Candidate and their family",
+              "Vendors and the job portals",
+              "HR and the payroll team"
+            ],
+            "correctIndex": 0,
+            "hint": "Three parties.",
+            "why": "The recruiter connects candidate, TL and hiring company — three relationships, three tones."
+          }
+        ],
+        "2": [
+          {
+            "question": "A candidate keeps dodging practice sessions and has gone quiet. The move is…",
+            "options": [
+              "HOLD the profile, after consulting the TL",
+              "Drop them from the bench instantly",
+              "Keep applying and say nothing",
+              "Double the application volume"
+            ],
+            "correctIndex": 0,
+            "hint": "Pause, but not unilaterally.",
+            "why": "Non-communicating candidates go on HOLD, and the TL is consulted first. Firm and supportive, with boundaries."
+          },
+          {
+            "question": "What is the right tone with candidates?",
+            "options": [
+              "Firm and supportive, with boundaries",
+              "Strictly formal at all times",
+              "Hands-off and reactive",
+              "Deferential to their preferences"
+            ],
+            "correctIndex": 0,
+            "hint": "Two words from the sheet.",
+            "why": "Firm & supportive: boundaries set immediately, updates flowing, HOLD when communication breaks down."
+          }
+        ],
+        "3": [
+          {
+            "question": "A candidate has failed 22 screening calls. What does the playbook say?",
+            "options": [
+              "Escalate to the TL for a profile audit",
+              "Keep applying and wait it out",
+              "Rewrite the resume yourself tonight",
+              "Move them to easier job titles"
+            ],
+            "correctIndex": 0,
+            "hint": "There's a numeric trigger.",
+            "why": "20+ failed screenings triggers escalation and a profile audit. Fixing it solo hides the signal everyone needs.",
+            "deep": false
+          },
+          {
+            "question": "A candidate sits at 19 failed screenings and two dodged practice sessions, and you have quietly rewritten his summary twice without logging the versions. Today he fails screening #20 — on a skill his resume claims. Which accumulated mistakes does the playbook now surface, and what is the corrective sequence?",
+            "options": [
+              "Solo-fixing a failing candidate and unlogged resume changes were already breaches; at 20+ fails the mandatory move is TL escalation for a profile audit, alongside the HOLD discussion earned by the dodged sessions",
+              "No mistakes have actually accrued yet — the formal escalation trigger sits at 25 failed screenings, so quiet optimisation remains the correct posture for another five calls",
+              "Only the dodged practice sessions matter here — screening failures are a market-conditions signal, and resume versioning is a private working habit rather than a rule",
+              "The clean corrective move is a fresh start: new marketing email, new portal accounts, and a reset tracking sheet, since accumulated history is now dragging the profile down"
+            ],
+            "correctIndex": 0,
+            "hint": "Count the breaches before today, then apply the 20+ rule.",
+            "why": "\"Never try to fix a failing candidate alone\" and version logging were both already broken; 20+ fails makes the TL audit mandatory, and dodged sessions put HOLD on the table. A fresh identity to bury history is the opposite of the audit-trail culture.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A candidate has not replied to messages for four days and missed a practice session. What comes before putting the profile on HOLD?",
+            "options": [
+              "Consulting the Team Lead",
+              "Informing the client recruiters",
+              "Deleting the tracking sheet",
+              "Pausing all other candidates"
+            ],
+            "correctIndex": 0,
+            "hint": "HOLD is not a solo decision.",
+            "why": "A profile goes on HOLD after consulting the TL. The recruiter raises the pattern; the decision is shared."
+          },
+          {
+            "question": "Why may candidates not apply to jobs on their own?",
+            "options": [
+              "Unrecorded applications cause duplicates and conflicting answers",
+              "Candidates are not permitted to view any job postings for themselves",
+              "Job portals block applications made by candidates",
+              "It would lower the recruiter's score in the tracker"
+            ],
+            "correctIndex": 0,
+            "hint": "One record of what went out.",
+            "why": "If a candidate applies separately, the sheet no longer shows the full picture: duplicates reach the same company, answers conflict, and nobody can prepare for the calls that follow."
+          }
+        ],
+        "5": [
+          {
+            "question": "A client recruiter emails: 'Your candidate interviewed well, but his application said he needs no sponsorship and he told our manager he is on OPT. Which is true?' What is the right reply?",
+            "options": [
+              "Both: he is on OPT now, and HirePeaks sponsors any H-1B, so you file nothing",
+              "Say the manager misheard him, and that he is in fact a green card holder",
+              "Do not reply at all, and withdraw the candidate from the role quietly",
+              "Blame the candidate for having confused the hiring manager in the interview"
+            ],
+            "correctIndex": 0,
+            "hint": "The two statements do not conflict.",
+            "why": "A recruiter who has spotted what looks like an inconsistency needs a prompt, straight answer. Both statements are true together: he works on OPT today, and if an H-1B is needed later HirePeaks sponsors it, so the client is not asked to file anything. Explaining this clearly keeps the relationship and keeps the candidate in play."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "You're the bridge between three worlds, and each side gets a different voice. Candidates: firm AND supportive — boundaries set on day one (they never apply on their own), and if they ghost practice sessions, the profile goes on HOLD (after checking with the TL). Team Leads: transparent — if a candidate fails 20+ screening calls, escalate for a profile audit; never secretly 'fix' a failing candidate alone. Client recruiters: professional forever — follow up even after a rejection, because tomorrow they might have the perfect role for a different candidate.",
+        "examples": [
+          "A candidate quietly self-applies to jobs. Immediate boundary conversation — the tracking sheet must stay the single record.",
+          "Rejection email arrives. The reply is still warm and professional: that recruiter is next quarter's placement channel."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "Candidates 🤝",
+              "lines": [
+                "Firm + supportive",
+                "Boundaries · HOLD via TL"
+              ]
+            },
+            {
+              "title": "Team Leads 📋",
+              "lines": [
+                "Transparent",
+                "20+ fails → audit"
+              ]
+            },
+            {
+              "title": "Client recruiters 💼",
+              "lines": [
+                "Professional",
+                "Follow up, even on a no"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

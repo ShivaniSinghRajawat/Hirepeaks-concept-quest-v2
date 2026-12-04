@@ -1,0 +1,961 @@
+{
+  "module": "application-questionnaires",
+  "title": "Application Questionnaires",
+  "concepts": [
+    {
+      "id": "eeo",
+      "title": "EEO self-identification basics",
+      "prereqs": [],
+      "lesson": "EEO means Equal Employment Opportunity. Most company applications end with a voluntary self-identification page: gender, ethnicity (Hispanic or Latino), race, veteran status and sometimes disability. Employers with 100 or more staff must report these numbers to the government, which is why they ask. The answers are kept apart from the hiring decision and never decide eligibility. We answer them from the candidate's Detail Form and keep them the same on every application, the resume and LinkedIn.",
+      "example": "A Workday application ends with 'Voluntary Self-Identification'. The recruiter opens the Detail Form and enters exactly what the candidate recorded there, as on her last application.",
+      "explainer": {
+        "kid": "At the end of many job applications there is a short survey: are you male or female, what is your ethnicity and race, are you a veteran, do you have a disability. It is a headcount, like a school counting how many students come from each neighbourhood. Big US companies must send these totals to the government every year to show they hire fairly. The hiring manager does not see your answers, and you are allowed to skip them. Our job is simple: copy the candidate's own answers from the Detail Form, and use the same answers every time.",
+        "examples": [
+          "Priya's Detail Form says Female, Not Hispanic, Asian, Not a veteran. Every application for her carries exactly those four answers.",
+          "A form adds 'date of birth' to the EEO page. That is not a normal EEO question, so the recruiter stops and asks the TL."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "Voluntary: may answer or decline",
+              "good": true
+            },
+            {
+              "label": "Answer from the Detail Form",
+              "good": true
+            },
+            {
+              "label": "Same answers on every application",
+              "good": true
+            },
+            {
+              "label": "Guessing from a name or photo",
+              "good": false
+            },
+            {
+              "label": "Treating EEO as an eligibility question",
+              "good": false
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "What does EEO stand for?",
+            "options": [
+              "Equal Employment Opportunity",
+              "Employee Eligibility Office",
+              "Employer Entry Onboarding",
+              "Equal Earnings Order"
+            ],
+            "correctIndex": 0,
+            "hint": "It is about fairness in hiring.",
+            "why": "Equal Employment Opportunity: US law forbids discrimination in hiring, and the EEO page of an application collects data that helps check employers are being fair."
+          },
+          {
+            "question": "Is the EEO self-identification page of an application compulsory?",
+            "options": [
+              "No — it is voluntary",
+              "Yes — the application is rejected without it",
+              "Yes — but only for visa holders",
+              "Only for roles paying over $100,000"
+            ],
+            "correctIndex": 0,
+            "hint": "Look for the word 'voluntary' on the form.",
+            "why": "Self-identification is voluntary. Forms offer a choice such as 'I do not wish to answer', and declining cannot be held against the applicant."
+          },
+          {
+            "question": "Do the EEO answers affect whether the candidate gets the job?",
+            "options": [
+              "No — they are kept apart from the hiring decision",
+              "Yes — they decide who is interviewed",
+              "Yes — they set the starting salary",
+              "Only when two candidates are equally qualified"
+            ],
+            "correctIndex": 0,
+            "hint": "They are for reporting, not for choosing.",
+            "why": "EEO answers are stored separately from the application and used for anonymous reporting. Hiring managers are not meant to see them when deciding."
+          }
+        ],
+        "2": [
+          {
+            "question": "Why do US employers collect EEO data from applicants at all?",
+            "options": [
+              "Larger employers must report workforce data to the EEOC",
+              "To decide which applicants need visa sponsorship",
+              "To verify each applicant's identity before the first interview",
+              "To set pay scales for different groups of staff"
+            ],
+            "correctIndex": 0,
+            "hint": "Think annual reporting, not screening.",
+            "why": "Employers with 100 or more employees file an EEO-1 report each year, counting their workforce by job category, sex and race or ethnicity. The self-identification page is how they gather the numbers."
+          },
+          {
+            "question": "Where do the answers to a candidate's EEO questions come from?",
+            "options": [
+              "The candidate's own details, as recorded on the Detail Form",
+              "The recruiter's judgement from the candidate's name",
+              "Whichever options most applicants choose",
+              "The client's preferred profile"
+            ],
+            "correctIndex": 0,
+            "hint": "It is self-identification.",
+            "why": "These questions describe the candidate's own identity. They are answered from the Detail Form the candidate completed, the same way every time, and never guessed from a name or a photo."
+          },
+          {
+            "question": "Which questions usually appear on an EEO self-identification page?",
+            "options": [
+              "Gender, ethnicity, race, veteran status, sometimes disability",
+              "Salary history, notice period and three professional references",
+              "Visa type, sponsorship need and I-9 documents",
+              "Marital status, age and number of children"
+            ],
+            "correctIndex": 0,
+            "hint": "Five familiar headings.",
+            "why": "The standard set is gender, ethnicity (Hispanic or Latino), race, protected veteran status, and on some forms disability. Sponsorship and salary questions are part of the application itself, not the EEO page."
+          },
+          {
+            "question": "The gender answer on an application must match which other records?",
+            "options": [
+              "The Detail Form, the resume and LinkedIn",
+              "The recruiter's own online profile",
+              "The client's stated diversity target",
+              "Nothing: it may vary between forms"
+            ],
+            "correctIndex": 0,
+            "hint": "Consistency across everything a recruiter can see.",
+            "why": "Gender is entered as recorded on the Detail Form, and it must be consistent with the resume and LinkedIn. Conflicting basics make a profile look careless or unreliable."
+          }
+        ],
+        "3": [
+          {
+            "question": "An application asks for date of birth on the EEO page 'for statistical purposes'. How should this be read?",
+            "options": [
+              "As unusual: age is not standard EEO data, so check with the TL",
+              "As standard: every EEO page asks for a date of birth",
+              "As compulsory: a missing date of birth voids the form",
+              "As a sponsorship question written in disguise"
+            ],
+            "correctIndex": 0,
+            "hint": "Compare it with the standard five headings.",
+            "why": "Standard self-identification covers sex, ethnicity, race, veteran status and sometimes disability. A date of birth request is out of pattern and involves sensitive data, so pause and ask."
+          },
+          {
+            "question": "A recruiter says: 'I always choose \"decline to answer\" on EEO pages, it is safer.' What is the more accurate view?",
+            "options": [
+              "Declining is allowed, but we answer consistently from the Detail Form",
+              "Declining is illegal and makes the whole application void",
+              "Declining guarantees an interview, since recruiters cannot then filter",
+              "Declining is required for every candidate who holds a visa"
+            ],
+            "correctIndex": 0,
+            "hint": "Allowed is not the same as our standard.",
+            "why": "Applicants may decline, and it cannot be held against them. HirePeaks answers the same way every time from the candidate's Detail Form, so that every application for a candidate is consistent."
+          }
+        ],
+        "4": [
+          {
+            "question": "Which statement correctly separates the EEO page from the rest of an application?",
+            "options": [
+              "EEO answers are voluntary data; authorization answers are facts the employer acts on",
+              "Both are voluntary, and either may be skipped without any effect on the outcome at all",
+              "Both are eligibility questions that directly decide whether she is hired",
+              "EEO answers decide eligibility; authorization answers are only statistics"
+            ],
+            "correctIndex": 0,
+            "hint": "One is for reporting, one is for deciding.",
+            "why": "Declining an EEO question has no effect on eligibility. Work authorization and sponsorship questions are different: the employer relies on them to decide whether it can hire the person at all."
+          },
+          {
+            "question": "A small startup's form has no EEO page. A colleague worries the application is incomplete. Is it?",
+            "options": [
+              "No: EEO reporting applies to larger employers, so small ones often omit it",
+              "Yes: every US job application must include an EEO page by federal law, at any size",
+              "Yes: the page appears after submission and must be requested",
+              "No: but the candidate must email the answers separately"
+            ],
+            "correctIndex": 0,
+            "hint": "Who has to report?",
+            "why": "The reporting duty applies to employers with 100 or more employees. Many small companies collect nothing, and that is not a defect in the application."
+          }
+        ],
+        "5": [
+          {
+            "question": "An ATS shows the EEO page with this note: 'Completion is voluntary. This information is kept confidential, stored separately from your application, and will not be used in any employment decision.' A candidate asks whether answering truthfully could hurt her. What is the accurate, complete answer?",
+            "options": [
+              "It is built not to: the data is kept apart from the decision, and she may answer or decline",
+              "Yes: recruiters rank applicants by these answers before reading any resume at all",
+              "No, provided she selects the majority option in each one of the categories",
+              "It depends on the state, since some states score the EEO answers of applicants"
+            ],
+            "correctIndex": 0,
+            "hint": "Purpose, separation, choice, consistency.",
+            "why": "The page exists so employers can report and monitor fairness. It is separated from the decision, answering is optional, and whichever way she answers should be the same on every application."
+          }
+        ]
+      }
+    },
+    {
+      "id": "raceeth",
+      "title": "Race & ethnicity questions",
+      "prereqs": [
+        "eeo"
+      ],
+      "lesson": "US forms ask two separate things. Ethnicity: 'Are you Hispanic or Latino?', meaning a person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin, regardless of race. Race: White (origins in Europe, the Middle East or North Africa), Black or African American, Asian (Far East, Southeast Asia or the Indian subcontinent), Native Hawaiian or Other Pacific Islander, American Indian or Alaska Native (the original peoples of North and South America, not people from India), and Two or More Races. A candidate from India normally answers Not Hispanic or Latino, then Asian. Always follow the Detail Form, never a name or a photo.",
+      "example": "A form shows 'Hispanic or Latino: Yes/No' and then a race list. For a candidate from Hyderabad whose Detail Form says Asian, the recruiter selects No, then Asian.",
+      "explainer": {
+        "kid": "American forms ask two different questions that sound like one. Question one is about ethnicity and has a single topic: is your family culture Spanish-speaking or Latin American (Mexico, Cuba, Puerto Rico, South or Central America)? That is what 'Hispanic or Latino' means. Question two is about race: White, Black, Asian, Pacific Islander, American Indian, or more than one. They are separate, so a person can be Hispanic and any race. Two traps: 'American Indian' means Native American tribes, not people from India. And people from India, Pakistan, China, Japan or the Philippines are all 'Asian'.",
+        "examples": [
+          "Rohan is from Pune. Hispanic or Latino? No. Race? Asian. He does not tick 'American Indian', which means Native American.",
+          "Maria is from Colombia. Hispanic or Latino? Yes. The race question is still answered separately, from her Detail Form."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "Ethnicity (question 1)",
+              "lines": [
+                "Hispanic or Latino?",
+                "Spanish / Latin American culture or origin",
+                "Yes or No"
+              ]
+            },
+            {
+              "title": "Race (question 2)",
+              "lines": [
+                "White · Black · Asian",
+                "Pacific Islander · American Indian",
+                "Two or More Races"
+              ]
+            },
+            {
+              "title": "From India?",
+              "lines": [
+                "Hispanic: No",
+                "Race: Asian",
+                "Not 'American Indian'"
+              ]
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "On US forms, 'Hispanic or Latino' is treated as…",
+            "options": [
+              "An ethnicity, asked separately from race",
+              "A race, listed alongside Asian and White",
+              "A nationality, proven by passport",
+              "A language test result"
+            ],
+            "correctIndex": 0,
+            "hint": "It gets its own yes/no question.",
+            "why": "US forms treat Hispanic or Latino as an ethnicity. It is asked on its own, and the race question follows separately."
+          },
+          {
+            "question": "What does 'Hispanic or Latino' mean on a US application?",
+            "options": [
+              "A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin",
+              "Any person who speaks more than one language",
+              "Any person born outside the United States",
+              "A person from Southern Europe or the Mediterranean"
+            ],
+            "correctIndex": 0,
+            "hint": "Spanish culture or origin.",
+            "why": "The federal definition is a person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin, regardless of race."
+          },
+          {
+            "question": "Which race category covers people with origins in India?",
+            "options": [
+              "Asian",
+              "American Indian or Alaska Native",
+              "White",
+              "Native Hawaiian or Other Pacific Islander"
+            ],
+            "correctIndex": 0,
+            "hint": "The Indian subcontinent is part of Asia.",
+            "why": "'Asian' covers origins in the Far East, Southeast Asia and the Indian subcontinent, including India, Pakistan, China, Japan, Korea and the Philippines."
+          }
+        ],
+        "2": [
+          {
+            "question": "Who does the category 'American Indian or Alaska Native' describe?",
+            "options": [
+              "The original peoples of North and South America",
+              "People born in India who now live in America",
+              "Any American citizen who is of Indian descent or origin",
+              "Anyone who lives in the state of Alaska"
+            ],
+            "correctIndex": 0,
+            "hint": "The word 'Indian' here has nothing to do with India.",
+            "why": "It refers to Native American peoples and their tribal communities. A candidate from India is 'Asian'. This is the most common mis-click on the race question."
+          },
+          {
+            "question": "A form asks 'Are you Hispanic or Latino?' and then 'What is your race?'. A candidate from Hyderabad should have which pair of answers?",
+            "options": [
+              "No, then Asian",
+              "Yes, then Asian",
+              "No, then American Indian",
+              "Yes, then Two or More Races"
+            ],
+            "correctIndex": 0,
+            "hint": "Two questions, two answers.",
+            "why": "She is not of Spanish culture or origin, so the ethnicity answer is No. Her race category is Asian. Some forms also offer 'South Asian', which is then the more specific choice."
+          },
+          {
+            "question": "What does 'regardless of race' mean in the Hispanic or Latino definition?",
+            "options": [
+              "A Hispanic person can be of any race",
+              "Hispanic people must leave the race question blank",
+              "Hispanic is the largest race category",
+              "Race is decided by the employer for Hispanic applicants"
+            ],
+            "correctIndex": 0,
+            "hint": "Ethnicity and race are separate ideas.",
+            "why": "US forms ask two separate questions. Ethnicity asks one thing only: are you Hispanic or Latino, meaning of Spanish-speaking or Latin American culture or origin. Race asks about groups such as White, Black, Asian. Because they are separate, a person answers both, and the answers do not depend on each other. Someone from Cuba can be Hispanic and Black; someone from Argentina can be Hispanic and White. 'Regardless of race' is the form's way of saying exactly that."
+          }
+        ],
+        "3": [
+          {
+            "question": "A form combines both questions into one list: 'Hispanic or Latino; White; Black or African American; Asian; …' and allows one choice. What does a candidate of Indian origin select?",
+            "options": [
+              "Asian",
+              "Hispanic or Latino",
+              "White",
+              "Two or More Races"
+            ],
+            "correctIndex": 0,
+            "hint": "The combined list still contains her category.",
+            "why": "Many forms use one combined list in which each race option means 'not Hispanic or Latino'. The correct single choice for Indian origin remains Asian."
+          },
+          {
+            "question": "When is 'Two or More Races' the right choice?",
+            "options": [
+              "When the person identifies with more than one race",
+              "When the person holds passports of two different countries",
+              "When the person speaks two or more languages",
+              "When the recruiter cannot tell which box fits"
+            ],
+            "correctIndex": 0,
+            "hint": "It describes the person, not the recruiter's doubt.",
+            "why": "It is for people who identify with more than one race. It is never a fallback for uncertainty: when unsure, the answer is on the Detail Form or with the candidate."
+          }
+        ],
+        "4": [
+          {
+            "question": "A form offers 'Asian (not Hispanic or Latino)' and, under it, sub-options: East Asian, South Asian, Southeast Asian. A candidate from Chennai should be recorded as…",
+            "options": [
+              "Asian, with the South Asian sub-option",
+              "Asian, with the Southeast Asian sub-option",
+              "East Asian, as India lies east of Europe",
+              "Asian, with no sub-option, since they are optional"
+            ],
+            "correctIndex": 0,
+            "hint": "Which region is the Indian subcontinent?",
+            "why": "India, Pakistan, Bangladesh, Sri Lanka and Nepal are South Asia. Southeast Asia means countries such as Vietnam, Thailand and the Philippines; East Asia means China, Japan and Korea."
+          }
+        ],
+        "5": []
+      }
+    },
+    {
+      "id": "disvet",
+      "title": "Disability & veteran questions",
+      "prereqs": [
+        "eeo"
+      ],
+      "lesson": "Two more voluntary questions. Disability: the candidate says whether she has a disability; it is her own answer, about herself. A 'reasonable accommodation' is an adjustment that lets a person with a disability apply for or do a job, such as extra time on a test. The federal disability form CC-305 was discontinued from 21 September 2026, but some employers still ask and it is still voluntary. Veteran: 'protected veteran' is about service in the US military only. A candidate with no US military service is 'not a protected veteran', and a details box is answered No or N/A.",
+      "example": "A form asks 'Are you a protected veteran?' with options. The candidate served in no military, so the recruiter selects 'I am not a protected veteran'.",
+      "explainer": {
+        "kid": "A veteran, on a US job form, means someone who served in the United States military: army, navy, air force. It does not mean someone with years of work experience, and it does not cover another country's army. So for almost all our candidates the answer is 'I am not a protected veteran'. The disability question asks whether a person has a long-term condition that limits a major life activity. Only the candidate can answer that about herself, and she is allowed not to. If someone does need help, such as extra time in a test, that help is called a reasonable accommodation.",
+        "examples": [
+          "A candidate did two years of national service in another country. The US form is about US service, so the answer is still 'not a protected veteran'.",
+          "A form has a box: 'If yes, give details.' The answer above was No, so the box gets N/A."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "Veteran = US military service only",
+              "good": true
+            },
+            {
+              "label": "No US service: 'not a protected veteran'",
+              "good": true
+            },
+            {
+              "label": "Disability: the candidate's own answer",
+              "good": true
+            },
+            {
+              "label": "Recruiter guessing a disability answer",
+              "good": false
+            },
+            {
+              "label": "Counting work experience as 'veteran'",
+              "good": false
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "Who decides the answer to a disability question on an application?",
+            "options": [
+              "The candidate, about herself",
+              "The recruiter, from the resume",
+              "The employer's HR team",
+              "The staffing vendor"
+            ],
+            "correctIndex": 0,
+            "hint": "Only the person concerned can know.",
+            "why": "Disability status is personal and often invisible. It is the candidate's own answer, recorded on her Detail Form, and never assumed by anyone else."
+          },
+          {
+            "question": "What is a 'reasonable accommodation'?",
+            "options": [
+              "An adjustment that lets a person with a disability apply for or do a job",
+              "A hotel booking for an onsite interview",
+              "A relocation payment for new hires",
+              "A higher salary for hard-to-fill roles"
+            ],
+            "correctIndex": 0,
+            "hint": "Think adjustments, not housing.",
+            "why": "Examples are extra time on a test, a screen reader, or a modified schedule. Employers must consider such requests for qualified people with disabilities."
+          },
+          {
+            "question": "Is a person who served in the Indian Army a 'protected veteran' on a US form?",
+            "options": [
+              "No — the term covers US military service",
+              "Yes — all military service counts",
+              "Yes — if the service lasted over two years",
+              "Only if the person is now a US citizen"
+            ],
+            "correctIndex": 0,
+            "hint": "Which country's forces?",
+            "why": "Protected veteran status under US law is about service in the US Armed Forces. Foreign service is not covered by the question."
+          }
+        ],
+        "2": [
+          {
+            "question": "A form asks: 'Do you require reasonable accommodations or adjustments?' followed by 'If yes, give details; if not, enter N/A.' The candidate's Detail Form says none are needed. What is entered?",
+            "options": [
+              "No, and N/A in the details box",
+              "Yes, and 'to be discussed' in the details box",
+              "No, and the box left empty",
+              "Yes, and N/A in the details box"
+            ],
+            "correctIndex": 0,
+            "hint": "Follow the instruction on the form exactly.",
+            "why": "The truthful answer is No, and the form tells you what to put in the follow-up box. Leaving a required follow-up empty can block submission."
+          }
+        ],
+        "3": [
+          {
+            "question": "Under US disability law, which of these can count as a disability?",
+            "options": [
+              "Conditions like diabetes or deafness that limit a major life activity",
+              "Only conditions that require the use of a wheelchair",
+              "Only conditions certified by a US government doctor",
+              "Any temporary illness, such as a cold or the flu"
+            ],
+            "correctIndex": 0,
+            "hint": "The definition is broad and includes invisible conditions.",
+            "why": "A disability is a physical or mental impairment that substantially limits a major life activity, or a history of one. Many are not visible, which is why only the candidate can answer."
+          }
+        ],
+        "4": [
+          {
+            "question": "Which statement about the veteran question is accurate?",
+            "options": [
+              "It is voluntary and for reporting; no US service means 'not a protected veteran'",
+              "It is compulsory, and veterans must be hired ahead of others under federal law",
+              "It applies only to applicants who are over the age of forty",
+              "It asks whether the applicant personally supports the military"
+            ],
+            "correctIndex": 0,
+            "hint": "Voluntary, reporting, factual.",
+            "why": "Employers report veteran hiring, so the question is on most forms. It is voluntary and does not decide the outcome. A candidate who never served in the US military is not a protected veteran."
+          }
+        ],
+        "5": [
+          {
+            "question": "A form lists four veteran options: 'I identify as one or more of the classifications of protected veteran', 'I am a veteran but not a protected veteran', 'I am not a veteran', and 'I do not wish to answer'. A candidate did two years of mandatory national service in South Korea and none in the US. Which option is accurate, and why?",
+            "options": [
+              "'I am not a veteran': the options refer to US military service only",
+              "'I am a veteran but not a protected veteran': any service counts",
+              "'I identify as a protected veteran': national service is a campaign",
+              "'I do not wish to answer': foreign service must never be disclosed"
+            ],
+            "correctIndex": 0,
+            "hint": "Read all four options against US service.",
+            "why": "The veteran classifications on US forms are defined by service in the US Armed Forces. With no US service, the accurate choice is that he is not a veteran. Declining is permitted but is not the house practice."
+          },
+          {
+            "question": "A portal asks, on its final page: 'Is there any additional information you would like to disclose that might impact your ability to perform the essential functions of this role?' The candidate has a managed health condition that does not affect her work. What is the sound approach?",
+            "options": [
+              "Use her answer: if nothing affects the essential functions, say so, with no medical detail",
+              "Describe the health condition in full on the form, in order to be on the safe side",
+              "Write 'will discuss at offer stage' on every application that she makes",
+              "Skip the application entirely, because the question itself is unlawful"
+            ],
+            "correctIndex": 0,
+            "hint": "What exactly does the question ask?",
+            "why": "The question is about ability to perform essential functions, not about medical history. If her condition has no such impact, 'No' is accurate. The answer is hers to give, and her health details stay private."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sponsorq",
+      "title": "Work-authorization & sponsorship questions",
+      "prereqs": [
+        "workauth",
+        "h1b"
+      ],
+      "lesson": "Sponsorship means an employer files immigration paperwork so a person can work. Applications ask about it in several ways. 'Are you legally authorized to work in the US?' Yes, for any candidate with a valid EAD. 'Do you require sponsorship now?' No. 'Will you require sponsorship in the future?' No: this is the HirePeaks standard, because if an H-1B is needed later, HirePeaks, as the consultancy, sponsors it, so the hiring company is not asked to. Other wordings ask the same thing ('unrestricted right to work', 'excluding H-1B transfers'). A question about the candidate's current status, such as 'Are you in F-1 OPT status?', is answered with the fact.",
+      "example": "A form asks an OPT candidate: authorized to work? sponsorship now? sponsorship in future? The entries are Yes, No, No.",
+      "explainer": {
+        "kid": "Imagine a company wants to hire someone who needs a work visa. The company has to fill in government forms, pay fees and wait. That is called sponsoring, and many companies do not want to do it, so their application asks: 'Will you need us to sponsor you, now or later?' For our candidates the answer is No. Today they work on their own work permit, the EAD. And if they need an H-1B visa later, HirePeaks, the consultancy, is the one that sponsors it. The hiring company never has to file anything. Keep that one sentence ready, because recruiters sometimes ask how an OPT candidate can say No.",
+        "examples": [
+          "Form: 'Will you now or in the future require sponsorship?' Entry: No. Reason: HirePeaks sponsors any H-1B, not the hiring company.",
+          "A recruiter asks, 'She is on OPT, so how is it No?' Answer: 'She works on OPT today, and HirePeaks files any H-1B later. You file nothing.'"
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "Authorized to work?",
+              "lines": [
+                "Yes",
+                "The EAD is the proof"
+              ]
+            },
+            {
+              "title": "Sponsorship now?",
+              "lines": [
+                "No",
+                "Nothing to file to start"
+              ]
+            },
+            {
+              "title": "Sponsorship in future?",
+              "lines": [
+                "No",
+                "HirePeaks sponsors any H-1B"
+              ]
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "On a job application, what does 'sponsorship' mean?",
+            "options": [
+              "The employer files immigration paperwork so the person can work",
+              "The employer pays for the candidate's degree",
+              "A current employee recommends the candidate",
+              "The candidate pays a fee to apply"
+            ],
+            "correctIndex": 0,
+            "hint": "Think visa petition.",
+            "why": "A foreign worker cannot simply apply for a US work visa alone. For visas such as the H-1B, an employer must apply to the government on the worker's behalf: it files a petition, pays the fees and lawyers, and takes responsibility for the job. That is sponsorship. It costs the employer money, time and uncertainty, which is why applications ask about it. For our candidates the sponsor, when one is needed, is HirePeaks."
+          },
+          {
+            "question": "'Are you authorized to work in the country in which you are applying?' What is the accurate answer for a candidate with a valid OPT EAD?",
+            "options": [
+              "Yes",
+              "No",
+              "Only after an H-1B is approved",
+              "Only for unpaid roles"
+            ],
+            "correctIndex": 0,
+            "hint": "The EAD is the authorization.",
+            "why": "A valid EAD means the candidate is legally authorized to work today. This question asks about now, not about the future."
+          },
+          {
+            "question": "Which of these candidates will need an employer to sponsor a visa in the future?",
+            "options": [
+              "A candidate on F-1 OPT",
+              "A green card holder",
+              "A US citizen",
+              "A naturalized US citizen"
+            ],
+            "correctIndex": 0,
+            "hint": "Whose authorization runs out?",
+            "why": "OPT is temporary. To keep working after it ends, an OPT candidate needs an H-1B, which an employer must sponsor. For our candidates that sponsor is HirePeaks, the consultancy, not the hiring company. Citizens and green card holders never need sponsorship."
+          }
+        ],
+        "2": [
+          {
+            "question": "'Do you now, or will you in the future, require sponsorship for employment visa status?' How many separate things does this question ask?",
+            "options": [
+              "Two: sponsorship needed now, and needed later",
+              "One: whether a visa is held today",
+              "Three: visa, salary and relocation",
+              "None: it is a statistical question"
+            ],
+            "correctIndex": 0,
+            "hint": "'Now' and 'in the future' are both in the sentence.",
+            "why": "The question covers the present and the future together, so read both halves. For our candidates both halves are No: nothing needs to be filed today, and if an H-1B is needed later, HirePeaks, as the consultancy, sponsors it, so the hiring company is not asked to."
+          },
+          {
+            "question": "'Are you currently in a student visa status (e.g. F-1 OPT/CPT)?' What is the accurate answer for an OPT candidate?",
+            "options": [
+              "Yes",
+              "No",
+              "Not applicable",
+              "Only for non-STEM"
+            ],
+            "correctIndex": 0,
+            "hint": "The question describes OPT exactly.",
+            "why": "The question asks which status she holds today, and F-1 OPT is exactly that, so the answer is Yes. This is a different question from 'Will you require sponsorship in the future?', which stays No because HirePeaks sponsors any H-1B. One is about her status; the other is about who files."
+          },
+          {
+            "question": "'Is your current work authorization tied specifically to your current employer?' For which candidate is the accurate answer Yes?",
+            "options": [
+              "An H-1B worker",
+              "An OPT candidate on initial OPT",
+              "A green card holder",
+              "A US citizen"
+            ],
+            "correctIndex": 0,
+            "hint": "Who needs a transfer petition to move?",
+            "why": "An H-1B is approved for one specific employer. The worker can only work for that employer, and changing jobs means the new employer must file a transfer petition first. So for an H-1B worker the answer is Yes. Compare the others: someone on initial OPT may work for any employer in her field, and green card holders and citizens can work anywhere. None of those is tied to an employer."
+          },
+          {
+            "question": "'Are you legally authorized to work for any employer in the United States without restriction?' For which candidates is a plain Yes accurate?",
+            "options": [
+              "US citizens and green card holders",
+              "Anyone holding any EAD card",
+              "H-1B workers at their sponsoring employer",
+              "F-1 students with on-campus jobs"
+            ],
+            "correctIndex": 0,
+            "hint": "No limit on employer, field or time.",
+            "why": "'Without restriction' means no employer tie, no field limit and no expiry that needs a sponsor. That describes citizens and permanent residents. OPT is limited to the field of study and by time; H-1B is tied to an employer."
+          }
+        ],
+        "3": [
+          {
+            "question": "'Excluding the transfer or extension of a currently valid H-1B visa, will you now or in the future require sponsorship for employment authorization?' What does the opening clause do for a current H-1B holder?",
+            "options": [
+              "It sets transfers and extensions aside, so he can answer No",
+              "It excludes all current H-1B holders from applying for the role",
+              "It means H-1B holders must always answer Yes",
+              "It asks whether the H-1B has already expired"
+            ],
+            "correctIndex": 0,
+            "hint": "Read what is excluded before answering.",
+            "why": "Read the opening clause slowly. 'Excluding the transfer or extension of a currently valid H-1B' means the employer is saying: we accept that moving your existing H-1B to us takes a transfer filing, so do not count that. A current H-1B holder who needs only a transfer or an extension can therefore answer No. Employers word it this way so that experienced H-1B workers are not knocked out by a blanket sponsorship question. For our OPT candidates the answer is also No, for a different reason: HirePeaks sponsors any future H-1B."
+          },
+          {
+            "question": "'Do you have the unrestricted right to work in the country in which this position is based?' What is this question probing?",
+            "options": [
+              "Whether a visa petition will ever be needed",
+              "Whether the candidate owns a car",
+              "Whether the candidate has a criminal record",
+              "Whether the candidate can work night shifts"
+            ],
+            "correctIndex": 0,
+            "hint": "Same concern, different words.",
+            "why": "'Unrestricted right to work' means no conditions at all: any employer, any field, no expiry date. That describes citizens and permanent residents. Employers use this wording as another way of asking the sponsorship question, often next to the standard one, to see whether the answers agree. Recognise it as the same question in different clothes and answer it consistently with the other sponsorship answers on the form."
+          }
+        ],
+        "4": [
+          {
+            "question": "A form asks a STEM OPT candidate three questions: (1) authorized to work in the US? (2) require sponsorship now? (3) require sponsorship in the future? What is the accurate set?",
+            "options": [
+              "Yes, No, No",
+              "Yes, No, Yes",
+              "No, Yes, Yes",
+              "Yes, Yes, Yes"
+            ],
+            "correctIndex": 0,
+            "hint": "Who sponsors the H-1B later?",
+            "why": "She is authorized today on her EAD (Yes). Nothing needs to be filed for her to start (No). For the future question the HirePeaks standard: the answer to 'will you need sponsorship in the future' is No, because if an H-1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to."
+          },
+          {
+            "question": "A form asks an H-4 EAD candidate: (1) 'Is your work authorization tied to your current employer?' and (2) 'Is it dependent on the visa status of a spouse or family member?' What is the accurate pair?",
+            "options": [
+              "No, then Yes",
+              "Yes, then No",
+              "No, then No",
+              "Yes, then Yes"
+            ],
+            "correctIndex": 0,
+            "hint": "Free of the employer, tied to the spouse.",
+            "why": "An H-4 EAD lets her work for any employer, so it is not employer-tied. It exists only through her spouse's H-1B status, so it is dependent on a family member."
+          }
+        ],
+        "5": [
+          {
+            "question": "One application asks an OPT candidate: (1) 'Are you authorized to work in the US?', (2) 'Are you currently in a student visa status such as F-1 OPT?' and (3) 'Will you now or in the future require sponsorship from us?'. A recruiter enters Yes, Yes, No. A colleague says the last two answers contradict each other. Who is right?",
+            "options": [
+              "The recruiter: she is on F-1 OPT, and HirePeaks, not this employer, sponsors later",
+              "The colleague: anyone in a student status has to answer Yes to question three",
+              "The colleague: question two should be No, so that all the answers line up",
+              "Neither: question three is optional and should have been left blank"
+            ],
+            "correctIndex": 0,
+            "hint": "Question two is about status; question three is about who files.",
+            "why": "Question two asks what status she holds, and F-1 OPT is the fact. Question three asks whether this employer will have to sponsor her. HirePeaks standard: the answer to 'will you need sponsorship in the future' is No, because if an H-1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to. The two answers describe different things, so they do not contradict; be ready to explain that in one sentence if a recruiter asks."
+          }
+        ]
+      }
+    },
+    {
+      "id": "visaglossary",
+      "title": "Visa types & immigration terms",
+      "prereqs": [],
+      "lesson": "Application drop-downs list many visa types. B-1/B-2 is a visitor visa for business trips or tourism, with no right to work. J-1 is for exchange visitors such as research scholars, trainees and interns; some J-1 holders must spend two years in their home country before an H-1B or green card, and that rule does not apply to F-1 students. L-1 moves an employee within the same company from abroad to the US. TN is only for citizens of Canada and Mexico. H-1B, TN, E-3 and O-1 are all work statuses that an employer has to support.",
+      "example": "A drop-down lists B-1/B-2, F-1, J-1, H-1B, L-1, TN. For an OPT candidate the visa type is F-1; TN is never right for an Indian citizen.",
+      "explainer": {
+        "kid": "Visa names look like a bowl of alphabet soup, but each one has a simple job. B-1/B-2 is a visitor ticket: meetings or holidays, no working. F-1 is the student visa. J-1 is for exchange visitors like research scholars and interns, and some of them must go home for two years afterwards. L-1 is for a company moving its own employee to its US office. TN is a special work pass only for Canadians and Mexicans. H-1B is the main work visa that an employer sponsors. When a form lists them, pick the one the candidate really holds, from the Detail Form.",
+        "examples": [
+          "A form asks, 'Are you subject to the two-year home-country requirement?' The candidate has only ever held F-1, so the answer is No.",
+          "A recruiter sees 'TN' in a list and wonders if it fits. It is only for Canadian and Mexican citizens, so not for our Indian candidates."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "No work allowed",
+              "lines": [
+                "B-1 / B-2 visitor",
+                "Business trips, tourism"
+              ]
+            },
+            {
+              "title": "Study & exchange",
+              "lines": [
+                "F-1 student",
+                "J-1 exchange visitor"
+              ]
+            },
+            {
+              "title": "Work statuses",
+              "lines": [
+                "H-1B (sponsored)",
+                "L-1 (same company)",
+                "TN (Canada, Mexico)"
+              ]
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "What is a B-1/B-2 visa?",
+            "options": [
+              "A visitor visa for business trips or tourism",
+              "A work visa for engineers",
+              "A student visa for universities",
+              "A permanent residence permit"
+            ],
+            "correctIndex": 0,
+            "hint": "B is for visitors.",
+            "why": "B-1 and B-2 are visitor visas. B-1 is for short business visits, such as attending meetings or a conference. B-2 is for tourism, family visits or medical treatment. They are often issued together as 'B-1/B-2'. Neither allows the holder to take a job in the US. If a candidate says she is in the US on a B visa, she is not authorized to work."
+          },
+          {
+            "question": "What is an L-1 visa for?",
+            "options": [
+              "Transferring an employee within the same company from abroad to the US",
+              "Studying for a US master's degree",
+              "Seasonal farm work",
+              "Short tourist visits"
+            ],
+            "correctIndex": 0,
+            "hint": "Intra-company transfer.",
+            "why": "The L-1 moves managers and specialised staff from a company's foreign office to its US office. L-2 is for their spouses and children."
+          }
+        ],
+        "2": [
+          {
+            "question": "The TN status listed on many forms is available to citizens of which countries?",
+            "options": [
+              "Canada and Mexico",
+              "India and China",
+              "Australia and New Zealand",
+              "Any country with a US embassy"
+            ],
+            "correctIndex": 0,
+            "hint": "A North American trade agreement.",
+            "why": "TN is a work status created by the trade agreement between the US, Canada and Mexico (USMCA, formerly NAFTA). Only Canadian and Mexican citizens in certain professions can use it. It appears in drop-down lists on many forms, but it is not available to Indian citizens, so it is never the right choice for most of our candidates."
+          },
+          {
+            "question": "A form says 'require sponsorship (e.g. H-1B, TN, E-3, O-1)'. What do these examples have in common?",
+            "options": [
+              "Each is a work status an employer must support",
+              "Each is a type of university student visa",
+              "Each is a category of family green card",
+              "Each is open only to citizens of the United States"
+            ],
+            "correctIndex": 0,
+            "hint": "They are examples, not a complete list.",
+            "why": "H-1B, TN, E-3 and O-1 are all work statuses that exist only because an employer supports them with paperwork. H-1B is the general specialty-worker visa, TN is for Canadians and Mexicans, E-3 is for Australians, and O-1 is for people of extraordinary ability. The 'e.g.' tells you the list is only examples: the question is about any employer-supported work status, not just the four named."
+          }
+        ],
+        "3": [
+          {
+            "question": "A candidate has only ever held F-1 status. How is 'Are you subject to the two-year home-country physical presence requirement?' answered?",
+            "options": [
+              "No — it applies to certain J-1 visitors, not F-1 students",
+              "Yes — every student visa carries the two-year requirement",
+              "Yes — unless the degree was in a STEM field",
+              "It cannot be answered without hiring a lawyer"
+            ],
+            "correctIndex": 0,
+            "hint": "Check the visa history on the Detail Form.",
+            "why": "The two-year home-country rule belongs to the J-1 exchange visitor visa. Some J-1 visitors, for example those funded by a government or trained in certain fields, must go home for two years before they can get an H-1B or a green card. It has nothing to do with F-1 student status. A candidate who has only ever held F-1 answers No. If the Detail Form shows a J-1 at any point in the past, ask the candidate whether the rule applied to her and whether she received a waiver."
+          }
+        ],
+        "4": [],
+        "5": []
+      }
+    },
+    {
+      "id": "usperson",
+      "title": "U.S. person & export control",
+      "prereqs": [
+        "gcusc"
+      ],
+      "lesson": "Some jobs touch technology the US government controls, such as defence, aerospace or advanced chips. Two rule sets apply: ITAR (International Traffic in Arms Regulations) and EAR. They control who may access sensitive US technology and data. Showing it to a foreign national, even inside a US office, counts as an export, so employers ask 'Are you a U.S. person?'. A U.S. person is a citizen, a green card holder, a refugee or an asylee. OPT, H-1B and H-4 EAD holders are authorized to work but are not U.S. persons, so the answer is No, and such roles are usually a skip.",
+      "example": "A form asks: 'Are you a U.S. person as defined under ITAR?' For an H-1B candidate the answer is No, because H-1B is a temporary status.",
+      "explainer": {
+        "kid": "Some technology is treated like a secret recipe that must not leave the country: rockets, weapons, certain chips and software. The US has rules, called ITAR and EAR, about who is allowed to see those recipes. Showing one to a person who is not a 'U.S. person' counts as sending it abroad, even if that person is sitting in an office in Texas. A U.S. person means a citizen or a green card holder (and refugees and asylees). A candidate on OPT or H-1B can work legally but is not a U.S. person. So when a form asks, the answer is No, and jobs that require it are not for those candidates.",
+        "examples": [
+          "A JD's last line says 'must be a U.S. person due to export control'. The H-1B candidate is not one, so the posting is skipped.",
+          "A green card candidate sees the same line. He is a U.S. person, so he can apply."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "US citizen: U.S. person",
+              "good": true
+            },
+            {
+              "label": "Green card holder: U.S. person",
+              "good": true
+            },
+            {
+              "label": "Refugee / asylee: U.S. person",
+              "good": true
+            },
+            {
+              "label": "OPT or STEM OPT: not a U.S. person",
+              "good": false
+            },
+            {
+              "label": "H-1B or H-4 EAD: not a U.S. person",
+              "good": false
+            }
+          ]
+        }
+      },
+      "questions": {
+        "1": [
+          {
+            "question": "Is a candidate on F-1 OPT a 'U.S. person' for export-control purposes?",
+            "options": [
+              "No",
+              "Yes",
+              "Yes, once the EAD arrives",
+              "Yes, after one year of work"
+            ],
+            "correctIndex": 0,
+            "hint": "Temporary status does not qualify.",
+            "why": "A U.S. person is a citizen, permanent resident, refugee or asylee. Students and temporary workers, including OPT, H-1B and H-4 EAD holders, are foreign persons under these rules."
+          },
+          {
+            "question": "What are export control rules mainly designed to do?",
+            "options": [
+              "Control who may access sensitive US technology and data",
+              "Limit how many products a company may sell",
+              "Set import taxes on foreign goods",
+              "Decide which staff may travel abroad"
+            ],
+            "correctIndex": 0,
+            "hint": "Sensitive technology and who sees it.",
+            "why": "Export controls restrict the transfer of sensitive technology, including sharing it with foreign nationals inside the US. That is why some job applications ask about citizenship status."
+          }
+        ],
+        "2": [
+          {
+            "question": "Is an H-1B worker a 'U.S. person'?",
+            "options": [
+              "No — H-1B is a temporary status",
+              "Yes — any work visa qualifies",
+              "Yes — after the six-year maximum",
+              "Yes — if the employer is a US company"
+            ],
+            "correctIndex": 0,
+            "hint": "Work authorization is not the test.",
+            "why": "The test is citizenship, permanent residence, or refugee or asylee status. An H-1B worker is fully work-authorized and still a foreign person for export control."
+          },
+          {
+            "question": "A form asks: 'Are you a citizen of a country that requires an export control license to access certain technologies?' Why would an employer ask?",
+            "options": [
+              "It may need a licence to share controlled technology with her",
+              "It wants to offer the candidate a relocation bonus",
+              "It pays different salaries according to an employee's nationality",
+              "It needs the answer for its annual EEO report"
+            ],
+            "correctIndex": 0,
+            "hint": "Sharing with a foreign national can itself be an 'export'.",
+            "why": "US export rules treat showing controlled technology to a foreign national, even inside a US office, as an export to that person's home country. For some countries and technologies the employer would first need a government licence. So the employer asks about citizenship to find out whether hiring this person would require a licence, how long that would take, and whether it is possible at all. It is a compliance question, separate from EEO and from sponsorship."
+          }
+        ],
+        "3": [
+          {
+            "question": "A form asks: 'If applying for a federal contract role, are you a US citizen?' What is the accurate answer for our typical candidate, and what does the question signal?",
+            "options": [
+              "No; and it signals a role likely to need citizenship, which is a skip",
+              "Yes; every work-authorized person may answer Yes",
+              "No; but the role remains fully open",
+              "Leave it blank; the question is optional for anyone who holds a work visa"
+            ],
+            "correctIndex": 0,
+            "hint": "Answer, then read the signal.",
+            "why": "The truthful answer is No. Federal contract roles that need citizenship are on the skip list, so the question itself usually tells you this posting is not for the candidate."
+          }
+        ],
+        "4": [
+          {
+            "question": "A questionnaire includes: 'Have you ever been debriefed from a Special Access Program?' and 'Are you willing to take a polygraph if a federal client requires it?' What do these tell you about the role?",
+            "options": [
+              "It supports highly classified work, so it is closed to non-citizens",
+              "It is a standard corporate role with an unusually thorough HR process",
+              "It is a remote role that needs identity checks",
+              "It is open to anyone who agrees to the polygraph"
+            ],
+            "correctIndex": 0,
+            "hint": "Special Access Programs sit above ordinary clearances.",
+            "why": "SAP and polygraph wording belongs to the most restricted government work. Willingness is not the issue; eligibility is, and it requires citizenship."
+          }
+        ],
+        "5": [
+          {
+            "question": "A posting has no eligibility wording at all, but the application's required questions include 'Are you a U.S. Person as defined by 8 U.S.C. 1324b(a)(3)?'. Your candidate is on OPT and an 82% match. What is the correct handling?",
+            "options": [
+              "Answer No truthfully, expect a knockout, and note that team as a poor target",
+              "Answer Yes, since she is lawfully present and working in the United States today",
+              "Abandon the form half-completed, so that no answer is ever recorded",
+              "Answer Yes on the form and explain her real status at interview"
+            ],
+            "correctIndex": 0,
+            "hint": "Lawfully present is not the definition.",
+            "why": "The law the question cites lists who counts as a U.S. person: citizens, nationals, permanent residents, refugees and asylees. A candidate on OPT is authorized to work but is none of these, so the factual answer is No, and on a required knockout question that will probably end this application. That is the correct outcome: this is a status fact that the employer verifies at hiring, and a wrong Yes would be found then, costing the offer. Note in the sheet that this team asks the question, so the next recruiter does not spend time on it."
+          }
+        ]
+      }
+    }
+  ]
+}

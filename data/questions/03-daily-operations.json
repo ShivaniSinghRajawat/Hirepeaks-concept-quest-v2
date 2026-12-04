@@ -1,0 +1,952 @@
+{
+  "module": "daily-operations",
+  "title": "Daily Operations",
+  "concepts": [
+    {
+      "id": "timezones",
+      "title": "US time zones vs. IST",
+      "prereqs": [],
+      "lesson": "The US has four main zones, all BEHIND IST. Winter (early November to mid-March, Standard Time): EST is 10:30 behind IST, CST 11:30, MST 12:30, PST 13:30. Summer (mid-March to early November, Daylight Time): US clocks move forward one hour but India's never move, so every gap shrinks by one hour — EDT 9:30, CDT 10:30, MDT 11:30, PDT 12:30. Shortcut: to turn a US time into IST, add the gap. Rule: always check the date before converting — the US switches on the second Sunday of March and the first Sunday of November. The live clocks at the top of this page always show the real current times.",
+      "example": "\"10:00 AM Eastern\" in July = 7:30 PM IST (EDT, 9:30 behind). Calculate with the winter gap instead and the candidate logs in at 8:30 PM — one hour late, interview missed.",
+      "questions": {
+        "1": [
+          {
+            "question": "Is India ahead of or behind the US time zones?",
+            "options": [
+              "Ahead — every US zone is behind IST",
+              "Behind all four US zones",
+              "Level with the Eastern zone",
+              "It varies by US state"
+            ],
+            "correctIndex": 0,
+            "hint": "The sun reaches India first.",
+            "why": "IST is ahead of all four US zones — by 9:30 to 13:30 hours, depending on the zone and the season."
+          },
+          {
+            "question": "How many main US time zones do we deal with?",
+            "options": [
+              "Four — Eastern, Central, Mountain, Pacific",
+              "Two — East and West",
+              "Three — East, Middle, West",
+              "Six, including island zones"
+            ],
+            "correctIndex": 0,
+            "hint": "E, C, M, P.",
+            "why": "Eastern, Central, Mountain and Pacific are the four that matter for scheduling — each one hour apart, moving west."
+          },
+          {
+            "question": "Which country shifts its clocks twice a year?",
+            "options": [
+              "The US — India does not",
+              "India — the US does not",
+              "Both countries shift them",
+              "Neither country shifts them"
+            ],
+            "correctIndex": 0,
+            "hint": "Daylight saving.",
+            "why": "The US springs forward in March and falls back in November; India stays fixed all year — which is exactly why the gap to IST changes by an hour."
+          }
+        ],
+        "2": [
+          {
+            "question": "A call is set for 9:00 AM EST (winter). What time is that in IST?",
+            "options": [
+              "7:30 PM",
+              "6:30 PM",
+              "8:30 PM",
+              "5:30 PM"
+            ],
+            "correctIndex": 0,
+            "hint": "EST is 10:30 behind IST — add the gap.",
+            "why": "9:00 AM + 10:30 = 7:30 PM IST. In winter the Eastern gap is 10 hours 30 minutes."
+          },
+          {
+            "question": "During which part of the year is the US on Daylight Time (EDT, CDT, MDT, PDT)?",
+            "options": [
+              "Mid-March to early November",
+              "Early November to mid-March",
+              "January through June only",
+              "The entire calendar year"
+            ],
+            "correctIndex": 0,
+            "hint": "Summer, broadly — spring forward, fall back.",
+            "why": "Daylight Time runs from the second Sunday of March to the first Sunday of November. The rest of the year is Standard Time (EST, CST, MST, PST), with gaps one hour larger."
+          },
+          {
+            "question": "How far behind IST is Pacific time in winter (PST)?",
+            "options": [
+              "13:30 hours",
+              "12:30 hours",
+              "11:30 hours",
+              "10:30 hours"
+            ],
+            "correctIndex": 0,
+            "hint": "Eastern is 10:30 in winter; Pacific is three zones further west.",
+            "why": "PST is 13 hours 30 minutes behind IST. In summer (PDT) the gap narrows to 12:30."
+          }
+        ],
+        "3": [
+          {
+            "question": "An interview is at 11:00 AM Central time in July. What is that in IST?",
+            "options": [
+              "9:30 PM",
+              "10:30 PM",
+              "8:30 PM",
+              "7:30 PM"
+            ],
+            "correctIndex": 0,
+            "hint": "July means Daylight Time: CDT, not CST.",
+            "why": "July = Daylight Time. CDT is 10:30 behind IST, so 11:00 AM + 10:30 = 9:30 PM IST. Using the winter gap (11:30) gives 10:30 PM — one hour late, and a missed interview.",
+            "deep": false
+          },
+          {
+            "question": "An interview is at 4:00 PM Mountain time in December. What is that in IST?",
+            "options": [
+              "4:30 AM the next day",
+              "3:30 AM the next day",
+              "11:30 PM the same day",
+              "5:30 AM the next day"
+            ],
+            "correctIndex": 0,
+            "hint": "MST is 12:30 behind — and watch the date roll over.",
+            "why": "December = Standard Time. MST is 12:30 behind IST: 4:00 PM + 12:30 = 4:30 AM IST the following day. Always state the day as well as the time when the conversion crosses midnight.",
+            "deep": false
+          },
+          {
+            "question": "A recruiter writes: \"Final round Friday 9 AM Pacific; the hiring manager joins from New York at his noon.\" Your candidate sits in Hyderabad, and the interview is in late July. Cross-check the recruiter's internal math, then give the exact IST login time:",
+            "options": [
+              "The math checks out — 9 AM PDT is noon EDT — and the candidate logs in at 9:30 PM IST on Friday",
+              "The math checks out, but the login is 10:30 PM IST, because Pacific time runs 13:30 behind India",
+              "The recruiter's math is wrong — noon Eastern corresponds to 8 AM Pacific, so the invite times conflict",
+              "The math checks out, and the candidate logs in at 9:30 AM IST on Saturday, the following morning"
+            ],
+            "correctIndex": 0,
+            "hint": "July = Daylight offsets; Pacific and Eastern are always 3 hours apart.",
+            "why": "Pacific and Eastern are always 3 hours apart, so 9 AM PT = noon ET — the recruiter is consistent. Late July means PDT, 12:30 behind IST: 9:00 AM + 12:30 = 9:30 PM IST on Friday. The 13:30 gap is the winter trap.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A posting requires availability 'during core hours, 10:00 AM to 3:00 PM Eastern'. Your candidate lives in California. What are those hours in her local time?",
+            "options": [
+              "7:00 AM to 12:00 PM Pacific",
+              "1:00 PM to 6:00 PM Pacific",
+              "8:00 AM to 1:00 PM Pacific",
+              "9:00 AM to 2:00 PM Pacific"
+            ],
+            "correctIndex": 0,
+            "hint": "Pacific is three hours behind Eastern, all year.",
+            "why": "Eastern and Pacific are always three hours apart, so 10 AM to 3 PM Eastern is 7 AM to noon Pacific. The candidate should agree to core hours knowing what they mean for her mornings."
+          },
+          {
+            "question": "On which dates does the US change its clocks?",
+            "options": [
+              "Second Sunday of March and first Sunday of November",
+              "First Sunday of April and the last Sunday of October",
+              "March 1 and November 1 every year",
+              "The last Sunday of March and of September"
+            ],
+            "correctIndex": 0,
+            "hint": "Spring forward in March, fall back in November.",
+            "why": "Daylight Time starts on the second Sunday of March and ends on the first Sunday of November. Interviews in the weeks around those dates deserve a double check."
+          }
+        ],
+        "5": [
+          {
+            "question": "In late February you tell a candidate in Dallas and a TL in India that the weekly sync is '9:00 AM Central, 8:30 PM IST'. The meeting recurs. What happens to this pairing after the US clocks change on the second Sunday of March, if the US time stays fixed?",
+            "options": [
+              "9:00 AM Central becomes 7:30 PM IST, because the gap shrinks from 11:30 to 10:30",
+              "9:00 AM Central becomes 9:30 PM IST, because the gap grows by an hour",
+              "Nothing changes, because recurring meetings keep both times",
+              "9:00 AM Central becomes 8:00 PM IST, because India also shifts its clocks by half an hour"
+            ],
+            "correctIndex": 0,
+            "hint": "Only one side of the pair moves.",
+            "why": "Before the change CST is 11:30 behind IST; after it CDT is 10:30 behind. A meeting pinned to US time lands an hour earlier in India. Re-send both times after every clock change."
+          },
+          {
+            "question": "A recruiter's invite says 'Thursday 6:30 PM Pacific' in mid-January. Your TL in India asks when to be online for support. What is the IST time, and what detail is most often missed?",
+            "options": [
+              "8:00 AM IST on Friday: the date changes as well as the time",
+              "8:00 AM IST on Thursday: the date stays the same",
+              "7:00 AM IST on Friday: January uses the shorter summer gap",
+              "8:00 PM IST on Thursday: Pacific is ahead of India"
+            ],
+            "correctIndex": 0,
+            "hint": "13:30 added to an evening time crosses midnight.",
+            "why": "January is Standard Time, so PST is 13:30 behind IST. 6:30 PM Thursday plus 13:30 is 8:00 AM Friday. Evening US interviews fall on the next calendar day in India."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "India is AHEAD of every US clock — when America is having breakfast, India is having dinner. In winter the gaps are: Eastern 10½ hours behind IST, Central 11½, Mountain 12½, Pacific 13½. In summer (mid-March to early November) America pushes its clocks forward one hour but India never moves, so every gap SHRINKS by one hour: 9½, 10½, 11½, 12½. To convert, just ADD the gap to the US time. The killer mistake: using the winter gap in July — your candidate logs in a full hour late and the interview is gone. Golden rule: check the date first, then convert. The live clocks at the top of the game always show the truth.",
+        "examples": [
+          "'9 AM Eastern' in January = 7:30 PM IST (10:30 gap). The same call in July = 6:30 PM IST (9:30 gap).",
+          "An '11 AM Central' interview in July is 9:30 PM IST. Use the winter math and you'd tell the candidate 10:30 PM — one hour late."
+        ],
+        "visual": {
+          "type": "timeline",
+          "unit": "hours behind IST (winter → summer)",
+          "bars": [
+            {
+              "label": "Eastern",
+              "value": 10.5,
+              "max": 14,
+              "tag": "10:30 → 9:30"
+            },
+            {
+              "label": "Central",
+              "value": 11.5,
+              "max": 14,
+              "tag": "11:30 → 10:30"
+            },
+            {
+              "label": "Mountain",
+              "value": 12.5,
+              "max": 14,
+              "tag": "12:30 → 11:30"
+            },
+            {
+              "label": "Pacific",
+              "value": 13.5,
+              "max": 14,
+              "tag": "13:30 → 12:30"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "apptypes",
+      "title": "Easy vs. company applications",
+      "prereqs": [],
+      "lesson": "Easy applications happen inside the job board (LinkedIn Easy Apply, Indeed Apply, ZipRecruiter 1-Tap): the board sends the stored resume in one to three clicks. Fast — but hundreds apply the same way, so the first 48 hours matter most. Company applications go through the company's own ATS portal (Workday, Greenhouse, Lever, iCIMS, Taleo): account, multi-page forms, resume upload. Slower — but they land directly in the company's recruiter system and are taken more seriously. Confirmations: \"Your application was sent to…\" = easy apply; \"We've received your application\" = company portal.",
+      "example": "A \"Posted 24 hours ago\" role with \"Be among the first 10 applicants\" is exactly where easy-apply speed pays off.",
+      "questions": {
+        "1": [
+          {
+            "question": "Where does a COMPANY application happen?",
+            "options": [
+              "On the company's own ATS portal",
+              "Inside the job board itself",
+              "Over email with the recruiter",
+              "Through LinkedIn messages"
+            ],
+            "correctIndex": 0,
+            "hint": "The company's own system.",
+            "why": "Company applications go through the employer's ATS — Workday, Greenhouse, Lever, iCIMS, Taleo."
+          },
+          {
+            "question": "Which of these is an \"easy application\"?",
+            "options": [
+              "LinkedIn Easy Apply",
+              "A Workday multi-page form",
+              "A Greenhouse portal account",
+              "A careers-page registration"
+            ],
+            "correctIndex": 0,
+            "hint": "One to three clicks.",
+            "why": "Easy applies live inside the job board: LinkedIn Easy Apply, Indeed Apply, ZipRecruiter 1-Tap."
+          },
+          {
+            "question": "Which confirmation text signals a company application?",
+            "options": [
+              "\"We've received your application\"",
+              "\"Your application was sent to …\"",
+              "\"Thanks for connecting with us\"",
+              "\"Your profile has been viewed\""
+            ],
+            "correctIndex": 0,
+            "hint": "Received vs. sent.",
+            "why": "Portals say \"We've received your application\"; boards say \"Your application was sent to …\"."
+          }
+        ],
+        "2": [
+          {
+            "question": "Why do the first 48 hours matter most for easy applies?",
+            "options": [
+              "Hundreds apply the same one-click way; early entries get attention",
+              "Job boards purge unviewed applications after two full days",
+              "Recruiters batch-review easy applies on Monday mornings only",
+              "Postings are legally required to close within 48 hours"
+            ],
+            "correctIndex": 0,
+            "hint": "Everyone else has the same button.",
+            "why": "Easy apply floods fast. Being early — ideally among the first applicants — is most of the edge."
+          },
+          {
+            "question": "Which of these are ATS platforms?",
+            "options": [
+              "Workday, Greenhouse, Lever, iCIMS, Taleo",
+              "LinkedIn, Indeed, Dice, Monster",
+              "Gmail, Outlook, Google Voice",
+              "ZipRecruiter, Glassdoor, Jobright"
+            ],
+            "correctIndex": 0,
+            "hint": "Where company accounts get created.",
+            "why": "Those five are the company-side applicant tracking systems; the others are job boards or mail tools."
+          },
+          {
+            "question": "Which application gets taken more seriously by company recruiters?",
+            "options": [
+              "Company applications — they land in the recruiter's own system",
+              "Easy applies — the speed of application impresses recruiters",
+              "Both carry exactly equal weight in every recruiter's queue",
+              "Neither — referrals are the only applications that get read"
+            ],
+            "correctIndex": 0,
+            "hint": "Where does the recruiter actually work?",
+            "why": "Company applications sit inside the recruiter's own ATS and are treated as more serious."
+          }
+        ],
+        "3": [
+          {
+            "question": "Summarise the real trade-off between the two application types.",
+            "options": [
+              "Easy is fast but crowded; company is slower but weightier",
+              "Easy applies always beat company portals on results",
+              "Company applications are routinely ignored by recruiters",
+              "There is no practical difference between the two channels"
+            ],
+            "correctIndex": 0,
+            "hint": "Speed vs. weight.",
+            "why": "Two channels, two currencies. Easy applies pay in SPEED: three clicks, but hundreds of identical clicks compete, so only the first 48 hours really count. Company (ATS) applications pay in WEIGHT: slower multi-page forms, but the application lands inside the recruiter's own system, where it is treated as a serious, deliberate candidacy. Great recruiters spend speed on fresh postings and weight on target companies — not one or the other.",
+            "deep": false
+          },
+          {
+            "question": "A hot role went up 6 hours ago, both on LinkedIn (Easy Apply) and on the company's Workday portal. You have 20 free minutes right now and a full hour tonight. What sequencing extracts the most from both channels, per the playbook?",
+            "options": [
+              "Easy Apply in the 20 minutes to be early in the flood, the Workday application tonight for the serious ATS entry — screenshotting and logging both",
+              "The Workday application right now, and skip LinkedIn entirely, since a duplicate across channels looks desperate to recruiters",
+              "Easy Apply only, now and forever — a Workday entry would merely duplicate what the recruiter has already received",
+              "Hold both until tonight and complete the two applications carefully back-to-back, since quality always beats timing"
+            ],
+            "correctIndex": 0,
+            "hint": "One channel rewards speed, the other rewards depth.",
+            "why": "Speed wins on the easy-apply flood (first 48 hours, first 10 applicants); the ATS entry carries the weight and can be done properly tonight. Both get screenshots, both get logged.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Which of these questions is typical of a company (ATS) application rather than a one-click easy apply?",
+            "options": [
+              "A multi-page form on authorization, EEO and legal points",
+              "A single 'Submit' button that sends the stored resume as it is",
+              "A prompt to follow the company's social page",
+              "A suggestion to connect with the recruiter"
+            ],
+            "correctIndex": 0,
+            "hint": "Long forms live on company portals.",
+            "why": "Company portals collect detailed answers: sponsorship, relocation, agreements, EEO self-identification. Those answers are stored against the candidate, so accuracy matters more than speed."
+          },
+          {
+            "question": "A company portal asks: 'Have you previously applied to this company?' Why does the ATS ask?",
+            "options": [
+              "To link applications to one record and spot duplicates",
+              "To award extra points to applicants who apply repeatedly",
+              "To meet a legal requirement in every state",
+              "To decide the salary band that is offered"
+            ],
+            "correctIndex": 0,
+            "hint": "One person, one record.",
+            "why": "ATS platforms keep a single profile per candidate. Earlier applications, their answers and outcomes stay visible to recruiters, so inconsistent answers across applications stand out."
+          }
+        ],
+        "5": [
+          {
+            "question": "You applied for a candidate on a company's Workday in March, answering the sponsorship and relocation questions. In June a new role opens at the same company. What is the main risk when you apply again?",
+            "options": [
+              "Inconsistency: March's answers are on file, so June must match the facts",
+              "None: each application is stored separately and never compared",
+              "Rejection: the June application is refused automatically as a duplicate entry",
+              "Deletion: the March application is erased by the June one"
+            ],
+            "correctIndex": 0,
+            "hint": "The portal remembers.",
+            "why": "Recruiters can see a candidate's history in the ATS. Different answers to the same factual question, with no real change in between, read as dishonesty. Check the tracking sheet for what was submitted before."
+          },
+          {
+            "question": "A portal says: 'Have you read the full job description and do you confirm you meet all the Required Qualifications?' The JD requires 5 years of Python; the candidate's Detail Form shows 3. The ATS score was 79%. What is the correct decision?",
+            "options": [
+              "Do not confirm or apply: a stated requirement is unmet",
+              "Confirm and apply: a 79% match score means that she qualifies",
+              "Confirm, then adjust the resume to show five years",
+              "Apply, but answer the confirmation question 'No'"
+            ],
+            "correctIndex": 0,
+            "hint": "A match score measures keywords, not eligibility.",
+            "why": "The confirmation is a factual statement. With 3 years against a required 5, it cannot be made truthfully, and changing the resume to fit would be fabrication. The score band rule never overrides a hard requirement."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Two ways to apply, two different games. EASY applications live inside the job board (LinkedIn Easy Apply, Indeed): one to three clicks, your stored resume flies out. Fast — but hundreds of people press the same button, so only the first 48 hours really matter. COMPANY applications go through the employer's own portal (Workday, Greenhouse, Lever…): slow multi-page forms, but you land inside the recruiter's own system and get taken seriously. Speed on one side, weight on the other — good recruiters use both.",
+        "examples": [
+          "'Posted 3 hours ago · Be among the first 10 applicants' → Easy Apply RIGHT NOW; speed is the whole edge.",
+          "'We've received your application' from Workday = a company application, logged under the Company Applications label."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "Easy apply ⚡",
+              "lines": [
+                "Inside the job board",
+                "1–3 clicks",
+                "Crowded — first 48h matter"
+              ]
+            },
+            {
+              "title": "Company (ATS) 🏢",
+              "lines": [
+                "Workday · Greenhouse · Lever",
+                "Multi-page forms",
+                "Lands in recruiter's system"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "reachrtr",
+      "title": "Recruiter reach & RTR",
+      "prereqs": [
+        "apptypes"
+      ],
+      "lesson": "A recruiter reach (requirement mail) is a vendor emailing an opening — \"Hiring || Data Engineer || Dallas TX || Fulltime\" — with a requirements list and \"reply with your updated resume\". It's an invitation; nothing is submitted yet. Check red flags, confirm rate and location, and reply with the right resume WITHIN THE HOUR: it's first-come-first-served. An RTR (Right To Represent) is a short written agreement authorising ONE vendor to submit the candidate to ONE client for ONE role, usually naming the rate. It prevents two vendors submitting the same person to the same client — which gets the candidate disqualified. One RTR per client per role; never a blanket RTR.",
+      "example": "Two vendors submit the same candidate to the same client: duplicate submission, candidate disqualified. The RTR exists to prevent exactly this.",
+      "questions": {
+        "1": [
+          {
+            "question": "What is a recruiter reach (requirement mail)?",
+            "options": [
+              "A vendor's email invitation asking for the resume",
+              "A signed placement contract",
+              "A formal offer of employment",
+              "A calendar invite for screening"
+            ],
+            "correctIndex": 0,
+            "hint": "Nothing is submitted yet.",
+            "why": "It's an invitation to be considered. The reply — fast, with the right resume — is your move."
+          },
+          {
+            "question": "What is the reply window for a requirement mail?",
+            "options": [
+              "Within the hour",
+              "Within 24 hours",
+              "Within three days",
+              "Whenever convenient"
+            ],
+            "correctIndex": 0,
+            "hint": "First come, first served.",
+            "why": "Reply with the right resume within the hour — vendors submit the first good reply they get."
+          },
+          {
+            "question": "RTR stands for…",
+            "options": [
+              "Right To Represent",
+              "Ready To Recruit",
+              "Request To Review",
+              "Rate, Terms, Role"
+            ],
+            "correctIndex": 0,
+            "hint": "Representation rights.",
+            "why": "Right To Represent — the candidate authorises one vendor for one client and role."
+          }
+        ],
+        "2": [
+          {
+            "question": "What exactly does an RTR authorize?",
+            "options": [
+              "One vendor, for one client, for one role",
+              "Any vendor, for any client, open-ended",
+              "All future submissions by that vendor",
+              "Nothing — it's a courtesy formality"
+            ],
+            "correctIndex": 0,
+            "hint": "One, one, one.",
+            "why": "An RTR (Right To Represent) is a one-one-one key: ONE vendor may submit the candidate to ONE client for ONE role, usually at a stated rate. Why so narrow? Because clients disqualify any candidate who arrives twice through different vendors — and the RTR is the fence that prevents exactly that collision. Narrow scope is what keeps the candidate alive at that client."
+          },
+          {
+            "question": "Besides the role, what does an RTR usually name?",
+            "options": [
+              "The agreed hourly rate",
+              "The candidate's full SSN",
+              "The visa petition number",
+              "The final interview date"
+            ],
+            "correctIndex": 0,
+            "hint": "Money on paper.",
+            "why": "RTRs usually name the rate, so there's no ambiguity when the placement closes."
+          },
+          {
+            "question": "Why is a blanket RTR forbidden?",
+            "options": [
+              "It hands one vendor uncontrolled submissions — and duplicates disqualify",
+              "It violates the standard terms of US staffing law",
+              "Clients contractually require at least three competing vendors",
+              "It expires automatically within a week, wasting the signature"
+            ],
+            "correctIndex": 0,
+            "hint": "Control of who submits where.",
+            "why": "A blanket RTR hands one vendor an unlimited key: they could submit the candidate anywhere, anytime, without asking. You lose all control over which clients have seen the profile — and the moment another vendor (or you) submits to a client that vendor already touched, the duplicate kills the candidacy. Scope every RTR to one client and one role, no exceptions."
+          }
+        ],
+        "3": [
+          {
+            "question": "A candidate signed an RTR with Vendor A for a Data Engineer role at Client X. Vendor B now emails the same role at the same client, offering a higher rate. You…",
+            "options": [
+              "Decline B — a second submission to X disqualifies the candidate",
+              "Sign with B as well — two channels double the odds",
+              "Submit through both vendors and let the client choose",
+              "Quietly withdraw from A and move the submission to B"
+            ],
+            "correctIndex": 0,
+            "hint": "What kills candidacies at the client?",
+            "why": "Duplicate submissions to the same client disqualify the candidate. The RTR with A holds; decline B for this role.",
+            "deep": false
+          },
+          {
+            "question": "Monday: your candidate signs an RTR with Vendor A for a Data Engineer role at Client X, $62/hr. Wednesday: Vendor B emails a \"Senior Data Engineer\" opening, also at Client X, under a different hiring manager, at $70/hr — and the candidate is pushing hard to take it. The disciplined read of the situation is:",
+            "options": [
+              "Verify with both vendors and the candidate: a genuinely different role at X can carry its own separate RTR, but the same role rebadged with a new title means declining B — the duplicate-submission risk lands on the candidate",
+              "Decline automatically and without investigation — the Monday RTR with Vendor A covers every present and future role at Client X until that engagement fully concludes, making B's mail irrelevant on its face",
+              "Accept immediately and without investigation — a different advertised rate is itself the proof that the two openings are different roles, since no vendor markets one requisition at two rates",
+              "Sign with Vendor B and then retroactively withdraw the Vendor A agreement, since the more recently signed RTR supersedes the older one and the higher rate serves the candidate's interest"
+            ],
+            "correctIndex": 0,
+            "hint": "The RTR unit is client-plus-role, not client alone.",
+            "why": "One RTR per client per role: a truly distinct role at X may take its own RTR, but vendors rebadge the same requisition constantly. Verification with both vendors before signature is the discipline; the disqualification risk is the candidate's, not the vendor's.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A requirement mail does not state the pay rate. What should happen before the resume is sent?",
+            "options": [
+              "Ask the vendor for the rate and location, and reply within the hour",
+              "Send the resume and accept whatever rate is offered later",
+              "Ignore the mail, because genuine vendors always state a rate up front",
+              "State the candidate's lowest acceptable rate unprompted"
+            ],
+            "correctIndex": 0,
+            "hint": "Confirm rate and location: part of the standard move.",
+            "why": "The playbook is: check red flags, confirm rate and location, reply with the right resume within the hour. A quick question on rate does not slow the reply and prevents wasted submissions."
+          },
+          {
+            "question": "An RTR email names the vendor, the client and the role but leaves the rate blank. Why does that matter?",
+            "options": [
+              "A blank rate lets the vendor set it later without agreement",
+              "An RTR without a rate is legally void in all fifty states anyway",
+              "The client rejects any RTR that lacks a stated rate",
+              "It does not matter; clients always fix the rates"
+            ],
+            "correctIndex": 0,
+            "hint": "The rate is usually written in for a reason.",
+            "why": "An RTR (Right to Represent) is the candidate's written permission for one vendor to submit her for one role. It normally states the rate, so both sides are committed to the same number. If the rate is left blank, the vendor can submit her, lock out other vendors for that role, and only then propose a lower rate, when she has no other route to the client. Always get the rate filled in before the RTR is confirmed."
+          }
+        ],
+        "5": [
+          {
+            "question": "A vendor's RTR text reads: 'Candidate authorises Vendor to represent them for any suitable position with any of Vendor's clients for 12 months.' The role on the table is attractive. What is the correct response?",
+            "options": [
+              "Decline that wording; ask for this client and this role only",
+              "Sign it: a longer authorisation brings more submissions over time",
+              "Sign it, and simply avoid telling the other vendors",
+              "Cross out '12 months' and leave the rest unchanged"
+            ],
+            "correctIndex": 0,
+            "hint": "One vendor, one client, one role.",
+            "why": "A normal RTR covers one client and one role. This wording covers any position with any of the vendor's clients for a whole year. That is a blanket RTR. It would let one vendor claim every submission, block better vendors, and make it impossible to keep track of where she has been submitted, which leads to duplicate submissions and rejected profiles. However attractive the role, ask for an RTR limited to this client and this role. A serious vendor will send one."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "A 'recruiter reach' is a vendor emailing: 'Hiring || Data Engineer || Dallas || reply with resume'. It's an invitation — nothing is submitted yet — and it's first-come-first-served, so the reply must go out WITHIN THE HOUR. An RTR (Right To Represent) is a short written promise: ONE vendor may submit this candidate to ONE client for ONE role, usually at a named rate. Why so strict? Because if two vendors submit the same person to the same client, the client disqualifies the candidate. The RTR is the fence that prevents the crash.",
+        "examples": [
+          "A requirement mail lands at 7:40 PM IST. By 8:20 the right resume is out — inside the hour, slot still alive.",
+          "Vendor B offers the same Client-X role at a higher rate after an RTR was signed with Vendor A. Decline B — a duplicate submission kills the candidacy."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Requirement mail arrives 📧",
+            "Check red flags + rate + location",
+            "Reply with right resume < 1 hour",
+            "RTR: 1 vendor · 1 client · 1 role"
+          ]
+        }
+      }
+    },
+    {
+      "id": "journey",
+      "title": "The 8-step journey & tracking sheet",
+      "prereqs": [],
+      "lesson": "The 8-step candidate journey: 1 Sales Team (sourcing) → 2 Resume Making → 3 RUS (Resume Understanding Session) → 4 Interview Guidance → 5 Profile Assign (to recruiter) → 6 Detail Form → 7 Setup (portals) → 8 Start Applying. The application tracking sheet is the audit trail: one sheet per candidate, every application logged the SAME day, one row per application, never delete rows — update the status. Shared with the candidate, your TL and management. Screenshot every confirmation and link it in the sheet. Also: never assume documents align — cross-verify years of experience, visa status and graduation dates between the resume and the Detail Form before applying.",
+      "example": "A recruiter calls about an application from last Tuesday — you open the tracking row and have the JD, resume version and date in front of you in seconds.",
+      "questions": {
+        "1": [
+          {
+            "question": "What is the application tracking sheet for?",
+            "options": [
+              "An audit trail of every application made",
+              "Recording salary negotiations",
+              "Storing portal passwords",
+              "Scripting interview answers"
+            ],
+            "correctIndex": 0,
+            "hint": "Who applied to what, when, with which resume.",
+            "why": "It lets the candidate, the TL and management see exactly what was applied — and gives you instant context when a recruiter calls."
+          },
+          {
+            "question": "What is the RUS?",
+            "options": [
+              "Resume Understanding Session",
+              "Recruiter Update Summary",
+              "Role Utility Score",
+              "Resume Upload System"
+            ],
+            "correctIndex": 0,
+            "hint": "Step 3 of the journey.",
+            "why": "The Resume Understanding Session — where the candidate internalises their own resume."
+          },
+          {
+            "question": "Step 8, the final step of the journey, is…",
+            "options": [
+              "Start Applying",
+              "Resume Making",
+              "The Detail Form",
+              "Sales sourcing"
+            ],
+            "correctIndex": 0,
+            "hint": "Everything else prepares for it.",
+            "why": "Applications begin only after resume, RUS, assignment, Detail Form and setup are complete."
+          }
+        ],
+        "2": [
+          {
+            "question": "Which set of tracking rules is correct?",
+            "options": [
+              "Same-day logging, one row per application, rows never deleted",
+              "Weekend batching, with one consolidated row per company",
+              "Delete rows promptly once a rejection email arrives",
+              "Log only the applications that eventually get replies"
+            ],
+            "correctIndex": 0,
+            "hint": "Same day, every row, forever.",
+            "why": "Same-day logging, one row each, rows never deleted. The sheet is an audit trail, not a highlight reel."
+          },
+          {
+            "question": "Who gets access to the tracking sheet?",
+            "options": [
+              "The candidate, your TL and management",
+              "Only you, as the owning recruiter",
+              "Only the candidate it belongs to",
+              "The client recruiters on request"
+            ],
+            "correctIndex": 0,
+            "hint": "Three audiences.",
+            "why": "The candidate can check what went out, the TL and management can review quality."
+          },
+          {
+            "question": "Before any application, what must be cross-verified?",
+            "options": [
+              "Years, visa status and graduation dates — resume vs. Detail Form",
+              "Salary expectations against current market rate reports",
+              "References and endorsements against the LinkedIn profile",
+              "Portfolio links against the candidate's GitHub history"
+            ],
+            "correctIndex": 0,
+            "hint": "Never assume the documents align.",
+            "why": "Never assume the documents align: years of experience, visa status and graduation dates must match 100% between the resume and the Detail Form before anything goes out. In the same pass, check the resume header carries the Marketing Email and Google Voice number — never the personal phone, personal email, or the LinkedIn login email, which exists only to keep the LinkedIn account separate."
+          }
+        ],
+        "3": [
+          {
+            "question": "Put these journey steps in order: Detail Form, RUS, Profile Assign, Start Applying.",
+            "options": [
+              "RUS → Profile Assign → Detail Form → Start Applying",
+              "Detail Form → RUS → Profile Assign → Start Applying",
+              "Profile Assign → RUS → Start Applying → Detail Form",
+              "Start Applying → Detail Form → RUS → Profile Assign"
+            ],
+            "correctIndex": 0,
+            "hint": "The resume is understood before the profile reaches you.",
+            "why": "RUS is step 3, Profile Assign 5, Detail Form 6, and applying begins at step 8 — after setup.",
+            "deep": false
+          }
+        ],
+        "4": [
+          {
+            "question": "Why does the Detail Form come before portal setup in the journey?",
+            "options": [
+              "Portals are filled from it, so it must be verified first",
+              "Portals cannot be opened without a form number",
+              "The form is needed to create the Gmail account",
+              "It is only a filing convention with no practical reason behind it"
+            ],
+            "correctIndex": 0,
+            "hint": "What feeds what?",
+            "why": "Every portal field, standard answer and autofill profile is built from the Detail Form. An error there is copied into every application, so it is verified against the resume before setup."
+          },
+          {
+            "question": "The resume says the candidate graduated in May 2023; the Detail Form says December 2023. What is the correct action?",
+            "options": [
+              "Stop and confirm the true date with the candidate before applying anywhere",
+              "Use the resume date, because recruiters read the resume before anything else",
+              "Use the Detail Form date, because it is the newer document",
+              "Use whichever date gives more years of experience"
+            ],
+            "correctIndex": 0,
+            "hint": "Never assume the documents align.",
+            "why": "A graduation date drives OPT timing, experience counts and background checks. A mismatch must be resolved with the candidate, then both documents corrected, before any application."
+          }
+        ],
+        "5": [
+          {
+            "question": "On Friday you find Tuesday's eleven applications were never logged. You have the confirmation emails. What is the right recovery, and what should not be done?",
+            "options": [
+              "Log all eleven with their true dates, and tell the TL",
+              "Log them with Friday's date, so the sheet shows no gap",
+              "Skip them: applications over two days old need no log",
+              "Log only the ones that have received a response so far"
+            ],
+            "correctIndex": 0,
+            "hint": "The sheet is an audit trail; a trail must be true.",
+            "why": "Late logging is a lapse, but accurate late entries repair it. Enter each application with its real date from the confirmation email; screenshots do not need to be logged. Backdating to hide the gap, or dropping rows, makes the sheet unreliable for the candidate, the TL and management."
+          },
+          {
+            "question": "A new recruiter takes over a profile mid-journey. The previous recruiter's sheet has 140 rows; 22 show a resume version that no longer exists in the folder. A recruiter call comes in about one of those 22. What is the honest handling?",
+            "options": [
+              "Say details will follow, recover the real version, and flag the gap",
+              "Describe the current resume as if it were the one submitted",
+              "Decline the call, because the row in the tracking sheet is incomplete",
+              "Delete the 22 rows so that the sheet is consistent again"
+            ],
+            "correctIndex": 0,
+            "hint": "Do not bluff with a different resume.",
+            "why": "The caller is looking at the version that was actually submitted. Answering from a different version invites contradictions. Recover the real file, be straight about needing a moment, and report the missing versions."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Every candidate walks the same 8 steps: Sales finds them → Resume gets built → RUS (a session where they learn their own resume) → Interview guidance → the profile is assigned to YOU → Detail Form → portals get set up → applications begin. From step 8 on, the tracking sheet is your diary and your shield: one row per application, logged the SAME day, never deleted, screenshot attached — shared with the candidate, your TL and management. When a recruiter calls about 'that application from Tuesday', you open the row and sound brilliant.",
+        "examples": [
+          "Step 6 before step 8: the Detail Form's visa dates and years must match the resume BEFORE anything is sent anywhere.",
+          "A recruiter calls about a 6-day-old application. One click on its row: JD, resume version, date — all there."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "1 Sales → 2 Resume → 3 RUS → 4 Guidance",
+            "5 Profile assigned to you",
+            "6 Detail Form → 7 Portal setup",
+            "8 Apply → log same day → screenshot"
+          ]
+        }
+      }
+    },
+    {
+      "id": "portals",
+      "title": "Portals, refresh & inbox discipline",
+      "prereqs": [
+        "apptypes"
+      ],
+      "lesson": "Approved platforms include LinkedIn, ZipRecruiter, Indeed, Glassdoor, Monster, CareerBuilder, Dice and Jobright; blacklisted platforms (Remotehunter, Meeboss, Turing, Data Annotation and the rest) are never used — no exceptions. Refresh every portal at least every 15 days: portals rank recently updated profiles higher, and even re-uploading the SAME resume resets the \"last updated\" date. Every field filled, \"Open to work\" on — recruiters filter on empty fields. Inbox discipline: check every candidate's marketing inbox every 15 minutes during US working hours, keep the Gmail labels in order (Action Required, Interview, Rejections, RTR, Screening…), and answer recruiter reach within the hour.",
+      "example": "A profile untouched for three weeks sinks in recruiter searches. A two-minute re-upload of the same file puts it back on top.",
+      "questions": {
+        "1": [
+          {
+            "question": "How often must each portal profile be refreshed?",
+            "options": [
+              "At least every 15 days",
+              "At least once a year",
+              "Only when a new resume exists",
+              "Never, once fully complete"
+            ],
+            "correctIndex": 0,
+            "hint": "Twice a month.",
+            "why": "Every 15 days minimum. Freshness is a ranking factor in recruiter searches."
+          },
+          {
+            "question": "Which of these platforms is blacklisted?",
+            "options": [
+              "Meeboss",
+              "LinkedIn",
+              "Dice",
+              "Indeed"
+            ],
+            "correctIndex": 0,
+            "hint": "Not one of the household names.",
+            "why": "Remotehunter, Meeboss, Turing, Data Annotation and the rest of the blacklist are never used."
+          },
+          {
+            "question": "How often are candidate inboxes checked during US working hours?",
+            "options": [
+              "Every 15 minutes",
+              "Once every hour",
+              "Twice a day",
+              "Each morning, IST"
+            ],
+            "correctIndex": 0,
+            "hint": "Four times an hour.",
+            "why": "Every 15 minutes. Recruiter reach is first-come-first-served."
+          }
+        ],
+        "2": [
+          {
+            "question": "No new resume was produced this fortnight. What's the refresh move?",
+            "options": [
+              "Re-upload the existing file — it resets \"last updated\"",
+              "Skip this cycle and note the reason",
+              "Delete and rebuild the whole profile",
+              "Adjust the headline wording slightly"
+            ],
+            "correctIndex": 0,
+            "hint": "The date matters more than the diff.",
+            "why": "Re-uploading the same resume resets the freshness date and lifts search rank. Note the refresh in the tracking sheet."
+          },
+          {
+            "question": "Why must every profile field be filled?",
+            "options": [
+              "Recruiters filter on those fields; empty ones hide the profile",
+              "Portals charge extra fees to host incomplete profiles",
+              "Blank fields look unprofessional to visiting recruiters",
+              "Completeness is a legal requirement on US job platforms"
+            ],
+            "correctIndex": 0,
+            "hint": "Think like a search filter.",
+            "why": "Recruiters search with filters. An empty field means the profile simply never appears in those results."
+          },
+          {
+            "question": "Which Gmail label catches \"moving forward with other candidates\" mail?",
+            "options": [
+              "Rejections",
+              "Interview",
+              "RTR",
+              "Action Required"
+            ],
+            "correctIndex": 0,
+            "hint": "Bad news has its own folder.",
+            "why": "That's the standard rejection phrasing — labelled Rejections, logged, and the sheet updated."
+          }
+        ],
+        "3": [
+          {
+            "question": "A requirement mail sat unanswered for 3 hours. Why is that a real loss, not a small delay?",
+            "options": [
+              "First-come-first-served — the vendor likely submitted someone else already",
+              "Requirement mails expire automatically after two hours",
+              "The recruiter marks the inbox unresponsive and blacklists it",
+              "It isn't a real loss as long as the resume is strong enough"
+            ],
+            "correctIndex": 0,
+            "hint": "Dozens of candidates got the same email.",
+            "why": "Vendors blast the same requirement to many candidates and submit whoever replies well first. Reply within the hour, every time.",
+            "deep": false
+          },
+          {
+            "question": "It's 7 PM IST — US morning. You cover six candidates. One 15-minute sweep surfaces: a requirement mail from 40 minutes ago matching candidate A; an AI-interview invite for candidate B, sitting unlabelled; and a rejection for candidate C. Per the playbook, the correct triage is:",
+            "options": [
+              "Reply to A's requirement mail first since the hour is nearly up, then label B's invite and schedule the AI interview for the same day, then label C's rejection and update the tracking sheet",
+              "Label all three mails first for inbox hygiene, then draft the reply to A at the start of tomorrow's IST morning block, when there is proper time to perfect the resume attachment",
+              "Handle C's rejection first because negative news compounds fastest, then B's invite, and finally reply to A's requirement mail once the other two threads are fully closed out",
+              "Complete B's AI interview setup first because automated invites expire within the hour, then C's rejection, and leave A for the end since requirement mails stay open all week"
+            ],
+            "correctIndex": 0,
+            "hint": "One clock is at 40 of 60 minutes.",
+            "why": "The requirement-mail hour is the hardest deadline on the list — 20 minutes left. AI interviews are done the same day, not the same minute, and the rejection costs nothing to label and log afterward.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A portal profile field asks 'Work authorization'. The candidate is on STEM OPT. Why does an accurate entry matter for search results?",
+            "options": [
+              "Recruiters filter on it; a wrong entry brings unsuitable calls",
+              "The field is hidden from recruiters, so it does not matter what is entered",
+              "Portals verify the entry with USCIS automatically",
+              "The field affects only how the profile is displayed"
+            ],
+            "correctIndex": 0,
+            "hint": "Filters work both ways.",
+            "why": "Recruiters filter by authorization type. An inaccurate entry produces calls for roles that will be withdrawn once the real status is known, wasting her time and credibility."
+          },
+          {
+            "question": "An AI-interview invite arrives at 9 PM IST. By when should it be completed, per the playbook?",
+            "options": [
+              "On the same day it arrives",
+              "Within one week of arrival",
+              "After the next TL meeting",
+              "When the candidate is free"
+            ],
+            "correctIndex": 0,
+            "hint": "AI screenings are short and time-sensitive.",
+            "why": "AI interview invites are labelled AI Screening/Agenda and completed the same day: a 15-minute session that keeps the candidate in the running while the role is fresh."
+          }
+        ],
+        "5": [
+          {
+            "question": "A candidate has six portal profiles. On three, the headline says 'Data Engineer'; on the others, 'Data Analyst'. LinkedIn says 'Data Scientist'. Recruiter calls have dropped. What is the most likely cause, and the fix?",
+            "options": [
+              "Inconsistency: align every portal and LinkedIn with the resume",
+              "Seasonality: wait a month and the recruiter calls will return unaided",
+              "Too many portals: delete four of the six profiles",
+              "The headline is irrelevant: raise the stated salary"
+            ],
+            "correctIndex": 0,
+            "hint": "Recruiters cross-check profiles.",
+            "why": "After any resume change, the headline, summary, skills and experience must match across portals and LinkedIn. Three different job identities read as an unreliable profile and weaken search matching."
+          },
+          {
+            "question": "During US morning you are covering eight inboxes. Two requirement mails arrive at the same minute: one matches candidate A perfectly but says 'USC/GC only'; the other is a decent match for candidate B (OPT) and is silent on authorization. How do you spend the next 15 minutes?",
+            "options": [
+              "Reply for B with a rate question; mark A's mail as not eligible",
+              "Reply for A first, since the match is stronger; explain status later",
+              "Reply for both candidates and let the two vendors do the filtering",
+              "Hold both mails until the candidates can be reached by phone"
+            ],
+            "correctIndex": 0,
+            "hint": "A perfect match with a hard exclusion is not a match.",
+            "why": "'USC/GC only' is an eligibility bar that no resume overcomes. The first-come-first-served hour is spent where the candidate can actually be submitted."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Portals rank FRESH profiles higher, so every portal gets refreshed at least every 15 days — even just re-uploading the same resume resets the 'last updated' date and floats the profile back up. Every field filled, 'Open to work' on, because recruiters search with filters and an empty field makes you invisible. And the inbox rule that makes or breaks placements: check every candidate's marketing inbox every 15 MINUTES during US hours, and answer recruiter reach within the hour. Blacklisted platforms (Meeboss, Remotehunter, Turing…) are never touched.",
+        "examples": [
+          "No new resume this fortnight? Re-upload the old file — two minutes, and the profile jumps back up the search results.",
+          "A requirement mail sat 3 hours. The vendor already submitted whoever answered first — that placement is probably gone."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "Refresh every portal ≤ 15 days",
+              "good": true
+            },
+            {
+              "label": "Inbox check every 15 min (US hours)",
+              "good": true
+            },
+            {
+              "label": "Reply to reach within 1 hour",
+              "good": true
+            },
+            {
+              "label": "All fields filled + Open to Work",
+              "good": true
+            },
+            {
+              "label": "Blacklisted platforms — never",
+              "good": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "module": "compliance-paperwork",
+  "title": "Compliance & Paperwork",
+  "concepts": [
+    {
+      "id": "i9",
+      "title": "Form I-9 & E-Verify",
+      "prereqs": [
+        "workauth"
+      ],
+      "lesson": "Form I-9 (Employment Eligibility Verification) is a government form EVERY employer completes for EVERY new hire — citizen or not — to confirm identity and the right to work. Section 1: the candidate, on or before day one. Section 2: the employer checks original documents within 3 business days of the start date. It happens after an offer is accepted — never during an application. E-Verify is the online system some employers use to check it. Documents: OPT/STEM/H4 EAD → the EAD card; H1B → passport + I-94 + I-797; GC → the green card.",
+      "example": "After signing an offer, a STEM OPT candidate shows her EAD card for the I-9. Identity documents are shared only at this stage, and only by the candidate.",
+      "questions": {
+        "1": [
+          {
+            "question": "Who goes through the I-9 process?",
+            "options": [
+              "Every new hire, citizens included",
+              "Only visa holders",
+              "Only non-STEM hires",
+              "Only hourly contractors"
+            ],
+            "correctIndex": 0,
+            "hint": "The word is 'every'.",
+            "why": "The I-9 is universal: every employer, every new hire, citizen or not."
+          },
+          {
+            "question": "What does the I-9 confirm?",
+            "options": [
+              "Identity and the right to work",
+              "Salary history and references",
+              "Credit score and background",
+              "Education records and GPA"
+            ],
+            "correctIndex": 0,
+            "hint": "Who you are, and whether you may work.",
+            "why": "The I-9 answers exactly two questions: 'Are you who you say you are?' (identity) and 'May you legally work in the US?' (eligibility). That's it — no salary history, no credit, no education checks. Every US employer must complete one for every new hire, citizens included, and the form stays in the employer's own files. E-Verify is simply the online system some employers use to double-check it."
+          },
+          {
+            "question": "What is E-Verify?",
+            "options": [
+              "An online system to check work eligibility",
+              "A visa category for engineers",
+              "A job portal for contractors",
+              "A background-check company"
+            ],
+            "correctIndex": 0,
+            "hint": "It's a verification system.",
+            "why": "E-Verify is the online system some employers use to check I-9 eligibility."
+          }
+        ],
+        "2": [
+          {
+            "question": "When is the I-9 completed?",
+            "options": [
+              "After an offer is accepted",
+              "With every job application",
+              "Before the first interview",
+              "Every January, as a renewal"
+            ],
+            "correctIndex": 0,
+            "hint": "Offer first, paperwork second.",
+            "why": "Timing is the whole game: the I-9 happens AFTER an offer is accepted — Section 1 on or before day one, never during an application or interview. This single fact is also your scam detector: any 'recruiter' collecting identity documents before an offer letter exists is doing something no legitimate I-9 process requires."
+          },
+          {
+            "question": "What is the Section 2 deadline?",
+            "options": [
+              "Employer checks original documents within 3 business days of the start",
+              "Candidate signs Section 2 within 3 weeks of accepting the offer",
+              "Employer files the completed form with USCIS within 90 days",
+              "There is no fixed deadline — employers set their own schedule"
+            ],
+            "correctIndex": 0,
+            "hint": "Three business days.",
+            "why": "Two sections, two deadlines. Section 1: the candidate fills it in on or before their first day. Section 2: the employer physically examines ORIGINAL documents — not emailed scans — within 3 business days of the start date. The employer inspects; the candidate presents. Nothing about this process involves uploading document scans to a portal weeks before an offer."
+          }
+        ],
+        "3": [
+          {
+            "question": "A recruiter asks for passport and EAD copies before any offer letter exists. This is…",
+            "options": [
+              "A red flag — documents move only at I-9 time, from the candidate",
+              "A standard early-screening practice at larger staffing firms",
+              "A legal requirement before any vendor submission is made",
+              "Acceptable practice whenever the role is urgent enough"
+            ],
+            "correctIndex": 0,
+            "hint": "Timing is the tell.",
+            "why": "Identity documents move exactly once in a legitimate hiring process: at I-9 time, after an offer is signed, presented by the candidate. A pre-offer request for passport or EAD copies inverts every part of that — wrong time, wrong direction, wrong format — and matches the standard identity-theft playbook. Decline, protect the candidate, and treat the requester as suspect.",
+            "deep": false
+          }
+        ],
+        "4": [
+          {
+            "question": "An application asks: 'If hired, can you provide proof of your legal right to work in the US within three business days of your start date?' What is this question really about?",
+            "options": [
+              "The Form I-9 check every employer must complete for a new hire",
+              "A request to upload passport copies together with the application",
+              "A test of whether the candidate needs sponsorship",
+              "A background check on criminal history"
+            ],
+            "correctIndex": 0,
+            "hint": "Three business days is the Section 2 deadline.",
+            "why": "It refers to I-9 employment verification. A candidate with a valid EAD, or other acceptable documents, can truthfully answer yes; no document is handed over at the application stage."
+          },
+          {
+            "question": "Who chooses which acceptable documents to present for the I-9?",
+            "options": [
+              "The employee, from the official lists of acceptable documents",
+              "The employer, who may demand one specific document from the lists",
+              "The staffing vendor, on the employee's behalf",
+              "The recruiter who made the application"
+            ],
+            "correctIndex": 0,
+            "hint": "The employer may not insist on one particular document.",
+            "why": "The Form I-9 comes with official Lists of Acceptable Documents. List A documents prove identity and work authorization together (a US passport, a green card, an EAD). Otherwise the employee shows one List B document for identity and one List C document for work authorization. The choice belongs to the employee. An employer may not say 'bring your green card' or ask for more documents than the form requires; doing so because of someone's citizenship status is unlawful."
+          }
+        ],
+        "5": [
+          {
+            "question": "A hiring manager tells your OPT candidate: 'Our policy is that non-citizens must show a green card for the I-9.' She has a valid EAD. What is the accurate understanding of this demand?",
+            "options": [
+              "Improper: an unexpired EAD is acceptable, and the employee chooses the document",
+              "Proper: employers may set stricter document rules for hires who are not citizens",
+              "Proper for contract roles, though not for full-time permanent positions",
+              "Improper only because the request was made verbally and not in writing"
+            ],
+            "correctIndex": 0,
+            "hint": "The list decides, not the manager.",
+            "why": "An unexpired EAD is a List A document: by itself it proves both who she is and that she may work. The I-9 rules let the employee choose which acceptable documents to present, and the employer must accept any that reasonably appear genuine. A rule that non-citizens must show a green card demands a specific document because of citizenship status, which the law treats as an unfair documentary practice. It also demands a document an OPT candidate cannot have. Raise it calmly with the TL instead of arguing with the manager."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "The I-9 is a form EVERY new hire in America fills out — citizens too. It answers two questions only: 'Are you really you?' and 'May you legally work here?' The timing is sacred: it happens AFTER you accept an offer. You fill your part on day one; within 3 business days the employer looks at your ORIGINAL documents with their own eyes. E-Verify is just the online tool some employers use to double-check. Anyone asking for your documents BEFORE an offer? That's a scam siren.",
+        "examples": [
+          "After signing her offer, Ishita shows her EAD card on day one — I-9 done, job starts, totally normal.",
+          "A 'recruiter' emails asking for passport + EAD scans 'to speed up the submission'. No offer exists. That's not an I-9 — that's identity theft shopping."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Offer accepted ✍️",
+            "Day 1: candidate fills Section 1",
+            "≤3 business days: employer inspects originals",
+            "Form stays in employer's files"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contracts",
+      "title": "W2, 1099 & C2C contracts",
+      "prereqs": [
+        "workauth"
+      ],
+      "lesson": "W2 and 1099 are IRS tax-form names used as shorthand for contract types. W2 full-time: the client employs the candidate, withholds taxes, gives benefits — the ideal outcome. W2 contract: a staffing vendor employs the candidate and places them at the client for a fixed term (often 6–12 months) — very common for us; fine for OPT/STEM OPT if the vendor is E-Verify. 1099: self-employed, nothing withheld, no benefits — avoid by default: STEM OPT and H1B need a real employer, so a 1099 can break status; TL approval only. C2C (Corp-to-Corp): the candidate's own consultancy is the employer and the client pays that company — the standard structure for benched H1B candidates, not for an OPT student alone. Rate math: 2080 hours/year is the full-time base, so $50/hr ≈ $104,000/year.",
+      "example": "\"W2 only\" in a posting tells you the client will not sign a 1099 or C2C arrangement — which decides whether your candidate can take the job at all.",
+      "questions": {
+        "1": [
+          {
+            "question": "In a W2 full-time role, who is the candidate's legal employer?",
+            "options": [
+              "The client company, on its payroll",
+              "No one — they're self-employed",
+              "The candidate's own consultancy",
+              "The job board that listed it"
+            ],
+            "correctIndex": 0,
+            "hint": "Direct hire means direct.",
+            "why": "W2 full-time means the client company itself is the legal employer: the candidate is on its payroll, taxes come out of every paycheck automatically, and benefits (health insurance, PTO, 401k) come with the badge. It is the cleanest structure there is — which is why it is the ideal outcome for OPT, STEM OPT, H1B and independent candidates alike."
+          },
+          {
+            "question": "On a 1099, who handles the taxes?",
+            "options": [
+              "The candidate — nothing is withheld",
+              "The client, each paycheck",
+              "The staffing vendor, quarterly",
+              "The IRS refunds them later"
+            ],
+            "correctIndex": 0,
+            "hint": "Self-employed means self-taxed.",
+            "why": "1099 workers invoice the client and pay income plus self-employment tax themselves."
+          },
+          {
+            "question": "What do \"W2\" and \"1099\" literally name?",
+            "options": [
+              "IRS tax forms, used as contract shorthand",
+              "Visa subcategories for contractors",
+              "Tiers of job portal membership",
+              "Federal job classification codes"
+            ],
+            "correctIndex": 0,
+            "hint": "Year-end paperwork.",
+            "why": "W2 and 1099 are literally the names of IRS tax forms a worker receives in January — but job postings use them as shorthand for the entire employment structure. 'W2' signals: a real employer, taxes withheld, usually benefits. '1099' signals: self-employed contractor, nothing withheld, no benefits. Reading that shorthand instantly tells you whether your candidate's visa situation can accept the job at all."
+          }
+        ],
+        "2": [
+          {
+            "question": "Why is 1099 avoided by default for STEM OPT and H1B candidates?",
+            "options": [
+              "They need a real employer, so 1099 can break status",
+              "It always pays substantially less than the W2 equivalent",
+              "It is illegal for staffing placements in most US states",
+              "Clients refuse to sign 1099 terms with visa holders"
+            ],
+            "correctIndex": 0,
+            "hint": "Status needs an employer behind it.",
+            "why": "STEM OPT needs an E-Verify employer and H1B needs a sponsor — self-employment satisfies neither. Only with TL approval."
+          },
+          {
+            "question": "C2C is the standard structure for which candidates?",
+            "options": [
+              "Benched H1B candidates, via their consultancy",
+              "OPT students applying on their own",
+              "Fresh graduates in any field",
+              "Green card holders exclusively"
+            ],
+            "correctIndex": 0,
+            "hint": "Whose company signs with the client?",
+            "why": "The benched H1B's consultancy bills the client and pays the candidate a W2 salary — sponsor and employer in one."
+          },
+          {
+            "question": "\"Contract-to-hire\" means…",
+            "options": [
+              "A vendor placement that may convert to full-time after the term",
+              "A contract signed on the spot at the interview",
+              "A 1099 arrangement that includes health benefits",
+              "A C2C deal that needs no consultancy behind it"
+            ],
+            "correctIndex": 0,
+            "hint": "Try first, keep later.",
+            "why": "A W2 contract through a vendor that may convert to a full-time role when the term ends."
+          }
+        ],
+        "3": [
+          {
+            "question": "An OPT candidate with no consultancy behind her is offered a pure C2C contract. Your call?",
+            "options": [
+              "Unsuitable — she has no corp; W2 with an E-Verify employer fits",
+              "A perfect fit — C2C suits OPT candidates working solo",
+              "Fine, provided the rate clears the W2 equivalent",
+              "Acceptable, as long as it converts to W2 within a year"
+            ],
+            "correctIndex": 0,
+            "hint": "C2C needs a corp on the candidate's side.",
+            "why": "C2C is corp-to-corp. An OPT student alone has no corp — the right shapes are W2 full-time or W2 contract with an E-Verify vendor.",
+            "deep": false
+          },
+          {
+            "question": "Using the standard 2080-hour year, $50/hr converts to roughly…",
+            "options": [
+              "$104,000 a year",
+              "$14,000 a year",
+              "$50,000 a year",
+              "$208,000 a year"
+            ],
+            "correctIndex": 0,
+            "hint": "2080 × 50.",
+            "why": "2080 × $50 = $104,000. Always compute it yourself rather than trusting a printed example.",
+            "deep": false
+          }
+        ],
+        "4": [],
+        "5": [
+          {
+            "question": "A vendor offers your STEM OPT candidate $65 an hour 'on 1099, so you keep more'. Her consultancy employer is in E-Verify and holds her I-983. Why does the 1099 offer fail on more than tax grounds?",
+            "options": [
+              "Self-employment has no E-Verify employer or I-983, so it cannot support STEM OPT",
+              "A 1099 is taxed at a higher federal rate, which wipes out the benefit of the rate",
+              "A 1099 contract cannot exceed twenty hours a week under IRS rules",
+              "A 1099 is lawful only for US citizens and green card holders"
+            ],
+            "correctIndex": 0,
+            "hint": "STEM OPT needs an employer relationship.",
+            "why": "STEM OPT is built around an employer: the employer must be enrolled in E-Verify, must sign the I-983 training plan, and must supervise the training. A 1099 arrangement makes her self-employed, with no employer in that sense. So even though the rate looks higher, hours worked on a 1099 would not count as qualifying STEM OPT employment and could put her status at risk. It also moves taxes and insurance onto her. This is why any 1099 offer for a STEM OPT or H-1B candidate needs TL approval first."
+          },
+          {
+            "question": "Two offers for the same candidate: Offer A is $58 an hour W2 contract with paid time off and health cover; Offer B is $64 an hour W2 contract with no benefits. On the 2080-hour base, B pays about $12,480 a year more. What makes the comparison incomplete?",
+            "options": [
+              "Benefits have cash value, so compare total value, not rate alone",
+              "Nothing: the higher hourly rate always wins on a W2 contract of any length",
+              "Offer B must legally be a 1099 if it carries no benefits",
+              "The 2080-hour base applies only to salaried full-time roles"
+            ],
+            "correctIndex": 0,
+            "hint": "Rate is one part of pay.",
+            "why": "Multiplying the hourly rate by 2080 hours only gives the headline number. Offer A adds two things worth real money: employer-paid health cover, which can be worth several thousand dollars a year, and paid time off, which means she is paid for holidays and sick days. Under Offer B every day off is unpaid, so she will bill fewer than 2080 hours, and she buys her own health cover. Once those are counted, the $12,480 gap can shrink or disappear. Show the candidate both totals, not only the rates."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "W2 and 1099 are just names of tax forms, but job postings use them as code for 'what kind of deal is this?'. W2 full-time: the client employs you, taxes come out automatically, benefits included — the dream. W2 contract: a staffing vendor employs you and rents you to the client for 6–12 months — very common, fine for OPT if the vendor is E-Verify. 1099: you're self-employed, nothing withheld — DANGER for STEM OPT/H1B, who need a real employer. C2C: your own consultancy bills the client — the standard setup for benched H1B folks. Quick math: 2080 work-hours a year, so $50/hr ≈ $104,000.",
+        "examples": [
+          "Priya (H1B, on the bench) works C2C: the client pays her consultancy, the consultancy pays her a W2 salary and holds her visa.",
+          "John takes a 1099 at $50/hr: nothing is withheld, he pays the IRS himself — and if he were on STEM OPT, that deal could break his status."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "W2 full-time",
+              "lines": [
+                "Client employs you",
+                "Taxes withheld + benefits",
+                "The ideal"
+              ]
+            },
+            {
+              "title": "W2 contract",
+              "lines": [
+                "Vendor employs you",
+                "Placed at client 6–12 mo",
+                "OPT-safe if E-Verify"
+              ]
+            },
+            {
+              "title": "1099",
+              "lines": [
+                "Self-employed",
+                "No withholding, no benefits",
+                "⚠ TL approval only"
+              ]
+            },
+            {
+              "title": "C2C",
+              "lines": [
+                "Your consultancy employs you",
+                "Client pays the company",
+                "Benched H1B standard"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "agreements",
+      "title": "NDA, Non-Solicit & Non-Compete",
+      "prereqs": [
+        "contracts"
+      ],
+      "lesson": "Three standard legal agreements: NDA (Non-Disclosure Agreement) — no sharing company secrets, code or internal data outside the organisation. Non-Solicit — no poaching the company's employees or clients after leaving. Non-Compete — no working for a direct competitor for a set time after departure.",
+      "example": "An engineer leaves a client and immediately recruits two former teammates to his new firm — that violates a non-solicit.",
+      "questions": {
+        "1": [
+          {
+            "question": "What does an NDA forbid?",
+            "options": [
+              "Sharing company secrets or internal data",
+              "Quitting before a project ends",
+              "Taking vacation during a contract",
+              "Discussing salary with colleagues"
+            ],
+            "correctIndex": 0,
+            "hint": "The D is for Disclosure.",
+            "why": "NDAs protect confidential information from leaving the company."
+          },
+          {
+            "question": "A non-compete restricts…",
+            "options": [
+              "Joining a direct competitor for a set time",
+              "Contacting former colleagues socially",
+              "Reusing the same job title elsewhere",
+              "Working within the same city limits"
+            ],
+            "correctIndex": 0,
+            "hint": "Compete is the key word.",
+            "why": "No working for a direct competitor for a set time after departure."
+          },
+          {
+            "question": "A non-solicit restricts…",
+            "options": [
+              "Poaching the company's employees or clients",
+              "Sharing source code externally",
+              "Working overtime or weekends",
+              "Negotiating a higher salary"
+            ],
+            "correctIndex": 0,
+            "hint": "Solicit = lure away.",
+            "why": "No poaching the company's people or clients after leaving."
+          }
+        ],
+        "2": [
+          {
+            "question": "Non-solicit vs. non-compete — which is which?",
+            "options": [
+              "Non-solicit guards people and clients; non-compete restricts rival employers",
+              "Non-solicit restricts employers; non-compete guards client data",
+              "Both agreements cover only trade secrets, code and data",
+              "Both agreements restrict only management hires and above"
+            ],
+            "correctIndex": 0,
+            "hint": "One is about people, one about rivals.",
+            "why": "Non-solicit guards the company's people and clients; non-compete restricts where you work next."
+          },
+          {
+            "question": "A leaver emails the client list to his personal inbox on his way out. Which agreement did that touch first?",
+            "options": [
+              "The NDA — internal data left the organisation",
+              "The non-compete — he may join a rival",
+              "The non-solicit — clients were contacted",
+              "None — personal email is private space"
+            ],
+            "correctIndex": 0,
+            "hint": "Data moved; nobody was hired yet.",
+            "why": "Moving internal data outside the organisation is an NDA matter — before any client is even contacted."
+          },
+          {
+            "question": "Which of the three agreements typically run for a set time after departure?",
+            "options": [
+              "The non-compete and the non-solicit",
+              "Only the NDA does",
+              "All three expire after 30 days",
+              "None — all three are permanent"
+            ],
+            "correctIndex": 0,
+            "hint": "Two are post-departure covenants.",
+            "why": "The two restrictive covenants — non-compete (don't join a rival) and non-solicit (don't poach people or clients) — are stopwatch agreements: they run for a stated period after departure, often 6–24 months, then expire. The NDA is different: secrets don't get a birthday, so confidentiality obligations typically run indefinitely. When judging a scenario, always check each agreement's clock separately."
+          }
+        ],
+        "3": [
+          {
+            "question": "After leaving, a consultant joins a direct competitor the next week and brings his old client list along. Which agreements are implicated?",
+            "options": [
+              "The non-compete and non-solicit — possibly the NDA, for the list",
+              "Only the NDA — the client list is confidential information",
+              "Only the non-solicit — the clients are the protected interest",
+              "None of them — departure formally ends all three obligations"
+            ],
+            "correctIndex": 0,
+            "hint": "Count the violations.",
+            "why": "Joining the rival trips the non-compete; taking clients trips the non-solicit; the list as confidential data may trip the NDA too.",
+            "deep": false
+          },
+          {
+            "question": "An engineer's exit paperwork includes an NDA, a 12-month non-compete, and a 6-month non-solicit. Eight months after leaving, she joins a direct competitor and actively recruits a former teammate — but shares no internal data of any kind. What, precisely, has she violated?",
+            "options": [
+              "Only the non-compete — at month 8 it still binds (12-month term), while the non-solicit lapsed at month 6 and the NDA was never touched",
+              "Both restrictive covenants — recruiting a former teammate violates a non-solicit regardless of when the clock ran out",
+              "All three agreements — joining a competitor inherently involves using confidential knowledge, which triggers the NDA",
+              "Nothing at all — eight months of separation is treated as clearing every post-employment obligation in practice"
+            ],
+            "correctIndex": 0,
+            "hint": "Check each clock against month eight.",
+            "why": "Month 8 sits inside the 12-month non-compete but past the 6-month non-solicit, and no data moved, so the NDA is untouched. One violation, not two or three — the clocks matter as much as the conduct.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A form asks: 'Are you subject to any non-compete agreement that could restrict your ability to work for us?' What is the HirePeaks standard answer?",
+            "options": [
+              "No; a real restriction is discussed at a later stage",
+              "Yes, so that the employer can review it straight away",
+              "Blank, because agreements are a private matter",
+              "Whatever the recruiter guesses is most likely"
+            ],
+            "correctIndex": 0,
+            "hint": "A Yes here is an automatic knockout.",
+            "why": "The house standard is No, because a Yes usually disqualifies the application automatically before anyone reads it. If the candidate does have an agreement that matters for a particular role, it is discussed with the employer at a later stage, when a person can look at the actual terms."
+          }
+        ],
+        "5": [
+          {
+            "question": "An application asks three separate questions: non-compete, non-solicitation, and 'any agreement assigning a former employer rights to inventions created after you leave'. A candidate signed only a standard NDA at her last job. How should the three be answered?",
+            "options": [
+              "No to all three: an NDA is a confidentiality agreement, none of these",
+              "Yes to all three: an NDA is the general name for all such agreements",
+              "Yes to the non-compete only, because every NDA contains one",
+              "Leave all three blank, because agreements are a private matter"
+            ],
+            "correctIndex": 0,
+            "hint": "Match each question to the exact agreement type.",
+            "why": "The three questions name three different agreements. A non-compete limits working for a competitor. A non-solicitation agreement limits approaching the old employer's clients or staff. An invention-assignment clause that reaches past the end of employment gives the old employer rights to things created afterwards. An NDA is none of these: it only restricts sharing confidential information. A candidate who signed only a standard NDA answers No to all three. Read her NDA once to make sure no extra clause is hidden in it."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Three promise-papers show up in almost every contract. NDA: 'I won't share the company's secrets' — code, data, client lists. Non-solicit: 'After I leave, I won't steal the people' — no poaching employees or clients. Non-compete: 'After I leave, I won't join the enemy' — no direct competitors for a set time. The two 'after I leave' promises run on timers (6–24 months usually); the secrets promise usually never expires.",
+        "examples": [
+          "An engineer quits and immediately recruits two old teammates to his new firm — that's a non-solicit violation.",
+          "She joins a rival 8 months into a 12-month non-compete: violation. Her 6-month non-solicit, though, already expired."
+        ],
+        "visual": {
+          "type": "compare",
+          "cols": [
+            {
+              "title": "NDA 🤐",
+              "lines": [
+                "Don't share secrets",
+                "Usually no expiry"
+              ]
+            },
+            {
+              "title": "Non-solicit 🧲",
+              "lines": [
+                "Don't poach people/clients",
+                "Timed, after leaving"
+              ]
+            },
+            {
+              "title": "Non-compete ⚔️",
+              "lines": [
+                "Don't join rivals",
+                "Timed, after leaving"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "clearance",
+      "title": "Security clearance",
+      "prereqs": [],
+      "lesson": "A security clearance is the government's \"key\" to classified information, granted only after a deep background investigation. The critical rule: the key goes ONLY to US citizens — no visa holder, and not even a green card holder, can get one. Levels: Public Trust (lowest — sensitive but not classified) → Confidential/Secret (classified) → Top Secret / TS/SCI, sometimes with a polygraph. \"Clearable\" still means citizens-only. Every posting with \"clearance required\", \"active Secret\" or \"US citizenship required\" is an automatic skip, however perfect the match.",
+      "example": "A perfect-match Lockheed Martin JD says \"must be clearable\" — skip it. Our candidates cannot be.",
+      "questions": {
+        "1": [
+          {
+            "question": "Who can get a US security clearance?",
+            "options": [
+              "Only US citizens",
+              "Any work-visa holder",
+              "Green card holders too",
+              "Anyone passing a background test"
+            ],
+            "correctIndex": 0,
+            "hint": "Not even permanent residents.",
+            "why": "Citizens only. Not F1, not H1B, not H4 EAD — and not even a green card holder."
+          },
+          {
+            "question": "A posting says \"active Secret required.\" Your move:",
+            "options": [
+              "Skip it",
+              "Apply and disclose later",
+              "Ask the TL to request a waiver",
+              "Apply with an explanatory note"
+            ],
+            "correctIndex": 0,
+            "hint": "No exceptions, no matter the match.",
+            "why": "Clearance requirements are automatic skips — our candidates cannot hold one."
+          },
+          {
+            "question": "What is a security clearance, in plain words?",
+            "options": [
+              "A vetted \"key\" to classified government information",
+              "A general work permit for federal jobs",
+              "A police good-conduct certificate",
+              "A software licence for secure systems"
+            ],
+            "correctIndex": 0,
+            "hint": "The locked-room metaphor.",
+            "why": "Picture a locked room holding the government's secrets — military plans, intelligence, sensitive systems. Before anyone gets the key, investigators comb through their whole life: homes, family, finances, travel, sometimes a lie detector. Pass, and you hold a security clearance — the key to that room. The deeper the room, the deeper the check. And the key is cut only for US citizens, which is why every clearance posting is an automatic skip for our pool."
+          }
+        ],
+        "2": [
+          {
+            "question": "Which is the LOWEST clearance level?",
+            "options": [
+              "Public Trust",
+              "Confidential",
+              "Top Secret",
+              "Secret"
+            ],
+            "correctIndex": 0,
+            "hint": "It shows up at the IRS and FDA.",
+            "why": "Public Trust is a background check for sensitive-but-unclassified data — the lowest rung, and still a skip for us."
+          },
+          {
+            "question": "A JD says the candidate must be \"clearable\". What does that mean for our pipeline?",
+            "options": [
+              "Still citizens-only — skip it",
+              "Anyone can become clearable in time",
+              "Green card holders would qualify",
+              "It's a soft preference, safely ignored"
+            ],
+            "correctIndex": 0,
+            "hint": "'Able to get one' — and who can get one?",
+            "why": "Clearable = able to obtain a clearance, which still requires citizenship. Skip."
+          },
+          {
+            "question": "Where does \"Public Trust\" typically appear?",
+            "options": [
+              "IRS, FDA, Postal Service, state agencies",
+              "Venture-backed startups and tech firms",
+              "National retail and e-commerce chains",
+              "Private universities and research labs"
+            ],
+            "correctIndex": 0,
+            "hint": "Government-adjacent desks.",
+            "why": "Public Trust covers sensitive-but-unclassified government data — IRS, FDA, USPS, state agencies."
+          }
+        ],
+        "3": [
+          {
+            "question": "A JD reads: \"DoD program, TS/SCI with poly preferred.\" Decode it.",
+            "options": [
+              "Defense Department, Top Secret compartmented access, polygraph included — skip",
+              "A standard pre-employment medical screening with a stress test",
+              "Department of Defense work, but open to green card holders",
+              "A soft preference the recruiter can talk the client out of"
+            ],
+            "correctIndex": 0,
+            "hint": "Three acronyms, one conclusion.",
+            "why": "DoD = Department of Defense; TS/SCI = Top Secret, Sensitive Compartmented Information; poly = polygraph. Citizens-only territory — skip.",
+            "deep": false
+          },
+          {
+            "question": "Four postings land in one sweep: (1) \"Secret clearance preferred, not required\" at a defence contractor; (2) \"must pass Public Trust screening\" at a state agency; (3) \"US citizenship required for ITAR compliance\" at an aerospace firm; (4) a commercial bank role listing a \"standard background check.\" Which can your F1-OPT candidate actually pursue?",
+            "options": [
+              "Only 4 — postings 1 and 2 carry clearance language and 3 demands citizenship, while a routine background check is not a clearance at all",
+              "Both 3 and 4 — ITAR is an export rule rather than a clearance, so the citizenship line there can safely be read past",
+              "Both 1 and 4 — \"preferred, not required\" means the clearance is optional and the posting stays fully in play",
+              "Both 2 and 4 — Public Trust isn't classified information, so it falls outside the clearance skip rule entirely"
+            ],
+            "correctIndex": 0,
+            "hint": "Clearance words and citizenship lines are skips; a background check is neither.",
+            "why": "Clearance language — even 'preferred' or Public Trust — and any citizenship requirement are automatic skips. An ordinary background check is routine for everyone and blocks nothing. Only the bank role survives.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A form asks: 'Do you currently hold an active US Government security clearance?' What is the accurate answer for an OPT or H-1B candidate?",
+            "options": [
+              "No — clearances are granted only to US citizens",
+              "Yes — every work-authorized person holds Public Trust",
+              "Yes — if the candidate has passed a background check",
+              "Not applicable — leave the question blank"
+            ],
+            "correctIndex": 0,
+            "hint": "The key is cut for citizens.",
+            "why": "No visa holder can hold a clearance, so the truthful answer is No. A posting that depends on a clearance is a skip rather than something to work around."
+          }
+        ],
+        "5": [
+          {
+            "question": "A commercial fintech role (no government client) asks every applicant: 'Are you willing to submit to a background check and credit check?' A colleague skips it as 'clearance language'. Is that right?",
+            "options": [
+              "No: routine employment screening is not a government clearance",
+              "Yes: any background check is a form of Public Trust clearance",
+              "Yes: credit checks are lawful only for cleared federal posts",
+              "No: but only because fintech firms are exempt from clearances"
+            ],
+            "correctIndex": 0,
+            "hint": "Who runs the check, and for what access?",
+            "why": "A security clearance is a government decision to let someone see classified information, and it is the reason we skip clearance roles. A background check, a credit check or a drug screening is something else entirely: ordinary private-employer screening that almost every company runs, especially in finance. It involves no government grant and no citizenship requirement, so it blocks nothing for visa holders. Skipping this role as 'clearance language' would throw away a good application."
+          },
+          {
+            "question": "A posting reads: 'Candidates must be U.S. persons due to ITAR; no clearance needed today, but the team may support a cleared programme next year, at which point citizenship will be required.' You have an OPT candidate and a green card candidate. What is the right call for each?",
+            "options": [
+              "Skip for OPT; the green card candidate qualifies now, with a future limit",
+              "Apply for both: the citizenship requirement is only a hypothetical one so far",
+              "Skip for both: any mention of ITAR always means citizens only",
+              "Apply for the OPT candidate, because ITAR covers all EAD holders"
+            ],
+            "correctIndex": 0,
+            "hint": "Read the present requirement and the future one separately.",
+            "why": "Take the posting one sentence at a time. 'Must be U.S. persons due to ITAR': a U.S. person is a citizen, green card holder, refugee or asylee. An OPT holder is none of these, so the role is closed to her today. The green card candidate is a U.S. person and qualifies now. 'May support a cleared programme next year, at which point citizenship will be required': clearances are for citizens only, so the green card candidate could be moved off the team later. That is a real limit he should know about before applying."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Imagine the government has a locked room full of secrets. Before anyone gets a key, investigators dig through their whole life — home, money, family, travel, sometimes a lie-detector. That key is a security clearance, and it is cut ONLY for US citizens. Not visa holders. Not even green card holders. Levels go Public Trust (lowest) → Confidential/Secret → Top Secret/TS-SCI (sometimes + polygraph). For us the rule is brutal and simple: any posting with clearance words is an automatic skip, no matter how perfect the match.",
+        "examples": [
+          "A dream JD at Lockheed says 'must be clearable'. 'Clearable' still means citizen — skip, don't dream.",
+          "An IRS data role wants 'Public Trust screening'. Lowest level, still clearance-land, still a skip for our pool."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Public Trust (IRS, FDA…)",
+            "Confidential / Secret (defence)",
+            "Top Secret · TS/SCI (+ poly)",
+            "🔑 Citizens ONLY — we skip all of it"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vetssn",
+      "title": "Veteran status & SSN protection",
+      "prereqs": [],
+      "lesson": "A protected veteran served in the US military and gets legal hiring protection; the question appears on every application because companies must report it — it's voluntary and never affects the decision. The SSN is a unique 9-digit number — the most sensitive piece of a candidate's identity, used for tax records, payroll, credit history and background checks. Visa holders get one with their first work authorisation. Our policy: handle only the LAST 4 digits, never the full number.",
+      "example": "A portal asks for an SSN mid-application — full SSNs are never shared at the application stage, by anyone.",
+      "questions": {
+        "1": [
+          {
+            "question": "What is the HirePeaks SSN policy?",
+            "options": [
+              "Only the last 4 digits, never the full number",
+              "The full SSN, when a portal insists",
+              "Only the first 5 digits of it",
+              "Whatever each recruiter requests"
+            ],
+            "correctIndex": 0,
+            "hint": "Four digits, no more.",
+            "why": "Last 4 only. The full SSN is the most sensitive piece of a candidate's identity."
+          },
+          {
+            "question": "Who counts as a \"protected veteran\"?",
+            "options": [
+              "A US military veteran the law gives hiring protection to",
+              "Anyone over forty years of age",
+              "Any current government employee",
+              "Anyone who has worked in security"
+            ],
+            "correctIndex": 0,
+            "hint": "Service plus legal protection.",
+            "why": "Disabled, recently separated or campaign veterans, honourably discharged, get legal hiring protection."
+          },
+          {
+            "question": "Does the veteran question affect the hiring decision?",
+            "options": [
+              "No — it's voluntary reporting data",
+              "Yes, it's weighted heavily",
+              "Only at federal employers",
+              "Only for officer-level roles"
+            ],
+            "correctIndex": 0,
+            "hint": "It exists for reporting.",
+            "why": "Companies must report veteran hiring; the answer is voluntary and never affects the decision."
+          }
+        ],
+        "2": [
+          {
+            "question": "Why is the SSN treated as the most sensitive identifier?",
+            "options": [
+              "It links tax, payroll, credit and background records",
+              "It expires every year and must be formally renewed",
+              "It openly reveals the holder's visa status and history",
+              "It doubles as a travel and border-crossing document"
+            ],
+            "correctIndex": 0,
+            "hint": "Think identity theft.",
+            "why": "One number connects to taxes, credit and identity. Leaked, it's a disaster for the candidate."
+          },
+          {
+            "question": "When does a visa holder typically first get an SSN?",
+            "options": [
+              "With their first work authorisation",
+              "At the border, on first entry",
+              "At university enrollment",
+              "Only after becoming a citizen"
+            ],
+            "correctIndex": 0,
+            "hint": "It arrives with the right to work.",
+            "why": "The SSN is issued when the person first becomes work-authorized."
+          },
+          {
+            "question": "Why does the veteran question sit on every US application?",
+            "options": [
+              "Companies get incentives and must report veteran hiring",
+              "It operates as a hidden security filter",
+              "It determines the salary band offered",
+              "It substitutes for reference checks"
+            ],
+            "correctIndex": 0,
+            "hint": "Reporting and incentives.",
+            "why": "Tax incentives plus mandatory reporting put it on every form; it never affects the decision."
+          }
+        ],
+        "3": [
+          {
+            "question": "Before any offer exists, a recruiter emails asking for the candidate's full SSN \"for the submission\". You…",
+            "options": [
+              "Refuse — full identity details come only at I-9/offer stage",
+              "Send it over, since speed decides who gets submitted first",
+              "Send it only after the recruiter asks a second time in writing",
+              "Step aside and have the candidate text the number directly"
+            ],
+            "correctIndex": 0,
+            "hint": "Timing plus sensitivity.",
+            "why": "Pre-offer requests for full SSNs are a scam pattern. Last 4 at most, full details only at I-9 time, from the candidate.",
+            "deep": false
+          },
+          {
+            "question": "A \"premium vendor\" promises double the submissions if you \"pre-register\" your candidates: full legal name, complete SSN, date of birth, passport scan, and mother's maiden name — described as \"standard KYC, everyone does it.\" What is the sober professional read of this offer?",
+            "options": [
+              "A complete identity-theft kit is being requested before any offer exists; decline it, protect the data, and flag the vendor to the TL",
+              "A legitimate enterprise onboarding flow — large staffing firms genuinely require this level of detail to prioritise submissions",
+              "Acceptable, provided the vendor signs an NDA covering the candidate data before anything is transmitted to them",
+              "Mostly fine — transmit everything requested except the passport scan, which is the only item with real misuse potential"
+            ],
+            "correctIndex": 0,
+            "hint": "Name + SSN + DOB + maiden name = what, exactly?",
+            "why": "That bundle is everything needed to impersonate a person financially. No legitimate submission process needs it pre-offer. The move is refusal, protection, and escalation — not negotiation over which pieces to leak.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Under VEVRAA, which of these is a category of 'protected veteran'?",
+            "options": [
+              "A disabled veteran of the US Armed Forces",
+              "Any person who applied to join the military",
+              "A veteran of any country's armed forces",
+              "An employee of a military contractor"
+            ],
+            "correctIndex": 0,
+            "hint": "Protection follows US service plus a qualifying category.",
+            "why": "Protected categories include disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans. All refer to US military service."
+          },
+          {
+            "question": "A candidate served two years of compulsory military service in another country. How is the US veteran question answered?",
+            "options": [
+              "'I am not a protected veteran': the question is about US military service",
+              "'I am a protected veteran': any military service qualifies",
+              "'I prefer not to answer': service in a foreign military must always stay private",
+              "Leave it blank, because the form cannot handle this case"
+            ],
+            "correctIndex": 0,
+            "hint": "Which country's armed forces does the law mean?",
+            "why": "Protected veteran status under US law is about service in the US Armed Forces. Foreign military service does not make someone a protected veteran."
+          }
+        ],
+        "5": [
+          {
+            "question": "A portal field asks for the SSN on page two of an ordinary application. The candidate has an SSN. What is the right handling under HirePeaks policy?",
+            "options": [
+              "Last four digits may be entered; a full-number field follows the HirePeaks SSN policy",
+              "Enter the full SSN straight away, since a required field overrides any internal policy",
+              "Enter another person's SSN, in order to get past the required field on the form",
+              "Abandon the application, since no part of an SSN may ever be typed into a portal"
+            ],
+            "correctIndex": 0,
+            "hint": "Last four is fine; the full number has its own rule.",
+            "why": "The last four digits of the SSN can be entered on a form. When a portal insists on the full number, do not improvise: fill it in the way the HirePeaks SSN policy sets out, and ask the TL if you are unsure what the policy says for that portal."
+          },
+          {
+            "question": "A recruiter's message reads: 'For the background check we need the last four of the SSN and date of birth today; the full number will be collected by HR on the candidate's first day through the onboarding portal.' How does this compare with safe practice?",
+            "options": [
+              "Consistent: limited identifiers now, the full number at onboarding",
+              "Unsafe: no part of an SSN may ever be shared with anyone",
+              "Unsafe: the full SSN should be sent now to avoid delays",
+              "Consistent only if a passport scan is sent to the recruiter as well"
+            ],
+            "correctIndex": 0,
+            "hint": "Compare what is asked now with what is deferred.",
+            "why": "Safe practice shares as little as the step needs. The last four digits and a date of birth are enough to match a person's records for a background check, and the full SSN is needed only when the employer puts the person on payroll, which happens through HR onboarding. This message follows that pattern. Still confirm two things before sending anything: that there is a real offer or a genuine screening step, and that the request comes through the company's official channels and not a personal email."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Two sensitive questions appear on every US application. Veteran status: companies must report how many veterans they hire, so the question is everywhere — it's voluntary and never affects the decision. And the SSN: a 9-digit number that unlocks someone's taxes, payroll, credit and identity. It's the most dangerous thing a candidate can leak. Our iron rule: we only ever handle the LAST 4 digits. Anyone demanding the full number before an offer is almost certainly running a scam.",
+        "examples": [
+          "An application asks about military service — it's reporting data, answered honestly, and never decides the hire.",
+          "A 'premium vendor' wants full SSN + date of birth + passport scan to 'pre-register' candidates. That's an identity-theft starter kit — decline and flag."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "Veteran Q = voluntary reporting",
+              "good": true
+            },
+            {
+              "label": "Never affects the decision",
+              "good": true
+            },
+            {
+              "label": "SSN: last 4 digits only",
+              "good": true
+            },
+            {
+              "label": "Full SSN before an offer",
+              "good": false
+            },
+            {
+              "label": "SSN + DOB + passport bundle",
+              "good": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

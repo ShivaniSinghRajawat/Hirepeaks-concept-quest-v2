@@ -1,0 +1,781 @@
+{
+  "module": "quality-outreach",
+  "title": "Quality & Outreach",
+  "concepts": [
+    {
+      "id": "redflags",
+      "title": "Red flags & the JD scan",
+      "prereqs": [
+        "clearance"
+      ],
+      "lesson": "Automatic skips, however perfect the match: sponsorship language (\"No need for visa sponsorship\", \"Sponsorship required\", \"US citizenship required\"), clearance words (DoD, Public Trust, Secret, TS/SCI), leadership titles (Lead, Manager, Director, VP, President, Principal, Staff, Consultant, Specialist, Admin, Architect), government/federal/military roles, relatives at the company, and \"previously applied / interviewed earlier\". The single most common trap: \"No need for visa sponsorship\" hiding under \"Requirements added by the job poster\". Blacklisted platforms are never used. Scan method: read the FULL JD — eligibility rules hide in the middle or bottom — run a highlighter extension so red-flag words light up, check the ATS score, and only then apply, screenshot and log.",
+      "example": "A perfect AI-engineer JD — but the title says \"Principal\". Skip. Leadership titles are hard NOs.",
+      "questions": {
+        "1": [
+          {
+            "question": "A posting says \"clearance required\". What do you do?",
+            "options": [
+              "Skip it",
+              "Apply anyway",
+              "Email the client first",
+              "Apply, then explain later"
+            ],
+            "correctIndex": 0,
+            "hint": "No exceptions, no matter the match.",
+            "why": "Clearance = citizens only. The application would be wasted and could hurt the profile."
+          },
+          {
+            "question": "Which job title is a red flag?",
+            "options": [
+              "Principal Engineer",
+              "Software Engineer II",
+              "Data Analyst",
+              "Associate Developer"
+            ],
+            "correctIndex": 0,
+            "hint": "Seniority words.",
+            "why": "Principal is on the leadership-title skip list, along with Lead, Staff, Architect and the rest."
+          },
+          {
+            "question": "A posting asks: \"Do you have relatives or friends working at this company?\" What do you answer?",
+            "options": [
+              "No — our standard answer; a genuine yes makes the posting a skip",
+              "Yes — honesty always reads better to recruiters",
+              "N/A — leave referral-style questions unanswered",
+              "Ask the Team Lead before answering either way"
+            ],
+            "correctIndex": 0,
+            "hint": "The standard answer — and the one case that changes everything.",
+            "why": "For our candidates the true answer is virtually always No, so No is the standard answer. The one exception flips the whole application: if the honest answer is actually yes, the posting itself becomes a red flag and is skipped entirely — it is never answered falsely."
+          }
+        ],
+        "2": [
+          {
+            "question": "What is the single most common trap line in postings?",
+            "options": [
+              "\"No need for visa sponsorship\" in the poster's added requirements",
+              "\"Remote work available\" sitting in the posting's header",
+              "\"Fast-paced environment\" buried in the role summary",
+              "\"Competitive salary\" placed near the benefits section"
+            ],
+            "correctIndex": 0,
+            "hint": "It hides in a section people skip.",
+            "why": "The line 'No need for visa sponsorship' means: do not apply if you will EVER need sponsorship — which describes most of our pipeline, since OPT candidates need an H1B sponsor eventually. Posters tuck it into 'Requirements added by the job poster', a section people scroll past. One missed line = a wasted application and a possible auto-reject on file. It is the single most common trap, which is why every JD gets read to the bottom."
+          },
+          {
+            "question": "Which title list is all red flags?",
+            "options": [
+              "Lead, Principal, Staff, Architect",
+              "Engineer II, Analyst, Developer",
+              "Associate, Junior, Intern",
+              "Senior Engineer, Developer III, Analyst II"
+            ],
+            "correctIndex": 0,
+            "hint": "Seniority and consulting words.",
+            "why": "Lead, Manager, Director, VP, Principal, Staff, Consultant, Specialist, Admin and Architect are hard NOs. 'Senior' alone is not on the list."
+          },
+          {
+            "question": "Where do eligibility rules love to hide in a JD?",
+            "options": [
+              "The middle or bottom of the posting",
+              "The job title itself",
+              "The salary disclosure line",
+              "The company's About blurb"
+            ],
+            "correctIndex": 0,
+            "hint": "Why the full read exists.",
+            "why": "Sponsorship and citizenship language often sits mid-posting or at the bottom — which is why every line gets read."
+          }
+        ],
+        "3": [
+          {
+            "question": "Which of these postings can you actually apply to?",
+            "options": [
+              "Senior Data Engineer at a retail company, W2, remote optional",
+              "ML Engineer at a defence contractor, \"must be clearable\"",
+              "Staff Engineer at a well-funded healthcare startup, W2",
+              "Federal data analyst, Public Trust screening, direct hire"
+            ],
+            "correctIndex": 0,
+            "hint": "Eliminate the three traps.",
+            "why": "\"Clearable\" and Public Trust are clearance flags; \"Staff\" is a leadership-title flag. The senior retail role is clean.",
+            "deep": false
+          },
+          {
+            "question": "A posting asks: \"Have you interviewed at this company before?\" What do you answer?",
+            "options": [
+              "No — our standard answer; a genuine yes makes the posting a skip",
+              "Yes — prior interviews show persistent interest",
+              "Leave it blank and submit the application anyway",
+              "Answer no, but mention the earlier interview later"
+            ],
+            "correctIndex": 0,
+            "hint": "The standard answer — and the one case that changes everything.",
+            "why": "For our candidates the true answer is virtually always No, so No is the standard answer. If the honest answer is actually yes — a previous interview or application exists — the posting is a red flag and is skipped entirely, never answered falsely.",
+            "deep": false
+          },
+          {
+            "question": "A JD titled \"Senior Data Engineer supporting a federal agency\" asks for strong AWS, says candidates \"must be eligible for Public Trust screening,\" and carries \"no sponsorship now or in future\" in the poster's added requirements, on a direct W2. Counting carefully, how many independent skip-reasons does this single posting contain?",
+            "options": [
+              "Three — a federal role, Public Trust clearance language, and the no-sponsorship line each disqualify it on its own",
+              "Two — the Public Trust line and the sponsorship line count, but federal work by itself is fine on a W2",
+              "One — only the no-sponsorship line truly matters, since Public Trust isn't a classified clearance level",
+              "Four — because \"Senior\" also sits on the leadership-title skip list alongside Lead and Principal"
+            ],
+            "correctIndex": 0,
+            "hint": "Government roles, clearance words, sponsorship language — count each separately.",
+            "why": "Federal/government roles are themselves a hard NO, Public Trust is clearance language, and the no-sponsorship line is the classic trap — three independent reasons. 'Senior' is not a flagged title, so four is wrong.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "A posting says: 'Applicants must be authorized to work in the US without employer sponsorship now or in the future.' For an OPT candidate, this is…",
+            "options": [
+              "A skip: she will need sponsorship in the future",
+              "Fine: she needs no sponsorship today",
+              "Fine: OPT counts as permanent work authorization",
+              "A skip only if the role lasts over a year"
+            ],
+            "correctIndex": 0,
+            "hint": "Read the last four words.",
+            "why": "'Now or in the future' closes the door on anyone who will later need an H-1B sponsor. It is the same trap as 'No need for visa sponsorship', written in longer form."
+          },
+          {
+            "question": "Which of these postings is a red flag because of its employer type?",
+            "options": [
+              "Data Analyst, US Department of Veterans Affairs",
+              "Data Analyst, a private hospital network",
+              "Data Analyst, a university research lab",
+              "Data Analyst, a retail bank"
+            ],
+            "correctIndex": 0,
+            "hint": "Government, federal and military roles are hard NOs.",
+            "why": "Federal agency roles are on the skip list: they usually require citizenship or clearance. Private employers in health, education or banking are not excluded by type."
+          }
+        ],
+        "5": [
+          {
+            "question": "A JD is clean until the final line: 'This position requires access to export-controlled technology; candidates must be U.S. persons.' There is no clearance wording and no sponsorship wording. Your candidate is on H-1B. What is the correct reading?",
+            "options": [
+              "Skip: an H-1B holder is not a U.S. person, whatever else is absent",
+              "Apply: with no clearance or sponsorship wording, nothing is flagged",
+              "Apply: H-1B holders are U.S. persons while the visa is valid",
+              "Skip, but only because the candidate would need a transfer"
+            ],
+            "correctIndex": 0,
+            "hint": "A third family of eligibility language.",
+            "why": "Postings have three separate eligibility bars: sponsorship wording, clearance wording and export-control wording. This JD has neither of the first two, which is why it looks clean, but the last line is the third. 'U.S. persons' in an export-control sentence means citizens, green card holders, refugees and asylees. An H-1B holder is lawfully working but is not a U.S. person, so the employer could not give him access to the technology without a licence. It is a skip. Add 'export-controlled' and 'U.S. person' to the highlighter list so the phrase lights up next time."
+          },
+          {
+            "question": "Four postings for an OPT candidate: (1) 'Software Engineer II' at a defence contractor, no eligibility wording; (2) 'Senior Analyst', 'must not require sponsorship now or in future'; (3) 'Data Engineer' at a hospital, 'E-Verify employer'; (4) 'Lead Data Engineer' at a startup. Which may proceed to the ATS score check?",
+            "options": [
+              "Postings 1 and 3: neither has a flagged title or eligibility bar, though 1 needs a careful full read",
+              "Posting 3 only: any defence contractor is an automatic skip",
+              "Postings 2 and 3: 'Senior' is acceptable for this profile, and sponsorship can always be discussed later",
+              "Postings 3 and 4: 'Lead' at a startup is not a real leadership title"
+            ],
+            "correctIndex": 0,
+            "hint": "Apply each rule to the words actually present.",
+            "why": "Posting 2 has future-sponsorship wording and posting 4 has a flagged title. A defence contractor role with no clearance or citizenship wording is not excluded by employer name alone, but it deserves a line-by-line read. 'E-Verify employer' is good news for OPT."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Some postings are traps, and the rule is: skip, no matter how perfect the match. The trap words: clearance anything ('Secret', 'DoD', 'Public Trust', 'clearable'), citizenship requirements, and the sneakiest one — 'No need for visa sponsorship' hiding under 'Requirements added by the job poster'. Leadership titles (Lead, Principal, Staff, Manager, Architect…) are skips too, and so are government/military roles. Read the FULL posting — eligibility rules love hiding at the bottom — and let a highlighter extension make the trap words glow.",
+        "examples": [
+          "A perfect AI-engineer JD… titled 'Principal ML Engineer'. One word, automatic skip.",
+          "A clean-looking posting hides 'no sponsorship now or in future' in the poster's added requirements. The full-read habit catches it; skimming doesn't."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "\"No need for visa sponsorship\"",
+              "good": false
+            },
+            {
+              "label": "Clearance words · DoD · Public Trust",
+              "good": false
+            },
+            {
+              "label": "Lead / Principal / Staff / Architect",
+              "good": false
+            },
+            {
+              "label": "Federal / military roles",
+              "good": false
+            },
+            {
+              "label": "Clean W2 role, no trap language ✓",
+              "good": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ats",
+      "title": "ATS score bands & tailoring",
+      "prereqs": [
+        "redflags"
+      ],
+      "lesson": "Run the resume against the JD before touching it. Below 75%: do NOT tailor, do NOT apply — the gap is too wide, and forcing keywords in would produce a resume the candidate cannot defend. 75–80%: optimise to 85–90, adding the JD's missing tools and phrasing only where the candidate really has them. Above 80%: fine-tune to 95–98. NEVER 100% — a perfect score looks like the JD was pasted into the resume, which reads as fraud. Skills cap: at most 50, about 35 on average, using the JD's exact spellings. After tailoring: re-run the score, remove every em dash (a known AI signature), run the honesty check (years vs. content), save a new version named for company and date, and log version and score in the tracking sheet.",
+      "example": "Initial score 78% → add the JD tools the candidate genuinely has → land at 88% → stop. Not 98, not 100.",
+      "questions": {
+        "1": [
+          {
+            "question": "The initial ATS score is 68%. What do you do?",
+            "options": [
+              "Skip — no tailoring, no applying",
+              "Tailor until it clears 75%",
+              "Apply with the resume as-is",
+              "Push the score up to 100%"
+            ],
+            "correctIndex": 0,
+            "hint": "There's a floor.",
+            "why": "Below 75% the gap is too wide; keyword-stuffing would create a resume the candidate can't defend in an interview."
+          },
+          {
+            "question": "What gets checked before the resume is touched at all?",
+            "options": [
+              "The ATS match score against the JD",
+              "The salary range of the posting",
+              "The recruiter's LinkedIn profile",
+              "The company's funding history"
+            ],
+            "correctIndex": 0,
+            "hint": "Score first, edits later.",
+            "why": "The initial score decides everything — skip, optimise one band, or fine-tune."
+          },
+          {
+            "question": "What is the absolute maximum number of skills on a resume?",
+            "options": [
+              "50",
+              "35",
+              "100",
+              "25"
+            ],
+            "correctIndex": 0,
+            "hint": "The cap, not the average.",
+            "why": "At most 50 regardless of seniority; about 35 is the average."
+          }
+        ],
+        "2": [
+          {
+            "question": "Initial score 78%. What's the target after tailoring?",
+            "options": [
+              "85–90%",
+              "100%",
+              "95–98%",
+              "No change needed"
+            ],
+            "correctIndex": 0,
+            "hint": "One band up, not the ceiling.",
+            "why": "75–80 optimises to 85–90. Only scores already above 80 go to 95–98."
+          },
+          {
+            "question": "State the full skills rule.",
+            "options": [
+              "At most 50, about 35 on average, grouped, JD spellings",
+              "Exactly 35 skills for every candidate",
+              "Unlimited skills for senior candidates",
+              "25 skills maximum for junior candidates"
+            ],
+            "correctIndex": 0,
+            "hint": "Cap, average, grouping, spelling.",
+            "why": "≤50 always, ~35 average, grouped by category, using the JD's exact spellings; drop the least relevant to make room."
+          }
+        ],
+        "3": [
+          {
+            "question": "Why is optimising to 100% forbidden?",
+            "options": [
+              "It reads as the JD pasted in — indefensible, fraud-like",
+              "The ATS software rejects perfect scores",
+              "Recruiters prefer scores around 60%",
+              "It consumes too many tool credits"
+            ],
+            "correctIndex": 0,
+            "hint": "What does 'perfect' signal to a reader?",
+            "why": "100% match reads as impersonation of the JD. Responsible tailoring lifts the score one band, never to the ceiling.",
+            "deep": false
+          },
+          {
+            "question": "After AI-polishing a resume, what must be removed before it ships?",
+            "options": [
+              "Every em dash — swap in a hyphen or comma",
+              "Every comma splice in the summary section",
+              "Every spelled-out number under ten",
+              "The entire core-competencies section"
+            ],
+            "correctIndex": 0,
+            "hint": "A punctuation tell.",
+            "why": "Human recruiters rarely use em dashes in technical resumes; AI tools love them. Hyphen joins words, en dash marks ranges.",
+            "deep": false
+          },
+          {
+            "question": "Initial score: 83%. A colleague tailors the resume to 99% by inserting every JD keyword into all three roles — including Kubernetes in a 2016 internship — and ships it without re-running the honesty check. Working through the playbook in order, what went wrong?",
+            "options": [
+              "The target band was ignored (83% called for 95–98, never 99), tools were placed into roles where they aren't realistic, and the honesty check was skipped before shipping",
+              "Only the 99% figure is a real problem — where individual keywords land inside the resume is a stylistic choice left to the recruiter",
+              "Nothing went wrong in substance — a higher match score strictly improves the candidate's visibility, whatever the method used",
+              "The single real issue is the Kubernetes-in-2016 detail; the 99% score itself sits acceptably close to the 95–98 target band"
+            ],
+            "correctIndex": 0,
+            "hint": "Band, placement, and the final check — three separate rules.",
+            "why": "Three failures: 99 overshoots the 95–98 ceiling; Kubernetes didn't exist in most 2016 stacks and breaks the believable-story rule; and the honesty check is mandatory before shipping. Each alone can sink a screening call.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "The initial ATS score is exactly 75%. Which band applies?",
+            "options": [
+              "The 75–80 band: optimise to 85–90",
+              "Below 75: skip the posting",
+              "Above 80: fine-tune to 95–98",
+              "No band: re-run the score first"
+            ],
+            "correctIndex": 0,
+            "hint": "Below 75 is the skip band.",
+            "why": "The skip rule is for scores under 75. At 75 the resume enters the first tailoring band, with a target of 85 to 90, using only tools the candidate really has."
+          },
+          {
+            "question": "After tailoring, how is the new resume version saved and recorded?",
+            "options": [
+              "As a new version named for the company and the date",
+              "Over the top of the master resume, so one file exists",
+              "In the recruiter's personal folder, with no record",
+              "It is not saved; each application is tailored afresh"
+            ],
+            "correctIndex": 0,
+            "hint": "The version must be findable when a recruiter calls.",
+            "why": "Each tailored resume is saved as a new version named for the company and the date, and the tracking sheet records which version went out. That is what lets you answer a call with the right document open. The ATS score itself does not need to be logged."
+          }
+        ],
+        "5": [
+          {
+            "question": "A resume scores 91% after tailoring. The honesty check finds the summary claims '6+ years' while the experience section totals 4 years 2 months. The recruiter argues the score is inside the allowed band, so it can ship. What is the correct ruling?",
+            "options": [
+              "It cannot ship: the honesty check is a separate gate; fix the years",
+              "It can ship: a score inside the band means the resume has passed every check",
+              "It can ship once the summary is shortened to four lines",
+              "It cannot ship, because 91% is above the 85–90 target"
+            ],
+            "correctIndex": 0,
+            "hint": "Two gates, both required.",
+            "why": "A score measures keyword match; the honesty check measures truth. Claimed years must equal the experience shown. Correct the summary, re-run the score, and only then save and log the version."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Before touching a resume, score it against the JD. The score picks the play: below 75% — walk away, no tailoring, no applying (the gap is too big to defend in an interview). 75–80% — polish it up to 85–90 by adding JD tools the candidate GENUINELY has. Above 80% — fine-tune to 95–98. And NEVER 100%: a perfect score looks like you pasted the JD into the resume, which screams fraud. After tailoring: kill every em dash (an AI fingerprint), re-run the honesty check, save a dated version.",
+        "examples": [
+          "Initial 78% → add the real Spark and Airflow experience the JD wants → 88% → STOP. Not 98. Not 100.",
+          "A colleague 'optimizes' to 99% by stuffing Kubernetes into a 2016 internship. Three fouls: wrong band, impossible tool-year, skipped honesty check."
+        ],
+        "visual": {
+          "type": "timeline",
+          "unit": "ATS score bands",
+          "bars": [
+            {
+              "label": "Below 75 — skip entirely",
+              "value": 74,
+              "max": 100,
+              "tag": "do not apply"
+            },
+            {
+              "label": "75–80 → optimise to",
+              "value": 88,
+              "max": 100,
+              "tag": "85–90"
+            },
+            {
+              "label": "Above 80 → fine-tune to",
+              "value": 97,
+              "max": 100,
+              "tag": "95–98"
+            },
+            {
+              "label": "100 — never",
+              "value": 100,
+              "max": 100,
+              "tag": "reads as fraud"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "resume",
+      "title": "Resume structure & the career story",
+      "prereqs": [
+        "journey"
+      ],
+      "lesson": "Standard sections: Header (Marketing Email + Google Voice number — never personal contacts) → Professional Summary (one paragraph, 5–6 lines max) → Core Competencies (≤50 skills) → Professional Experience (reverse-chronological) → Projects → Education. The experience section must tell a believable career story: the earliest role reads like a fresher (\"assisted\", \"supported\", smaller scope), middle roles show ownership (\"built\", \"designed\", measurable results), the latest role shows end-to-end delivery and mentoring. Never put senior-level claims in the earliest job — a flat story reads as fake. The honesty check: content must actually match the years claimed, and every line must be something the candidate can explain and defend in an interview.",
+      "example": "A resume whose FIRST job says \"architected the platform\" fails the story check — freshers don't architect. The arc has to grow.",
+      "questions": {
+        "1": [
+          {
+            "question": "What goes in the resume header?",
+            "options": [
+              "Marketing Email and Google Voice number",
+              "The candidate's personal cell number",
+              "The candidate's home address",
+              "A photo and date of birth"
+            ],
+            "correctIndex": 0,
+            "hint": "Sanitisation rule #1.",
+            "why": "Personal contacts are removed and replaced with the designated Marketing Email and Google Voice number."
+          },
+          {
+            "question": "What is the length limit on the professional summary?",
+            "options": [
+              "One paragraph, 5–6 lines max",
+              "Two full pages",
+              "Three short bullets",
+              "A single line"
+            ],
+            "correctIndex": 0,
+            "hint": "A paragraph, not an essay.",
+            "why": "One paragraph, 5–6 lines maximum, no bullets. Lead with the target title and years of experience, then weave in the key JD tools in natural sentences. Longer summaries don't get read — they get skimmed past."
+          },
+          {
+            "question": "Professional experience is listed in which order?",
+            "options": [
+              "Reverse-chronological",
+              "Chronological from the start",
+              "Alphabetical by company",
+              "Ranked by relevance"
+            ],
+            "correctIndex": 0,
+            "hint": "Latest first.",
+            "why": "Most recent role first — reverse-chronological is the standard."
+          }
+        ],
+        "2": [
+          {
+            "question": "Describe the correct career-story arc across the experience section.",
+            "options": [
+              "Fresher → contributor → senior, verbs and scope growing",
+              "Identical verbs and scope in every role",
+              "Senior-level ownership claimed in every role",
+              "Any order — recruiters skim it anyway"
+            ],
+            "correctIndex": 0,
+            "hint": "\"Assisted\" comes before \"architected\".",
+            "why": "A believable resume reads like a career growing up. Earliest role: a learner — 'assisted', 'supported', small scope, following process. Middle roles: an owner — 'built', 'designed', measurable results, newer tools appearing as the industry moved. Latest role: a leader — end-to-end delivery, architecture decisions, mentoring. When every job sounds equally senior, the story goes flat — and flat reads as fake to any experienced screener."
+          },
+          {
+            "question": "The earliest role's verbs should sound like…",
+            "options": [
+              "\"Assisted\", \"supported\", \"contributed to\"",
+              "\"Architected\", \"owned\", \"led\"",
+              "\"Mentored\", \"directed\", \"oversaw\"",
+              "\"Invented\", \"pioneered\", \"founded\""
+            ],
+            "correctIndex": 0,
+            "hint": "Someone learning under guidance.",
+            "why": "First jobs are for learning, and honest resumes say so. 'Assisted', 'supported', 'contributed to' signal a fresher working under guidance — exactly what a reader expects from someone's earliest role. Opening with 'architected' or 'led' in year one doesn't impress; it breaks believability for the entire document, because real careers almost never start at the top."
+          },
+          {
+            "question": "A junior candidate (under 5 years) has no projects section. The playbook move is…",
+            "options": [
+              "Add realistic, industry-standard projects they can learn and defend",
+              "Add a fabricated engineering role at a well-known company",
+              "Stretch the dates of existing roles to cover the gap",
+              "Leave the projects section out of the resume entirely"
+            ],
+            "correctIndex": 0,
+            "hint": "Defensible, not decorative.",
+            "why": "Industrially recognised, realistic projects the candidate can take inspiration from, learn, explain and defend — never fabrication they can't back up."
+          }
+        ],
+        "3": [
+          {
+            "question": "What does \"defensible content\" mean in resume work?",
+            "options": [
+              "Every line survives interview questioning — realistic and true",
+              "Content that has been reviewed and notarised by a lawyer",
+              "Content locked against editing by anyone but its owner",
+              "Whatever content produces the highest ATS match score"
+            ],
+            "correctIndex": 0,
+            "hint": "Picture the candidate being grilled on it.",
+            "why": "Exaggerated or fabricated claims get exposed in interviews. Content must match the real years and real experience — the honesty check exists for this.",
+            "deep": false
+          },
+          {
+            "question": "Draft check on a 4-year candidate: Job 1 (2021) claims \"led a 12-person platform team\"; Job 2 (2023) says \"assisted with testing\"; the summary opens with \"7+ years of experience.\" Name every story-logic failure the honesty check should catch here.",
+            "options": [
+              "Three — senior-level claims sitting in the earliest role, a regression from leader down to assistant, and claimed years exceeding the years actually worked",
+              "One — the seven-versus-four years gap is real, but role content within each job is the candidate's own account and stands as written",
+              "Two — the years gap and the leadership claim fail, while the 2023 \"assisted\" line is fine because modesty is never a red flag",
+              "None — each line is individually plausible, and resumes are evaluated line by line rather than as a connected story"
+            ],
+            "correctIndex": 0,
+            "hint": "Read it as a story, then check the math.",
+            "why": "The arc must grow: leading 12 people in year one is unbelievable, leader-to-assistant is backwards, and 7+ years on a 4-year history fails the years-vs-content check. The story reads as fake three separate ways.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Which contact details belong in the header of a marketed resume?",
+            "options": [
+              "The Marketing Email and the Google Voice number",
+              "The LinkedIn login email and personal mobile",
+              "The recruiter's own work email and phone",
+              "The candidate's university email and home phone"
+            ],
+            "correctIndex": 0,
+            "hint": "The LinkedIn email has one job only.",
+            "why": "The header carries the Marketing Email and Google Voice number. The LinkedIn email exists only for the LinkedIn account login and is never used as a resume contact."
+          },
+          {
+            "question": "How many skills should the Core Competencies section hold?",
+            "options": [
+              "Up to 50, about 35 on average, grouped by category",
+              "At least 75, in order to cover every possible keyword",
+              "Exactly 20, whatever the seniority",
+              "As many as fit on one page"
+            ],
+            "correctIndex": 0,
+            "hint": "A cap and a typical figure.",
+            "why": "The cap is 50 for everyone, with about 35 typical. Group them by category and use the JD's exact spellings; drop the least relevant to make room."
+          }
+        ],
+        "5": [
+          {
+            "question": "Review this experience section: Role 1 (2019–2021) 'supported ETL jobs, assisted with testing'; Role 2 (2021–2023) 'built pipelines in Airflow, cut runtime 30%'; Role 3 (2023–now) 'assisted the team with ad-hoc reports'. Tools are identical across all three roles. Which two problems break the career story?",
+            "options": [
+              "The latest role reads below the middle one, and the tools never change",
+              "The first role is written too modestly, and the date ranges are too long",
+              "The middle role contains a number, and the first role has none",
+              "There are only three roles, and none is at a famous company"
+            ],
+            "correctIndex": 0,
+            "hint": "Scope and tools should both grow over time.",
+            "why": "A resume should read like a career moving forward, so compare the three roles as a story. Role 1 (2019-2021) is support work: 'supported', 'assisted'. That is fine for a first job. Role 2 (2021-2023) is a clear step up: she built pipelines herself and has a result, a 30% cut in runtime. Role 3 (2023-now) should be the strongest, because it is the most recent and the one recruiters read first. Instead it says 'assisted the team with ad-hoc reports', which sounds more junior than Role 2. That is problem one: the career appears to go backwards. Problem two is the tools. Over five years and three employers, the tool list is identical. Real careers pick up new tools with each job, so an unchanging list looks copied and pasted, and interviewers notice. The fix is to rewrite Role 3 around what she owned and delivered, with at least one measurable result, and to give each role the tools actually used there. The other options are not real problems: a modest first role is normal, numbers are good, and three roles at ordinary companies is fine."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "A resume is a story, and believable stories grow. Earliest job: a learner — 'assisted', 'supported', small tasks. Middle jobs: an owner — 'built', 'designed', real numbers. Latest job: a leader — end-to-end delivery, mentoring. A fresher who 'architected the platform' in year one reads as fake instantly. Structure: header with the Marketing Email + Google Voice number (never personal contacts), a 5–6 line summary, up to 50 skills, reverse-chronological experience, projects, education. The honesty test for every single line: can the candidate explain and defend it in an interview?",
+        "examples": [
+          "Job 1 (2021): 'led a 12-person team' + summary claiming '7+ years' on a 4-year career = a story that collapses in one screening question.",
+          "A junior with no projects gets realistic, industry-standard ones added — things they can genuinely learn, explain and defend, never fiction."
+        ],
+        "visual": {
+          "type": "flow",
+          "steps": [
+            "Early role: assisted · supported 🌱",
+            "Middle: built · designed · measured 🌿",
+            "Latest: delivered end-to-end · mentored 🌳",
+            "Every line defensible in an interview"
+          ]
+        }
+      }
+    },
+    {
+      "id": "outreach",
+      "title": "LinkedIn outreach",
+      "prereqs": [
+        "apptypes"
+      ],
+      "lesson": "Two situations, two messages. After applying: a short note to the Technical Recruiter or TA Manager who posted the role, so the application gets noticed. Cold outreach: to recruiters at target companies or vendors in the candidate's domain, to be known before a role opens. Finding them: search \"Technical Recruiter\" / \"Talent Acquisition\" / \"IT Recruiter\", filter by People + United States, look for the purple \"Hiring\" badge. Rules: under 300 characters, no attachments, no visa talk until they reply. Follow up once after 5–7 days.",
+      "example": "\"Hi Sam, I recently applied for the Data Engineer role at Acme. I have a strong background in Spark and would love to connect to discuss my fit.\"",
+      "questions": {
+        "1": [
+          {
+            "question": "What is the length limit for a connection note?",
+            "options": [
+              "Under 300 characters",
+              "Under 1,000 words",
+              "Two short paragraphs",
+              "There is no limit"
+            ],
+            "correctIndex": 0,
+            "hint": "Shorter than a tweet thread.",
+            "why": "LinkedIn caps connection notes at 300 characters — but the cap is also good psychology. Recruiters scan dozens of requests a day; a short, specific note ('applied for X, strong in Y, would love to connect') gets read and accepted. Long pitches, attachments, or visa details on first contact read as spam and get ignored. Say less, land more."
+          },
+          {
+            "question": "Which badge marks actively hiring recruiters on LinkedIn?",
+            "options": [
+              "The purple \"Hiring\" badge",
+              "A gold star on the photo",
+              "A blue checkmark",
+              "A green open circle"
+            ],
+            "correctIndex": 0,
+            "hint": "Purple.",
+            "why": "The purple Hiring badge marks recruiters with open roles."
+          },
+          {
+            "question": "Attachments in a first outreach note?",
+            "options": [
+              "None at all",
+              "Always the resume",
+              "The JD for context",
+              "A short portfolio file"
+            ],
+            "correctIndex": 0,
+            "hint": "Keep it bare.",
+            "why": "No attachments in the first note — just a short, specific message."
+          }
+        ],
+        "2": [
+          {
+            "question": "When does visa status first come up in outreach?",
+            "options": [
+              "Not until the recruiter replies",
+              "In the first connection note",
+              "In the request's subject line",
+              "In the candidate's headline"
+            ],
+            "correctIndex": 0,
+            "hint": "Earn the conversation first.",
+            "why": "No visa talk until they reply — the first note is about fit and interest."
+          },
+          {
+            "question": "Who gets the post-application follow-up note?",
+            "options": [
+              "The Technical Recruiter or TA Manager who posted the role",
+              "The company's chief executive or one of its founders",
+              "Any employee at the company with a mutual connection",
+              "The hiring manager's whole team, in a single batch"
+            ],
+            "correctIndex": 0,
+            "hint": "The person who posted it.",
+            "why": "The follow-up note goes to the recruiter who actually POSTED the role — usually a Technical Recruiter or TA Manager with the purple Hiring badge. They own that requisition, so a polite nudge from a fresh applicant can move the application from the pile to the screen. Messaging the CEO or random employees wastes the shot and can look unserious."
+          },
+          {
+            "question": "What is cold outreach actually for?",
+            "options": [
+              "Being known to recruiters before a role opens",
+              "Demanding referrals from strangers",
+              "Bypassing the application process",
+              "Collecting recruiter email addresses"
+            ],
+            "correctIndex": 0,
+            "hint": "Plant the flag early.",
+            "why": "Cold outreach is farming, not hunting: you connect with recruiters at target companies BEFORE a role exists, so the candidate's name is already familiar when one opens. A warm 'I know this profile' beats a cold application every time. It is a long game — short notes, no asks, no visa talk — that quietly builds the pipeline next quarter's placements come from."
+          }
+        ],
+        "3": [
+          {
+            "question": "What is the follow-up policy for outreach that gets no response?",
+            "options": [
+              "Follow up once, after 5–7 days",
+              "Follow up daily until a reply arrives",
+              "Never follow up at all",
+              "Follow up monthly for one quarter"
+            ],
+            "correctIndex": 0,
+            "hint": "One nudge, on the record.",
+            "why": "A single follow-up after 5–7 days of silence — one polite nudge, then move on. Anything more frequent reads as pestering and burns the recruiter relationship for every future candidate too.",
+            "deep": false
+          },
+          {
+            "question": "You sent a post-application note on Tuesday; no reply. On Thursday the recruiter views the candidate's profile but stays silent. The candidate now wants you to message daily and to mention his OPT status upfront \"so there are no surprises later.\" The playbook-correct response is:",
+            "options": [
+              "Hold to a single follow-up at the 5–7 day mark, keep visa talk out of it until the recruiter actually replies, and read the profile view as interest rather than as an invitation to flood",
+              "Switch to daily messages while the interest is visibly warm — a profile view is the acknowledged signal that frequency should increase until contact is made",
+              "Mention the OPT status in the very next message — profile-view interest means transparency about sponsorship timing now saves everyone's time later",
+              "Connect with five colleagues of the recruiter at the same company simultaneously, so that at least one thread is statistically likely to produce a response"
+            ],
+            "correctIndex": 0,
+            "hint": "Two rules under pressure: cadence and visa timing.",
+            "why": "Three rules survive the candidate's anxiety here. Cadence: ONE follow-up at the 5–7 day mark — daily messages burn the relationship permanently. Visa timing: not a word about OPT until the recruiter actually replies; first contact is about fit. Reading signals: a profile view is interest, not an invitation to flood. Your job is to hold the discipline the candidate can't.",
+            "deep": true
+          }
+        ],
+        "4": [
+          {
+            "question": "Which LinkedIn search finds the right people for outreach?",
+            "options": [
+              "'Technical Recruiter', filtered to People and United States",
+              "'CEO' or 'Founder', filtered to Companies only",
+              "'Software Engineer', filtered to Posts from the past week only",
+              "'Hiring Manager', filtered to Groups worldwide"
+            ],
+            "correctIndex": 0,
+            "hint": "Search the role, then filter.",
+            "why": "Search recruiter titles such as Technical Recruiter, Talent Acquisition or IT Recruiter, filter by People and United States, and look for the purple Hiring badge."
+          },
+          {
+            "question": "A connection note is 420 characters long. What is wrong?",
+            "options": [
+              "It exceeds the 300-character limit for notes",
+              "Nothing: longer notes show the recruiter more effort",
+              "It should be at least 600 characters",
+              "Notes must be exactly 300 characters"
+            ],
+            "correctIndex": 0,
+            "hint": "There is a hard cap.",
+            "why": "Connection notes stay under 300 characters. Cut to the role applied for, one strength, and a request to connect."
+          }
+        ],
+        "5": [
+          {
+            "question": "A recruiter replies to your note: 'Thanks for reaching out. What is the candidate's work authorization and will sponsorship be needed?' What is the right reply?",
+            "options": [
+              "Answer directly: her status today, and that they will not need to sponsor",
+              "Avoid the question and simply send the resume to the recruiter once again",
+              "Say that the client must file an H-1B petition before she is able to start",
+              "Stop replying: work authorization is never discussed on LinkedIn at all"
+            ],
+            "correctIndex": 0,
+            "hint": "The rule is 'no visa talk until they reply'.",
+            "why": "The rule keeps visa detail out of the first note, not out of the conversation. Once the recruiter asks, give a clear answer: the candidate's status and EAD today, and that no sponsorship is required from their side. HirePeaks standard: the answer to 'will you need sponsorship in the future' is No, because if an H-1B is needed later, HirePeaks, as the consultancy, sponsors it and the hiring company is not asked to."
+          },
+          {
+            "question": "You plan outreach for a candidate after an application: (a) a 280-character note to the posting recruiter today; (b) the resume attached to that note; (c) a follow-up after 6 days if silent; (d) a second follow-up 3 days after that. Which parts follow the playbook?",
+            "options": [
+              "(a) and (c) only: no attachments, and one follow-up",
+              "All four: persistence is what earns replies",
+              "(a), (b) and (c): a single attachment is acceptable",
+              "(a) only: follow-ups are never permitted"
+            ],
+            "correctIndex": 0,
+            "hint": "Check each part against a rule.",
+            "why": "Under 300 characters to the posting recruiter is right; attachments are not; one follow-up after 5–7 days is right; a second follow-up is not."
+          }
+        ]
+      },
+      "explainer": {
+        "kid": "Two kinds of LinkedIn notes, one set of rules. After applying: a short note to the recruiter who POSTED the role, so your fresh application gets eyes. Cold outreach: friendly notes to recruiters at target companies BEFORE any role opens, so the name is already warm later. The rules: under 300 characters, no attachments, and NO visa talk until they reply. If silence: exactly one follow-up after 5–7 days, then move on. Look for the purple 'Hiring' badge to find the right people.",
+        "examples": [
+          "'Hi Sam, I applied for the Data Engineer role at Acme — strong Spark background, would love to connect.' 212 characters. Done.",
+          "The recruiter viewed the profile but didn't reply. That's interest, not an invitation to message daily — hold the one-follow-up line."
+        ],
+        "visual": {
+          "type": "pills",
+          "items": [
+            {
+              "label": "Under 300 characters",
+              "good": true
+            },
+            {
+              "label": "To the posting recruiter (purple badge)",
+              "good": true
+            },
+            {
+              "label": "One follow-up after 5–7 days",
+              "good": true
+            },
+            {
+              "label": "Attachments in the first note",
+              "good": false
+            },
+            {
+              "label": "Visa talk before they reply",
+              "good": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
